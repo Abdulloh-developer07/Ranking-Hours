@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="Search Ranking Hours articles by product, brand, model or buying topic and open the full guide for the relevant details." name="description"/>
+<title>Search | Ranking Hours</title>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/><noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/></noscript>
+<style>
+ /* --- PREMIUM BOMBA DARK ULTRA-MODERN DESIGN SYSTEM --- */
+ :root {
+ --bg-main: #070a13;
+ --bg-card: #0f1626;
+ --bg-input: #17223b;
+ --accent-cyan: #00f2fe;
+ --accent-blue: #3b82f6;
+ --accent-purple: #8b5cf6;
+ --text-primary: #f8fafc;
+ --text-muted: #94a3b8;
+ --border-color: rgba(255, 255, 255, 0.06);
+ --border-glow: rgba(0, 242, 254, 0.2);
+ --card-gradient: linear-gradient(145deg, #111a2e 0%, #0d1324 100%);
+ }
+
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+ }
+
+ body {
+ background-color: var(--bg-main);
+ color: var(--text-primary);
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+ overflow-x: hidden;
+ position: relative;
+ }
+
+ /* --- NEO GLOW BACKGROUND BLUR EFFECTS --- */
+ body::before {
+ content: '';
+ position: absolute;
+ width: 600px;
+ height: 600px;
+ background: radial-gradient(circle, rgba(0, 242, 254, 0.08) 0%, transparent 65%);
+ top: -150px;
+ left: -150px;
+ z-index: -1;
+ pointer-events: none;
+ }
+
+ body::after {
+ content: '';
+ position: absolute;
+ width: 700px;
+ height: 700px;
+ background: radial-gradient(circle, rgba(139, 92, 246, 0.06) 0%, transparent 70%);
+ bottom: -200px;
+ right: -200px;
+ z-index: -1;
+ pointer-events: none;
+ }.container {
+ max-width: 1400px;
+ margin: 0 auto;
+ padding: 0 30px;
+ width: 100%;
+ }
+
+ /* --- STICKY GLASSMORPHIC NAVIGATION --- */
+ header {
+ background: rgba(15, 22, 38, 0.75);
+ backdrop-filter: blur(16px);
+ -webkit-backdrop-filter: blur(16px);
+ border-bottom: 1px solid var(--border-color);
+ position: sticky;
+ top: 0;
+ z-index: 100;
+ padding: 18px 0;
+ }.header-container {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }.logo a {
+ color: var(--text-primary);
+ text-decoration: none;
+ font-size: 1.8rem;
+ font-weight: 800;
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ letter-spacing: -0.5px;
+ }.logo span {
+ background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 100%);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ }
+
+ nav ul {
+ display: flex;
+ list-style: none;
+ gap: 25px;
+ }
+
+ nav a {
+ color: var(--text-muted);
+ text-decoration: none;
+ font-weight: 600;
+ font-size: 0.95rem;
+ padding: 10px 20px;
+ border-radius: 14px;
+ transition: all 0.3s ease;
+ }
+
+ nav a:hover, nav a.active {
+ color: var(--text-primary);
+ background: rgba(255, 255, 255, 0.04);
+ box-shadow: inset 0 1px 1px rgba(255,255,255,0.08);
+ }
+
+ /* --- SEARCH ENGINE HERO DISPLAY --- */.search-hero {
+ text-align: center;
+ padding: 80px 0 50px;
+ }.search-hero h1 {
+ font-size: 3.5rem;
+ font-weight: 900;
+ letter-spacing: -1.5px;
+ margin-bottom: 20px;
+ background: linear-gradient(135deg, #ffffff 20%, #a5b4fc 100%);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ }.search-hero p {
+ color: var(--text-muted);
+ font-size: 1.2rem;
+ max-width: 700px;
+ margin: 0 auto 45px;
+ line-height: 1.6;
+ }.search-wrapper {
+ max-width: 850px;
+ margin: 0 auto;
+ }.search-bar-box {
+ display: flex;
+ background: var(--bg-card);
+ border: 2px solid var(--border-color);
+ border-radius: 24px;
+ padding: 10px 16px;
+ align-items: center;
+ transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+ box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+ }.search-bar-box:focus-within {
+ border-color: var(--accent-cyan);
+ box-shadow: 0 0 30px rgba(0, 242, 254, 0.2), 0 30px 60px rgba(0,0,0,0.5);
+ transform: translateY(-2px);
+ }.search-icon-left {
+ color: var(--text-muted);
+ font-size: 1.4rem;
+ margin-left: 15px;
+ margin-right: 20px;
+ }.search-input {
+ flex: 1;
+ background: none;
+ border: none;
+ outline: none;
+ color: var(--text-primary);
+ font-size: 1.25rem;
+ font-weight: 500;
+ padding: 12px 0;
+ }.search-input::hint {
+ color: #4b5563;
+ }
+
+ /* --- STREAMLINED NAVIGATION CHIPS --- */.filter-tags {
+ display: flex;
+ justify-content: center;
+ gap: 12px;
+ margin-top: 35px;
+ flex-wrap: wrap;
+ }.tag {
+ background: var(--bg-card);
+ border: 1px solid var(--border-color);
+ color: var(--text-muted);
+ padding: 10px 22px;
+ border-radius: 40px;
+ font-size: 0.9rem;
+ font-weight: 700;
+ cursor: pointer;
+ transition: all 0.25s ease;
+ }.tag:hover,.tag.active {
+ border-color: var(--accent-cyan);
+ color: var(--text-primary);
+ background: rgba(0, 242, 254, 0.04);
+ box-shadow: 0 0 15px rgba(0, 242, 254, 0.1);
+ }
+
+ /* --- RESULTS METADATA & GRID MATRIX --- */.results-section {
+ padding: 30px 0 100px;
+ }.results-heading {
+ font-size: 1rem;
+ text-transform: uppercase;
+ letter-spacing: 2px;
+ color: var(--text-muted);
+ margin-bottom: 35px;
+ font-weight: 800;
+ display: flex;
+ align-items: center;
+ gap: 15px;
+ }.results-heading::after {
+ content: '';
+ flex: 1;
+ height: 1px;
+ background: var(--border-color);
+ }.results-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+ gap: 30px;
+ }.result-item-card {
+ background: var(--card-gradient);
+ border: 1px solid var(--border-color);
+ border-radius: 24px;
+ padding: 35px;
+ transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ text-decoration: none;
+ color: inherit;
+ position: relative;
+ overflow: hidden;
+ }.result-item-card::before {
+ content: '';
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ background: linear-gradient(135deg, rgba(0, 242, 254, 0.03) 0%, transparent 50%);
+ opacity: 0;
+ transition: opacity 0.3s ease;
+ }.result-item-card:hover {
+ border-color: rgba(0, 242, 254, 0.25);
+ transform: translateY(-6px);
+ box-shadow: 0 20px 40px rgba(0,0,0,0.4), inset 0 1px 1px rgba(255,255,255,0.05);
+ }.result-item-card:hover::before {
+ opacity: 1;
+ }.card-meta {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 20px;
+ }.category-badge {
+ font-size: 0.75rem;
+ background: rgba(255,255,255,0.03);
+ padding: 6px 14px;
+ border-radius: 30px;
+ color: var(--accent-cyan);
+ font-weight: 700;
+ border: 1px solid rgba(0, 242, 254, 0.12);
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ }.result-item-card h3 {
+ font-size: 1.4rem;
+ margin-bottom: 14px;
+ font-weight: 700;
+ color: var(--text-primary);
+ line-height: 1.4;
+ transition: color 0.2s ease;
+ }.result-item-card:hover h3 {
+ color: var(--accent-cyan);
+ }.result-item-card p {
+ color: var(--text-muted);
+ font-size: 0.98rem;
+ line-height: 1.65;
+ margin-bottom: 25px;
+ flex-grow: 1;
+ }.card-footer-link {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ font-size: 0.95rem;
+ color: var(--accent-blue);
+ font-weight: 700;
+ transition: gap 0.2s ease;
+ }.result-item-card:hover.card-footer-link {
+ gap: 12px;
+ color: var(--accent-cyan);
+ }.no-results {
+ text-align: center;
+ padding: 80px 0;
+ color: var(--text-muted);
+ font-size: 1.2rem;
+ grid-column: 1 / -1;
+ }
+
+ /* --- FOOTER COMPONENT --- */
+ footer {
+ margin-top: auto;
+ background: #04060d;
+ border-top: 1px solid var(--border-color);
+ padding: 50px 0;
+ font-size: 0.95rem;
+ color: var(--text-muted);
+ }.footer-flex {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 25px;
+ }.footer-links a {
+ color: var(--text-muted);
+ text-decoration: none;
+ margin-left: 25px;
+ transition: color 0.2s;
+ font-weight: 600;
+ }.footer-links a:hover {
+ color: var(--text-primary);
+ }
+
+ @media (max-width: 992px) {.results-grid { grid-template-columns: 1fr; }.search-hero h1 { font-size: 2.6rem; }
+ }
+
+ @media (max-width: 768px) {nav ul{flex-wrap:wrap;justify-content:center;gap:6px 8px}nav a{padding:8px 12px;font-size:.9rem}.header-container { flex-direction: column; gap: 20px; }.footer-flex { flex-direction: column; text-align: center; }.footer-links a { margin: 0 12px; }
+ }
+ </style>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ranking Hours","url":"https://ranking-hours.uz/","description":"Search Ranking Hours articles by product, brand, model or buying topic and open the full guide for the relevant details."}</script><link href="https://ranking-hours.uz/search.html" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Search | Ranking Hours" property="og:title"/><meta content="Search Ranking Hours articles by product, brand, model or buying topic and open the full guide for the relevant details." property="og:description"/>
+<meta content="Ranking Hours" property="og:site_name"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" property="og:image:alt"/>
+<meta content="https://ranking-hours.uz/search.html" property="og:url"/><meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" name="twitter:image"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" name="twitter:image:alt"/>
+<meta content="Search | Ranking Hours" name="twitter:title"/><meta content="Search Ranking Hours articles by product, brand, model or buying topic and open the full guide for the relevant details." name="twitter:description"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Search | Ranking Hours","headline":"Search | Ranking Hours","description":"Search Ranking Hours articles by product, brand, model or buying topic and open the full guide for the relevant details.","url":"https://ranking-hours.uz/search.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://ranking-hours.uz/search.html"},"publisher":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"}}</script><style>/* mobile fit 2 */html{overflow-x:hidden}.results-section{width:92%;max-width:1200px;margin:0 auto 60px;padding:0}.search-hero{width:92%;max-width:900px;margin-left:auto;margin-right:auto}.result-item-card{text-decoration:none}</style>
+<style>/* small-screen safety */@media(max-width:400px){table{display:block;overflow-x:auto;max-width:100%}}@media(max-width:340px){html,body{overflow-x:hidden}}</style>
+<meta content="noindex,follow" name="robots"/>
+<link href="responsive-fixes.css" rel="stylesheet"/>
+<style id="ranking-hours-accessibility-layer">
+/* ===== Accessibility refinements (site-wide; WCAG 2.2 AA target) ===== */
+html { scroll-behavior: auto; }
+body { max-width: 100%; }
+body.a11y-theme-light {
+  --a11y-copy: #334155;
+  --a11y-link: #174ea6;
+  --a11y-focus: #005fcc;
+  --a11y-focus-halo: #ffffff;
+  --muted: #5f594f;
+  --text-muted: #475569;
+  --text-secondary: #475569;
+  --ink-soft: #475569;
+  --ink-2: #475569;
+  --soft: #4b455c;
+}
+body.a11y-theme-dark {
+  --a11y-copy: #d1d5db;
+  --a11y-link: #7dd3fc;
+  --a11y-focus: #facc15;
+  --a11y-focus-halo: #111827;
+  --muted: #cbd5e1;
+  --text-muted: #b8c5d8;
+  --text-secondary: #cbd5e1;
+  --ink-soft: #cbd5e1;
+  --ink-2: #cbd5e1;
+}
+/* Keep secondary copy readable on the page's own light or dark canvas. */
+body.a11y-theme-light :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #475569 !important;
+}
+body.a11y-theme-dark :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #cbd5e1 !important;
+}
+/* Several dark-theme footers used subdued gray that was too faint. */
+body.a11y-theme-dark :is(.f-bottom,.uf-bottom,.footer-bottom,.footer-note,.footer-meta) {
+  color: #cbd5e1 !important;
+}
+/* Reading links are distinguishable without relying on color alone. */
+body.a11y-theme-light main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #174ea6 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+body.a11y-theme-dark main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+/* Visible, high-contrast keyboard focus on every interactive control. */
+body.a11y-theme-light :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+body.a11y-theme-dark :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+  position: relative;
+  z-index: 2;
+}
+.skip-link {
+  position: fixed !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 100000 !important;
+  transform: translateY(calc(-100% - 16px));
+  padding: 12px 16px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px !important;
+  background: #102a56 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: underline !important;
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+main, header, footer, nav, section { scroll-margin-top: 6rem; }
+/* Comfortable target sizes and legible form controls. */
+button, input[type="button"], input[type="submit"], input[type="reset"], select {
+  min-height: 44px;
+}
+header nav a, .nav-menu a, .nav-links a, .nav-link, .navbar a, .nav a, .hud-links a, .pn-links a, .nb-links a, .keynav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+input, select, textarea { max-width: 100%; }
+input::placeholder, textarea::placeholder { color: #64748b; opacity: 1; }
+body.a11y-theme-dark input::placeholder, body.a11y-theme-dark textarea::placeholder { color: #b8c5d8; opacity: 1; }
+body.a11y-theme-dark .search-input::placeholder { color: #b8c5d8 !important; opacity: 1; }
+body.a11y-theme-light .search-input::placeholder { color: #475569 !important; opacity: 1; }
+/* Prevent clipping at narrow widths and allow data tables to scroll locally. */
+img, video, canvas, iframe { max-width: 100%; }
+@media (max-width: 760px) {
+  header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .container, .wrap { max-width: 100%; }
+  .grid, .two-col, .contact-wrapper, .story-content, .team-card.founder, .comparison-grid, .content-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  body { overflow-wrap: anywhere; }
+  input, select, textarea { width: 100%; min-width: 0; }
+}
+/* Respect a visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Accessible captions and labels that remain available to assistive technology. */
+.a11y-visually-hidden, .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Keep mobile menu controls visibly identifiable even when an icon font is unavailable. */
+button.burger { position: relative; }
+button.burger::before { content: "☰"; display: inline-block; font-family: Arial, sans-serif; font-size: 1.25rem; line-height: 1; color: currentColor; }
+button.burger > i { display: none !important; }
+</style><style id="ranking-hours-accessibility-v79">
+/* Ranking Hours V79: site-wide accessibility and contrast refinements */
+html { scroll-behavior: auto !important; }
+:where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 5;
+}
+body.a11y-theme-dark :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline-color: #facc15 !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+}
+:where(button, input[type="button"], input[type="submit"], input[type="reset"], select, summary, [role="button"], [role="tab"]) { min-height: 44px; }
+:where(input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="number"], select, textarea) {
+  font: inherit;
+  max-width: 100%;
+}
+body.a11y-theme-light :where(input, select, textarea) {
+  color: #1e293b;
+  border-color: #64748b;
+}
+body.a11y-theme-dark :where(input, select, textarea) {
+  color: #f8fafc;
+  border-color: #94a3b8;
+}
+body.a11y-theme-light :where(input, textarea)::placeholder { color: #475569 !important; opacity: 1 !important; }
+body.a11y-theme-dark :where(input, textarea)::placeholder { color: #cbd5e1 !important; opacity: 1 !important; }
+:where(button, input, select, textarea) { accent-color: #1456a0; }
+:where(table) { border-collapse: collapse; }
+:where(th, td) { overflow-wrap: anywhere; }
+:where(img, video, canvas, iframe) { max-width: 100%; }
+@media (max-width: 760px) {
+  :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+  :where(header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav) { max-width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 3px solid Highlight !important; box-shadow: none !important; }
+  :where(button, input, select, textarea) { border: 1px solid ButtonText; }
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+
+
+</style>
+<style id="ranking-hours-v79-skip-focus-final">
+/* Keep the skip link visibly on-screen and unmistakably focused on every theme. */
+body.a11y-theme-light a.skip-link:focus, body.a11y-theme-light a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #005fcc !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #ffffff !important; background:#102a56 !important; color:#ffffff !important;
+}
+body.a11y-theme-dark a.skip-link:focus, body.a11y-theme-dark a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #facc15 !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #111827 !important; background:#102a56 !important; color:#ffffff !important;
+}
+</style>
+<link href="https://ranking-hours.uz/feed.xml" rel="alternate" title="Ranking Hours" type="application/rss+xml"/><link href="rh-design-refinement.css" rel="stylesheet"/>
+<link href="rh-design-v135.css" rel="stylesheet"/><link href="rh-v144-quality.css" rel="stylesheet"/>
+</head>
+<body class="a11y-theme-dark">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+<div class="container header-container">
+<div class="logo">
+<a href="/"><i aria-hidden="true" class="fas fa-bolt" style="color: var(--accent-cyan);"></i> <span>Ranking Hours</span></a>
+</div>
+<nav aria-label="Primary navigation">
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="smartphone-buying-guide.html">Smartphones</a></li>
+<li><a href="laptop-buying-guide.html">Laptops</a></li>
+<li><a href="home-appliance-buying-guide.html">Appliances</a></li>
+<li><a aria-current="page" class="active" href="search.html"><i aria-hidden="true" class="fas fa-search"></i> Search</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="search-hero container">
+<h1>Search Ranking Hours</h1>
+<p>Type a product, brand or topic, or pick a category, to find the comparison or buying guide you need.</p>
+<div class="search-wrapper"><div class="search-bar-box"><i aria-hidden="true" class="fas fa-search search-icon-left"></i><input aria-label="Search comparisons and guides" autocomplete="off" class="search-input" id="dbSearch" placeholder="Try iPhone, soundbar, laptop" type="search"/></div>
+<div aria-label="Filter by category" class="filter-tags" role="group"><button class="tag active" data-filter="all" type="button">All</button><button class="tag" data-filter="phones" type="button">Smartphones</button><button class="tag" data-filter="laptops" type="button">Laptops &amp; Tablets</button><button class="tag" data-filter="audio" type="button">Audio</button><button class="tag" data-filter="gaming" type="button">Gaming</button><button class="tag" data-filter="software" type="button">Software</button><button class="tag" data-filter="appliances" type="button">Appliances</button><button class="tag" data-filter="cars" type="button">Cars</button><button class="tag" data-filter="tech" type="button">Guides &amp; Tools</button></div></div>
+</section>
+<section aria-live="polite" class="results-section container">
+<h2 aria-atomic="true" aria-live="polite" class="results-heading" id="resultsCount">All guides</h2>
+<div class="results-grid">
+<a class="result-item-card" data-category="audio" data-keywords="airpods pro 3 or sony wf-1000xm6: which earbuds actually win airpods pro 3 or sony wf-1000xm6? noise cancelling, sound quality, fit, battery and health features compared in plain words, with a tool to match earbuds to you." href="airpods-pro-3-vs-sony-wf-1000xm6.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>AirPods Pro 3 or Sony WF-1000XM6: which earbuds actually win</h3><p>AirPods Pro 3 or Sony WF-1000XM6? Noise cancelling, sound quality, fit, battery and health features compared in plain words, with a tool to match earbuds to you.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="antivirus software explained: what it protects against, and what's worth paying for a practical guide to antivirus and security software: how detection actually works, what built-in protection already covers, and which paid features are worth it." href="antivirus-software-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Antivirus software explained: what it protects against, and what's worth paying for</h3><p>A practical guide to antivirus and security software: how detection actually works, what built-in protection already covers, and which paid features are worth it.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="apple vs samsung: the ecosystem you are really buying into iphone or galaxy? a practical look at messaging, file sharing, watches, earbuds, tablets, laptops, smart homes and the cost of switching between apple and samsung." href="apple-vs-samsung-ecosystem.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>Apple vs Samsung: the ecosystem you are really buying into</h3><p>iPhone or Galaxy? A practical look at messaging, file sharing, watches, earbuds, tablets, laptops, smart homes and the cost of switching between Apple and Samsung.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="laptops" data-keywords="asus rog, msi or lenovo legion: which gaming laptop is right for you a plain-english guide to asus rog, msi and lenovo legion gaming laptops in 2026: gpu tiers, real prices, screens, cooling, battery and a budget matcher tool." href="gaming-laptop-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Laptops &amp; Tablets</span></div><h3>ASUS ROG, MSI or Lenovo Legion: which gaming laptop is right for you</h3><p>A plain-English guide to ASUS ROG, MSI and Lenovo Legion gaming laptops in 2026: GPU tiers, real prices, screens, cooling, battery and a budget matcher tool.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="audio comparisons and buying guide a plain audio guide: headphones, earbuds, noise cancelling, bluetooth codecs, speakers, soundbars, studio monitors and microphones, with links to our comparisons." href="audio-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Audio Comparisons and Buying Guide</h3><p>A plain audio guide: headphones, earbuds, noise cancelling, Bluetooth codecs, speakers, soundbars, studio monitors and microphones, with links to our comparisons.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="cars" data-keywords="bmw i4 or tesla model 3 : two very different ways to go electric bmw i4 vs tesla model 3 compared by range, charging, performance, technology, comfort, practicality, and ownership considerations." href="bmw-i4-vs-tesla-model-3.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Cars</span></div><h3>BMW i4 or Tesla Model 3 : two very different ways to go electric</h3><p>BMW i4 vs Tesla Model 3 compared by range, charging, performance, technology, comfort, practicality, and ownership considerations.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="tech" data-keywords="camera comparisons: choosing a system around how you actually shoot explore camera comparisons covering sensor size, image quality, autofocus, lenses, video features, and specifications that matter in real use." href="camera-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Guides &amp; Tools</span></div><h3>Camera comparisons: choosing a system around how you actually shoot</h3><p>Explore camera comparisons covering sensor size, image quality, autofocus, lenses, video features, and specifications that matter in real use.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="cars" data-keywords="car comparisons and buying guide a plain car buying guide: running costs, body types, petrol, gas, hybrid and electric, safety, used car checks and links to our full car comparisons." href="car-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Cars</span></div><h3>Car Comparisons and Buying Guide</h3><p>A plain car buying guide: running costs, body types, petrol, gas, hybrid and electric, safety, used car checks and links to our full car comparisons.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="cars" data-keywords="chevrolet lacetti vs ravon nexia 3: choosing between uzbekistan's two most common sedans chevrolet lacetti vs ravon nexia 3 compared on size, engine, fuel use, reliability, parts availability, and what to check before buying either one used." href="chevrolet-lacetti-vs-ravon-nexia-3.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Cars</span></div><h3>Chevrolet Lacetti vs Ravon Nexia 3: Choosing Between Uzbekistan's Two Most Common Sedans</h3><p>Chevrolet Lacetti vs Ravon Nexia 3 compared on size, engine, fuel use, reliability, parts availability, and what to check before buying either one used.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="cloud storage, compared properly: sync, sharing, recovery and what it actually costs later compare cloud storage services on sync behavior, sharing controls, version recovery, encryption and real long-term pricing, not just the free storage number." href="cloud-storage-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Cloud storage, compared properly: sync, sharing, recovery and what it actually costs later</h3><p>Compare cloud storage services on sync behavior, sharing controls, version recovery, encryption and real long-term pricing, not just the free storage number.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="laptops" data-keywords="dell xps 14 vs lenovo thinkpad x1 carbon: the brand that came back dell brought xps back in 2026, then raised prices. here is how the dell xps 14 compares with the lenovo thinkpad x1 carbon gen 14 on price, weight, keyboard, ports and battery." href="dell-xps-14-vs-lenovo-thinkpad-x1-carbon.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Laptops &amp; Tablets</span></div><h3>Dell XPS 14 vs Lenovo ThinkPad X1 Carbon: the brand that came back</h3><p>Dell brought XPS back in 2026, then raised prices. Here is how the Dell XPS 14 compares with the Lenovo ThinkPad X1 Carbon Gen 14 on price, weight, keyboard, ports and battery.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="appliances" data-keywords="dyson vs xiaomi air purifiers: is the extra cost of a dyson actually worth it dyson vs xiaomi air purifiers compared on filtration technology, airflow design, noise, app features, and long-term filter cost." href="dyson-tp07-vs-xiaomi-air-purifier-4-pro.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Appliances</span></div><h3>Dyson vs Xiaomi Air Purifiers: Is the Extra Cost of a Dyson Actually Worth It</h3><p>Dyson vs Xiaomi air purifiers compared on filtration technology, airflow design, noise, app features, and long-term filter cost.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="galaxy a57 or iphone 17e: which mid-range phone deserves your money samsung galaxy a57 or apple iphone 17e? screen, speed, cameras, battery, updates and real cost compared for buyers spending around $550 to $600." href="galaxy-a57-vs-iphone-17e.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>Galaxy A57 or iPhone 17e: which mid-range phone deserves your money</h3><p>Samsung Galaxy A57 or Apple iPhone 17e? Screen, speed, cameras, battery, updates and real cost compared for buyers spending around $550 to $600.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="the gaming mouse buying guide: fps, moba and rpg, compared honestly compare gaming mice for fps, moba, and rpg use, with practical guidance on sensors, buttons, shape, weight, connectivity, and useful features." href="gaming-mouse-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>The Gaming Mouse Buying Guide: FPS, MOBA and RPG, Compared Honestly</h3><p>Compare gaming mice for FPS, MOBA, and RPG use, with practical guidance on sensors, buttons, shape, weight, connectivity, and useful features.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="building a gaming setup: the pieces that actually matter, in the order they matter a practical hub for building a gaming setup: console vs pc trade-offs, gpu and cpu balance, displays, storage, peripherals and comfort for long sessions." href="gaming-setup-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>Building a gaming setup: the pieces that actually matter, in the order they matter</h3><p>A practical hub for building a gaming setup: console vs PC trade-offs, GPU and CPU balance, displays, storage, peripherals and comfort for long sessions.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="google pixel 8 vs iphone 15: which one is worth buying in 2026? pixel 8 or iphone 15? a plain comparison of screen, speed, cameras, battery, software updates and price, with advice on who should pick which phone." href="google-pixel-8-vs-iphone-15.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>Google Pixel 8 vs iPhone 15: which one is worth buying in 2026?</h3><p>Pixel 8 or iPhone 15? A plain comparison of screen, speed, cameras, battery, software updates and price, with advice on who should pick which phone.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="there is no single best design app — only the one that fits your actual work photoshop, illustrator, affinity, figma, canva and indesign compared by actual workflow — photo editing, vector work, layout, ui design and quick social graphics." href="graphic-design-software-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>There is no single best design app — only the one that fits your actual work</h3><p>Photoshop, Illustrator, Affinity, Figma, Canva and InDesign compared by actual workflow — photo editing, vector work, layout, UI design and quick social graphics.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="appliances" data-keywords="gree vs samsung air conditioners: how to choose for your room gree or samsung air conditioner? a plain guide to room size, inverter models, noise, heating, installation, price and service, with advice on who should pick which." href="gree-vs-samsung-air-conditioners.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Appliances</span></div><h3>Gree vs Samsung air conditioners: how to choose for your room</h3><p>Gree or Samsung air conditioner? A plain guide to room size, inverter models, noise, heating, installation, price and service, with advice on who should pick which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="appliances" data-keywords="home appliance comparisons and buying guide a plain guide to buying home appliances: washing machines, fridges, air conditioners, vacuums and purifiers, with energy labels, local conditions and links to our full comparisons." href="home-appliance-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Appliances</span></div><h3>Home Appliance Comparisons and Buying Guide</h3><p>A plain guide to buying home appliances: washing machines, fridges, air conditioners, vacuums and purifiers, with energy labels, local conditions and links to our full comparisons.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="how to build a gaming pc build a gaming pc step by step: choose parts, check compatibility, assemble, start for the first time and fix common problems, without out-of-date price lists." href="gaming-pc-build-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>How to Build a Gaming PC</h3><p>Build a gaming PC step by step: choose parts, check compatibility, assemble, start for the first time and fix common problems, without out-of-date price lists.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="tech" data-keywords="how to actually choose between two decent options a plain, practical guide to comparing products by actual need, real running costs, the specs that matter per category, and the marketing language worth ignoring." href="how-to-choose.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Guides &amp; Tools</span></div><h3>How to actually choose between two decent options</h3><p>A plain, practical guide to comparing products by actual need, real running costs, the specs that matter per category, and the marketing language worth ignoring.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="laptops" data-keywords="ipad pro or galaxy tab s12 ultra: the big tablet choice apple ipad pro 13-inch or samsung galaxy tab s12 ultra? screen, chip, pen, keyboard and price compared in plain words, with a tool to match a tablet to you." href="ipad-pro-m5-vs-galaxy-tab-s12-ultra.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Laptops &amp; Tablets</span></div><h3>iPad Pro or Galaxy Tab S12 Ultra: the big tablet choice</h3><p>Apple iPad Pro 13-inch or Samsung Galaxy Tab S12 Ultra? Screen, chip, pen, keyboard and price compared in plain words, with a tool to match a tablet to you.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="iphone 18 pro max or galaxy s26 ultra? which flagship fits your routine which flagship fits your routine? iphone 18 pro max and galaxy s26 ultra compared through published specifications and attributed test results across everyday use." href="iphone-18-pro-max-vs-galaxy-s26-ultra.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>iPhone 18 Pro Max or Galaxy S26 Ultra? Which flagship fits your routine</h3><p>Which flagship fits your routine? iPhone 18 Pro Max and Galaxy S26 Ultra compared across commute, work, camera use and evening, using published specifications and test results.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="laptops" data-keywords="laptop comparisons and buying guide a plain laptop guide: the five questions to ask, what processor, memory, storage and screen really mean, laptop types and links to our full comparisons." href="laptop-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Laptops &amp; Tablets</span></div><h3>Laptop Comparisons and Buying Guide</h3><p>A plain laptop guide: the five questions to ask, what processor, memory, storage and screen really mean, laptop types and links to our full comparisons.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="appliances" data-keywords="lg or bosch: which washing machine will you be happier with? lg or bosch washing machine? a practical comparison of drum size, motor type, noise, programs, hard water, apps, service and price, plus a shop checklist." href="lg-vs-bosch-washing-machines.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Appliances</span></div><h3>LG or Bosch: which washing machine will you be happier with?</h3><p>LG or Bosch washing machine? A practical comparison of drum size, motor type, noise, programs, hard water, apps, service and price, plus a shop checklist.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="laptops" data-keywords="macbook or windows laptop: a plain guide for 2026 macbook neo, macbook air, macbook pro, or a windows laptop? prices, battery life, software and repairs explained simply, with a tool to match a laptop to you." href="macbook-vs-windows-laptop.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Laptops &amp; Tablets</span></div><h3>MacBook or Windows laptop: a plain guide for 2026</h3><p>MacBook Neo, MacBook Air, MacBook Pro, or a Windows laptop? Prices, battery life, software and repairs explained simply, with a tool to match a laptop to you.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="cherry mx red vs blue vs brown: choosing a switch by feel, not by hype compare cherry mx red, blue, and brown mechanical switches by feel, actuation, sound, and typical uses for gaming and everyday typing." href="keyboard-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>Cherry MX Red vs Blue vs Brown: choosing a switch by feel, not by hype</h3><p>Compare Cherry MX Red, Blue, and Brown mechanical switches by feel, actuation, sound, and typical uses for gaming and everyday typing.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="microsoft 365 vs google workspace microsoft 365 vs google workspace in plain words: documents, spreadsheets, email, teamwork, offline use, security and which team should pick which." href="microsoft-365-vs-google-workspace.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Microsoft 365 vs Google Workspace</h3><p>Microsoft 365 vs Google Workspace in plain words: documents, spreadsheets, email, teamwork, offline use, security and which team should pick which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="oculus quest 2 vs htc vive standalone or pc virtual reality? oculus quest 2 vs the htc vive family explained: setup, picture quality, comfort, space, safety and who should choose which." href="virtual-reality-headset-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>Oculus Quest 2 vs HTC Vive</h3><p>Standalone or PC virtual reality? Oculus Quest 2 vs the HTC Vive family explained: setup, picture quality, comfort, space, safety and who should choose which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="tech" data-keywords="ownership cost calculator free calculator that compares the total cost of owning two products over the years you plan to keep them: price, running costs and resale value." href="ownership-cost-calculator.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Guides &amp; Tools</span></div><h3>Ownership cost calculator</h3><p>Free calculator that compares the total cost of owning two products over the years you plan to keep them: price, running costs and resale value.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="photoshop vs canva vs figma photoshop vs canva vs figma in plain words: what each is built for, ease of learning, teamwork, cost, devices and who should choose which." href="photoshop-vs-canva-vs-figma.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Photoshop vs Canva vs Figma</h3><p>Photoshop vs Canva vs Figma in plain words: what each is built for, ease of learning, teamwork, cost, devices and who should choose which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="gaming" data-keywords="playstation or xbox: which ecosystem fits you? choose a console by routine, not by chips: friends, game libraries, subscriptions, digital purchases, family use and real three-year cost for playstation and xbox." href="playstation-vs-xbox.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Gaming</span></div><h3>PlayStation or Xbox: Which Ecosystem Fits You?</h3><p>Choose a console by routine, not by chips: friends, game libraries, subscriptions, digital purchases, family use and real three-year cost for PlayStation and Xbox.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="build a setup that sounds good before it looks impressive a practical guide to podcast and streaming gear: room, microphone, interface, headphones, software and three realistic budget builds, with the mistakes that waste the most money." href="podcast-and-streaming-gear.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Build a setup that sounds good before it looks impressive</h3><p>A practical guide to podcast and streaming gear: room, microphone, interface, headphones, software and three realistic budget builds, with the mistakes that waste the most money.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="portable bluetooth speakers: how to pick one that lasts a plain-language guide to portable bluetooth speakers: size, sound, battery life, water ratings, pairing and the mistakes people make when they buy one." href="portable-bluetooth-speakers.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Portable Bluetooth speakers: how to pick one that lasts</h3><p>A plain-language guide to portable Bluetooth speakers: size, sound, battery life, water ratings, pairing and the mistakes people make when they buy one.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="adobe premiere pro vs davinci resolve adobe premiere pro vs davinci resolve in plain words: cost, learning curve, colour, audio, hardware needs and who should choose which." href="premiere-pro-vs-davinci-resolve.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Adobe Premiere Pro vs DaVinci Resolve</h3><p>Adobe Premiere Pro vs DaVinci Resolve in plain words: cost, learning curve, colour, audio, hardware needs and who should choose which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="appliances" data-keywords="samsung or artel: which refrigerator fits your kitchen? a practical samsung vs artel refrigerator comparison: cooling type, climate class, power cuts, noise, service and warranty, with a checklist for the shop." href="samsung-vs-artel-refrigerators.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Appliances</span></div><h3>Samsung or Artel: which refrigerator fits your kitchen?</h3><p>A practical Samsung vs Artel refrigerator comparison: cooling type, climate class, power cuts, noise, service and warranty, with a checklist for the shop.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="samsung, lg or sonos? choosing a premium soundbar for the room you actually have samsung q990f, lg s95 and sonos arc ultra compared on speaker layout, dialogue, bass, hdmi, tv pairing and total cost, so you can match one to your room." href="soundbar-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Samsung, LG or Sonos? Choosing a premium soundbar for the room you actually have</h3><p>Samsung Q990F, LG S95 and Sonos Arc Ultra compared on speaker layout, dialogue, bass, HDMI, TV pairing and total cost, so you can match one to your room.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="smartphone comparisons and a buying guide that skips the jargon a plain-language smartphone buying guide covering chipsets, cameras, battery, software support, and 5g, plus our phone-to-phone comparisons." href="smartphone-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>Smartphone comparisons and a buying guide that skips the jargon</h3><p>A plain-language smartphone buying guide covering chipsets, cameras, battery, software support, and 5G, plus our phone-to-phone comparisons.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="software comparisons plain-language software comparisons: windows 11 vs macos, photoshop vs canva vs figma, premiere vs davinci resolve, microsoft office vs google workspace, cloud storage and antivirus." href="software-buying-guides.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Software Comparisons</h3><p>Plain-language software comparisons: Windows 11 vs macOS, Photoshop vs Canva vs Figma, Premiere vs DaVinci Resolve, Microsoft Office vs Google Workspace, cloud storage and antivirus.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords='sony wh-1000xm5 vs airpods max 2: two different ideas of what "premium" means compare the sony wh-1000xm5 and airpods max 2 on noise cancellation, sound quality, comfort, battery life, and everyday usability.' href="headphone-comparison.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Sony WH-1000XM5 vs AirPods Max 2: two different ideas of what "premium" means</h3><p>Compare the Sony WH-1000XM5 and AirPods Max 2 on noise cancellation, sound quality, comfort, battery life, and everyday usability.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="sony wh-1000xm5 vs bose quietcomfort 45 sony wh-1000xm5 vs bose quietcomfort 45 in plain words: noise cancelling, comfort, sound, controls, battery, calls and who should choose which." href="sony-wh-1000xm5-vs-bose-quietcomfort-45.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Sony WH-1000XM5 vs Bose QuietComfort 45</h3><p>Sony WH-1000XM5 vs Bose QuietComfort 45 in plain words: noise cancelling, comfort, sound, controls, battery, calls and who should choose which.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="studio monitors explained: why flat sound matters more than loud sound understand what actually separates studio monitors: flat frequency response, nearfield vs midfield sizing, room acoustics, and how yamaha hs, krk rokit and jbl 3-series compare." href="studio-monitor-buying-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Studio monitors explained: why flat sound matters more than loud sound</h3><p>Understand what actually separates studio monitors: flat frequency response, nearfield vs midfield sizing, room acoustics, and how Yamaha HS, KRK Rokit and JBL 3-Series compare.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="tech" data-keywords="technology buying guides and comparisons a map of our technology comparisons: phones, laptops, audio, gaming and software, plus five questions to ask before buying and a plain-english glossary." href="technology-buying-guides.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Guides &amp; Tools</span></div><h3>Technology buying guides and comparisons</h3><p>A map of our technology comparisons: phones, laptops, audio, gaming and software, plus five questions to ask before buying and a plain-English glossary.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="cars" data-keywords="tesla model y vs byd atto 3: which electric suv makes more sense? tesla model y or byd atto 3? a plain comparison of size, range, charging, cabin, software, price and service, with advice on who should pick which electric suv." href="tesla-model-y-vs-byd-atto-3.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Cars</span></div><h3>Tesla Model Y vs BYD Atto 3: which electric SUV makes more sense?</h3><p>Tesla Model Y or BYD Atto 3? A plain comparison of size, range, charging, cabin, software, price and service, with advice on who should pick which electric SUV.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="cars" data-keywords="toyota rav4 vs honda cr-v: which compact suv should you buy? toyota rav4 or honda cr-v? a plain comparison of hybrids, space, ride, reliability, towing and cost, with advice on who should pick which compact suv." href="toyota-rav4-vs-honda-cr-v.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Cars</span></div><h3>Toyota RAV4 vs Honda CR-V: which compact SUV should you buy?</h3><p>Toyota RAV4 or Honda CR-V? A plain comparison of hybrids, space, ride, reliability, towing and cost, with advice on who should pick which compact SUV.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="software" data-keywords="windows 11 vs macos windows 11 vs macos in plain language: price, programs, gaming, security, phone link, updates and who each system suits best." href="windows-11-vs-macos.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Software</span></div><h3>Windows 11 vs macOS</h3><p>Windows 11 vs macOS in plain language: price, programs, gaming, security, phone link, updates and who each system suits best.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="audio" data-keywords="wireless standards explained: what wi-fi and bluetooth numbers actually mean at home understand wi-fi generations, frequency bands, bluetooth versions and real-world range so you can judge a wireless product by what it actually does in your home." href="wifi-and-bluetooth-guide.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Audio</span></div><h3>Wireless standards explained: what Wi-Fi and Bluetooth numbers actually mean at home</h3><p>Understand Wi-Fi generations, frequency bands, Bluetooth versions and real-world range so you can judge a wireless product by what it actually does in your home.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+<a class="result-item-card" data-category="phones" data-keywords="xiaomi 14 vs google pixel 8: more hardware, or smarter software? xiaomi 14 vs google pixel 8 compared on cameras, performance, charging, software support, pricing, and availability before you decide." href="xiaomi-14-vs-google-pixel-8.html" style="text-decoration:none;color:inherit"><div class="card-meta"><span class="category-badge">Smartphones</span></div><h3>Xiaomi 14 vs Google Pixel 8: more hardware, or smarter software?</h3><p>Xiaomi 14 vs Google Pixel 8 compared on cameras, performance, charging, software support, pricing, and availability before you decide.</p><span class="card-footer-link">Read the guide <i aria-hidden="true" class="fas fa-arrow-right"></i></span></a>
+</div>
+<div class="no-results" id="noResults" style="display:none"><h3>No matching guides</h3><p>Try a shorter name or pick another category. You can also browse the <a href="categories.html">categories page</a> or the <a href="sitemap.html">sitemap</a>.</p></div>
+</section>
+<figure class="content-image"><img alt="Magnifying-glass illustration representing the site search feature" decoding="async" fetchpriority="high" height="320" loading="eager" src="search-icon.jpg" width="320"/><figcaption>Search illustration</figcaption></figure>
+<section class="editorial-content container"><h2>How to Use Search</h2>
+<p>Search on Ranking Hours is designed to help you reach a relevant comparison without browsing the entire site. Enter a product, brand, category, or model name and review the matching results. The filters can narrow the list when you already know the type of product you want to explore.</p>
+<p>Search results are a starting point, not a substitute for reading the full comparison. A result may match a brand or product name while the article itself covers a wider set of details. Open the relevant page and check the model, generation, storage, capacity, regional version, and other specifications before drawing a conclusion.</p>
+<p>Product information can change over time. Prices, availability, software features, included accessories, and retailer listings may be different when you visit a page. The comparison articles focus on information that helps readers understand the differences, while current purchasing details should be confirmed with the seller or manufacturer.</p>
+<p>If a search does not return what you expect, try a shorter product name or a broader category. You can also browse the category pages to discover comparisons that use different wording. When you find an error or an outdated result, the Contact page explains how to report it.</p>
+</section>
+<section class="editorial-content container"><h2>Using Site Search</h2><p>Site search is provided to help visitors find a specific comparison, buying guide, or topic without having to browse every category. Search results should be treated as a discovery tool: open the underlying article and check its date, scope, and current information before relying on it for a purchase decision.</p><p>Useful search terms are usually product names, model families, or broad subjects such as laptops, headphones, cameras, software, or electric vehicles. If a product has several regional names or model numbers, browsing the relevant category can be more reliable than relying on one exact phrase.</p><p>If search results appear incomplete or a link returns an error, the problem can be reported through the Contact page. Keeping navigation and search useful is part of the site quality standard.</p></section><section class="additional-context"><h2>Additional context</h2><p>Search is most effective when the query is specific enough to identify the subject but not so narrow that a useful category page is excluded. If you are researching a phone, include the model name. If you are still deciding between product types, use the category instead. It can also help to search for the main practical issue, such as battery, compatibility, display, storage, or software support. A search result should then be checked against the page title and model names. This matters because manufacturers often reuse product family names across generations. When a result is older, treat it as background information and verify current details separately. If a topic is not yet covered, a suggestion through Contact can help identify future content that would be useful to readers.</p></section><section class="reader-notes"><h2>Reader notes</h2><p>If a search term returns several related pages, open the page that matches the exact product family before relying on its details. This is particularly important for brands that reuse names across generations or regions. Search is a discovery tool, while the individual product page and current official documentation provide the context needed for a final decision.</p></section><section class="final-reader-note"><h2>Practical note</h2><p>Search can also be combined with the site's category navigation. When a product name produces no direct comparison, open the relevant category and look for related pages. This can reveal useful background information even when the exact product pair has not yet been covered.</p></section><section><h2>Final clarification</h2><p>If a direct result is not available, the absence of a page is not a statement about the product itself. It simply means that the current site library may not contain that exact topic. Broader category pages and related comparisons can still provide useful background while a new topic is considered.</p></section></main>
+<footer>
+<div class="container footer-flex">
+<p>© 2026 ranking-hours.uz. Built by Ranking Hours. All rights reserved.</p>
+<div class="footer-links">
+<a href="privacy-policy.html">Privacy</a>
+<a href="sitemap.html">Sitemap</a>
+<a href="terms-of-service.html">Terms</a>
+</div>
+</div>
+<nav aria-label="Policies and disclosures" class="policy-links"><span>Policies:</span> <a href="cookie-policy.html">Cookie Policy</a> <a href="affiliate-disclosure.html">Affiliate Disclosure</a> <a href="disclaimer.html">Disclaimer</a> <a href="editorial-policy.html">Editorial Policy</a><a href="testing-records.html">Research Index</a> <a href="corrections.html">Corrections</a> <a href="price-snapshot.html">Price Snapshot</a></nav>
+</footer>
+<script>
+ const searchInput = document.getElementById('dbSearch');
+ const cards = document.querySelectorAll('.result-item-card');
+ const countText = document.getElementById('resultsCount');
+ const noResults = document.getElementById('noResults');
+ const tags = document.querySelectorAll('.tag');
+
+ let currentFilter = 'all';
+
+ function searchExecutionEngine() {
+ const query = searchInput.value.toLowerCase().trim();
+ let visibleCount = 0;
+
+ cards.forEach(card => {
+ const innerContent = card.textContent.toLowerCase();
+ const dataKeywords = card.getAttribute('data-keywords').toLowerCase();
+ const category = card.getAttribute('data-category');
+
+ const queryMatch = innerContent.includes(query) || dataKeywords.includes(query);
+ const filterMatch = currentFilter === 'all' || category === currentFilter;
+
+ if(queryMatch && filterMatch) {
+ card.style.display = 'flex';
+ visibleCount++;
+ } else {
+ card.style.display = 'none';
+ }
+ });
+
+ // Update Metadata Counts Dynamically
+ if (query === '' && currentFilter === 'all') {
+ countText.textContent = `All guides (${cards.length})`;
+ } else {
+ countText.textContent = `${visibleCount} matching guide${visibleCount===1?'':'s'}`;
+ }
+
+ // Error Flag Toggle
+ if(visibleCount === 0) {
+ noResults.style.display = 'block';
+ } else {
+ noResults.style.display = 'none';
+ }
+ }
+
+ // Live input event tracking
+ searchInput.addEventListener('input', searchExecutionEngine);
+
+ // Interactive Filtering Chips
+ tags.forEach(tag => {
+ tag.addEventListener('click', () => {
+ tags.forEach(t => t.classList.remove('active'));
+ tag.classList.add('active');
+ currentFilter = tag.getAttribute('data-filter');
+ searchExecutionEngine();
+ });
+ });
+
+ // Initialize counts on execution finish
+ window.addEventListener('DOMContentLoaded', () => {
+ var q=new URLSearchParams(location.search).get('q'); if(q){searchInput.value=q; searchExecutionEngine();}
+ countText.textContent = `All guides (${cards.length})`;
+ });
+ </script>
+<script>(function(){function h(i){var f=i.closest("figure");(f||i).style.display="none"}document.querySelectorAll("img").forEach(function(i){if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")){h(i)}i.addEventListener("error",function(){h(i)})})})();</script></body>
+</html>

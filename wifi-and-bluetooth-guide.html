@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="Understand Wi-Fi bands and generations, Bluetooth versions, range limits, interference and the settings that affect wireless reliability." name="description"/>
+<title>
+   Wi-Fi and Bluetooth Explained: Range and Interference
+  </title>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+</noscript>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://ranking-hours.uz/wifi-and-bluetooth-guide.html" rel="canonical"/>
+<noscript>
+</noscript>
+<meta content="article" property="og:type"/>
+<meta content="Wi-Fi and Bluetooth Explained: Range and Interference" property="og:title"/>
+<meta content="Understand Wi-Fi bands and generations, Bluetooth versions, range limits, interference and the settings that affect wireless reliability." property="og:description"/>
+<meta content="Ranking Hours" property="og:site_name"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" property="og:image:alt"/>
+<meta content="https://ranking-hours.uz/wifi-and-bluetooth-guide.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" name="twitter:image"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" name="twitter:image:alt"/>
+<meta content="Wi-Fi and Bluetooth Explained: Range and Interference" name="twitter:title"/>
+<meta content="Understand Wi-Fi bands and generations, Bluetooth versions, range limits, interference and the settings that affect wireless reliability." name="twitter:description"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Wireless Standards Explained: Wi-Fi, Bluetooth, Range and Interference","headline":"Wireless standards explained: what Wi-Fi and Bluetooth numbers actually mean at home","description":"Understand Wi-Fi bands and generations, Bluetooth versions, range limits, interference and the settings that affect wireless reliability.","url":"https://ranking-hours.uz/wifi-and-bluetooth-guide.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://ranking-hours.uz/wifi-and-bluetooth-guide.html","dateModified":"2026-12-08"},"publisher":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"},"author":{"@type":"Person","@id":"https://ranking-hours.uz/about-us.html#editor","name":"Abdulloh Mahmudov","url":"https://ranking-hours.uz/about-us.html#editorial-responsibility","sameAs":["https://www.instagram.com/abdullohbek22/","https://t.me/abdullohbek22"]},"dateModified":"2026-12-08","datePublished":"2026-11-20"}</script>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3010655136119393">
+</script>
+<style>
+   :root{
+ --bg:#f5f8fb;
+ --panel:#ffffff;
+ --line:#dde5ee;
+ --ink:#101827;
+ --muted:#5b6779;
+ --blue:#2563eb;
+ --teal:#0d9488;
+ --amber:#d97706;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.75;}
+a{color:var(--blue);}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px;}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;}
+
+.navbar{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:60;}
+.nav-inner{max-width:1080px;margin:0 auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.nb-logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.2rem;color:var(--ink);text-decoration:none;}
+.nb-logo span{color:var(--blue);}
+.nb-links{display:flex;gap:26px;flex-wrap:wrap;align-items:center;}
+.nb-links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.9rem;}
+.nb-links a:hover,.nb-links a.active{color:var(--blue);}
+.nb-cta{background:var(--blue);color:#fff!important;padding:9px 18px;border-radius:8px;}
+
+.hero{padding:50px 0 20px;}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--teal);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:16px;}
+.hero h1{font-size:2.35rem;margin:0 0 16px;line-height:1.25;max-width:780px;}
+.hero p.lead{color:var(--muted);font-size:1.08rem;max-width:680px;margin:0 0 30px;}
+
+.signal-visual{display:flex;gap:4px;align-items:flex-end;height:60px;margin-bottom:30px;}
+.signal-visual span{flex:1;background:linear-gradient(180deg,var(--blue),var(--teal));border-radius:4px 4px 0 0;opacity:.85;}
+
+article p{margin:0 0 18px;font-size:1.02rem;color:#2b3444;}
+article h2{font-size:1.5rem;color:var(--ink);margin:46px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--line);}
+article h3{font-size:1.12rem;color:var(--blue);margin:24px 0 10px;}
+
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0;}
+.band-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;border-top:4px solid var(--band-color,var(--blue));}
+.band-card h3{margin-top:0;color:var(--band-color,var(--blue));}
+.band-card p{font-size:.94rem;color:var(--muted);margin-bottom:0;}
+.band-24{--band-color:var(--amber);}
+.band-5{--band-color:var(--blue);}
+.band-6{--band-color:var(--teal);}
+
+.gen-table{width:100%;border-collapse:collapse;margin:20px 0 30px;font-size:.92rem;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.gen-table th,.gen-table td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);}
+.gen-table th{font-family:'Space Grotesk',sans-serif;font-size:.82rem;color:var(--muted);background:#eef2f7;}
+.gen-table td:first-child{font-weight:600;}
+.gen-table tr:last-child td{border-bottom:none;}
+
+.callout{background:#eef6f4;border:1px solid #c9e6df;border-left:4px solid var(--teal);border-radius:10px;padding:18px 20px;margin:26px 0;color:#1e3a34;font-size:.96rem;}
+
+.protocol-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0 10px;}
+.protocol{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;}
+.protocol h3{margin:0 0 6px;font-size:.98rem;}
+.protocol p{font-size:.88rem;color:var(--muted);margin:0;}
+
+.checklist{background:#0f172a;color:#e6ebf3;border-radius:14px;padding:28px 30px;margin:36px 0;}
+.checklist h2{color:#fff;border-bottom:2px solid var(--teal);margin-top:0;}
+.checklist ul{margin:0;padding-left:20px;}
+.checklist li{margin-bottom:10px;color:#cfd6e3;}
+
+.faq-row{border-bottom:1px solid var(--line);padding:18px 0;}
+.faq-row:last-child{border-bottom:none;}
+.faq-row h3{margin:0 0 8px;color:var(--ink);font-family:'Inter',sans-serif;font-weight:700;font-size:1.02rem;}
+.faq-row p{margin:0;color:var(--muted);font-size:.95rem;}
+
+.bottom-line{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:20px 22px;margin:30px 0;color:#7c3f0e;font-size:.95rem;}
+.bottom-line strong{color:#5a2c07;}
+
+footer.site-footer{background:#0f172a;color:#aeb7c8;margin-top:56px;padding:50px 0 24px;}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;padding-bottom:32px;border-bottom:1px solid #263148;}
+.f-grid h4{font-family:'Space Grotesk',sans-serif;color:var(--teal);font-size:.85rem;text-transform:uppercase;letter-spacing:1.5px;margin:0 0 16px;}
+.f-grid p{color:#8b96ac;font-size:.9rem;max-width:280px;}
+.f-grid ul{list-style:none;margin:0;padding:0;}
+.f-grid li{margin-bottom:10px;}
+.f-grid a{color:#aeb7c8;text-decoration:none;font-size:.92rem;}
+.f-grid a:hover{color:var(--teal);}
+.f-bottom{padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#6b7488;font-size:.85rem;}
+
+@media (max-width:820px){.f-grid{grid-template-columns:1fr 1fr;}.hero h1{font-size:1.9rem;}}
+@media (max-width:600px){.nb-links{display:flex;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;justify-content:flex-start;width:100%;padding-bottom:2px;}
+ .nb-links::-webkit-scrollbar{display:none;}
+ .nb-links a{flex:0 0 auto;}.f-grid{grid-template-columns:1fr;}.checklist{padding:22px 20px;}}
+  </style>
+<style>
+   .rh-fig{margin:24px auto;max-width:760px;padding:0 16px;text-align:center}.rh-fig img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:14px}.rh-fig figcaption{font-size:14px;opacity:.75;margin-top:8px}
+  </style>
+<meta content="ca-pub-3010655136119393" name="google-adsense-account"/>
+<style>
+   /* small-screen safety */@media(max-width:400px){table{display:block;overflow-x:auto;max-width:100%}}@media(max-width:340px){html,body{overflow-x:hidden}}
+  </style>
+<link href="responsive-fixes.css" rel="stylesheet"/>
+<style id="ranking-hours-accessibility-layer">
+   /* ===== Accessibility refinements (site-wide; WCAG 2.2 AA target) ===== */
+html { scroll-behavior: auto; }
+body { max-width: 100%; }
+body.a11y-theme-light {
+  --a11y-copy: #334155;
+  --a11y-link: #174ea6;
+  --a11y-focus: #005fcc;
+  --a11y-focus-halo: #ffffff;
+  --muted: #5f594f;
+  --text-muted: #475569;
+  --text-secondary: #475569;
+  --ink-soft: #475569;
+  --ink-2: #475569;
+  --soft: #4b455c;
+}
+body.a11y-theme-dark {
+  --a11y-copy: #d1d5db;
+  --a11y-link: #7dd3fc;
+  --a11y-focus: #facc15;
+  --a11y-focus-halo: #111827;
+  --muted: #cbd5e1;
+  --text-muted: #b8c5d8;
+  --text-secondary: #cbd5e1;
+  --ink-soft: #cbd5e1;
+  --ink-2: #cbd5e1;
+}
+/* Keep secondary copy readable on the page's own light or dark canvas. */
+body.a11y-theme-light :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #475569 !important;
+}
+body.a11y-theme-dark :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #cbd5e1 !important;
+}
+/* Several dark-theme footers used subdued gray that was too faint. */
+body.a11y-theme-dark :is(.f-bottom,.uf-bottom,.footer-bottom,.footer-note,.footer-meta) {
+  color: #cbd5e1 !important;
+}
+/* Reading links are distinguishable without relying on color alone. */
+body.a11y-theme-light main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #174ea6 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+body.a11y-theme-dark main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+/* Visible, high-contrast keyboard focus on every interactive control. */
+body.a11y-theme-light :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+body.a11y-theme-dark :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+  position: relative;
+  z-index: 2;
+}
+.skip-link {
+  position: fixed !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 100000 !important;
+  transform: translateY(calc(-100% - 16px));
+  padding: 12px 16px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px !important;
+  background: #102a56 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: underline !important;
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+main, header, footer, nav, section { scroll-margin-top: 6rem; }
+/* Comfortable target sizes and legible form controls. */
+button, input[type="button"], input[type="submit"], input[type="reset"], select {
+  min-height: 44px;
+}
+header nav a, .nav-menu a, .nav-links a, .nav-link, .navbar a, .nav a, .hud-links a, .pn-links a, .nb-links a, .keynav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+input, select, textarea { max-width: 100%; }
+input::placeholder, textarea::placeholder { color: #64748b; opacity: 1; }
+body.a11y-theme-dark input::placeholder, body.a11y-theme-dark textarea::placeholder { color: #b8c5d8; opacity: 1; }
+body.a11y-theme-dark .search-input::placeholder { color: #b8c5d8 !important; opacity: 1; }
+body.a11y-theme-light .search-input::placeholder { color: #475569 !important; opacity: 1; }
+/* Prevent clipping at narrow widths and allow data tables to scroll locally. */
+img, video, canvas, iframe { max-width: 100%; }
+@media (max-width: 760px) {
+  header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .container, .wrap { max-width: 100%; }
+  .grid, .two-col, .contact-wrapper, .story-content, .team-card.founder, .comparison-grid, .content-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  body { overflow-wrap: anywhere; }
+  input, select, textarea { width: 100%; min-width: 0; }
+}
+/* Respect a visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Accessible captions and labels that remain available to assistive technology. */
+.a11y-visually-hidden, .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Keep mobile menu controls visibly identifiable even when an icon font is unavailable. */
+button.burger { position: relative; }
+button.burger::before { content: "☰"; display: inline-block; font-family: Arial, sans-serif; font-size: 1.25rem; line-height: 1; color: currentColor; }
+button.burger > i { display: none !important; }
+  </style>
+<style id="ranking-hours-accessibility-v79">
+   /* Ranking Hours V79: site-wide accessibility and contrast refinements */
+html { scroll-behavior: auto !important; }
+:where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 5;
+}
+body.a11y-theme-dark :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline-color: #facc15 !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+}
+:where(button, input[type="button"], input[type="submit"], input[type="reset"], select, summary, [role="button"], [role="tab"]) { min-height: 44px; }
+:where(input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="number"], select, textarea) {
+  font: inherit;
+  max-width: 100%;
+}
+body.a11y-theme-light :where(input, select, textarea) {
+  color: #1e293b;
+  border-color: #64748b;
+}
+body.a11y-theme-dark :where(input, select, textarea) {
+  color: #f8fafc;
+  border-color: #94a3b8;
+}
+body.a11y-theme-light :where(input, textarea)::placeholder { color: #475569 !important; opacity: 1 !important; }
+body.a11y-theme-dark :where(input, textarea)::placeholder { color: #cbd5e1 !important; opacity: 1 !important; }
+:where(button, input, select, textarea) { accent-color: #1456a0; }
+:where(table) { border-collapse: collapse; }
+:where(th, td) { overflow-wrap: anywhere; }
+:where(img, video, canvas, iframe) { max-width: 100%; }
+@media (max-width: 760px) {
+  :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+  :where(header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav) { max-width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 3px solid Highlight !important; box-shadow: none !important; }
+  :where(button, input, select, textarea) { border: 1px solid ButtonText; }
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+
+
+body.a11y-theme-light main h3 { color:#8a4b00 !important; }
+body.a11y-theme-light main h3:nth-of-type(3n) { color:#0f766e !important; }
+body.a11y-theme-light footer.site-footer :is(p,li,span,small,div) { color:#d1d5db !important; }
+body.a11y-theme-light footer.site-footer a { color:#bfdbfe !important; text-decoration:underline !important; }
+  </style>
+<style id="ranking-hours-v79-skip-focus-final">
+   /* Keep the skip link visibly on-screen and unmistakably focused on every theme. */
+body.a11y-theme-light a.skip-link:focus, body.a11y-theme-light a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #005fcc !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #ffffff !important; background:#102a56 !important; color:#ffffff !important;
+}
+body.a11y-theme-dark a.skip-link:focus, body.a11y-theme-dark a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #facc15 !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #111827 !important; background:#102a56 !important; color:#ffffff !important;
+}
+  </style>
+<style id="rh-testing-record-style">
+.rh-testing-record{max-width:1080px;width:92%;margin:20px auto 28px;padding:17px 20px;background:#f7f9fc;border:1px solid #c9d1db;border-left:4px solid #d97b2b;border-radius:8px;color:#263449}
+.rh-testing-record h2{margin:0 0 11px;font-size:1.16rem;line-height:1.3;color:#122a4d}
+.rh-testing-record dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 16px}
+.rh-testing-record dl>div{min-width:0}
+.rh-testing-record dt{font-weight:700;color:#122a4d;margin:0 0 3px}
+.rh-testing-record dd{margin:0;color:#3f4c5f;line-height:1.48;font-size:.9rem}
+.rh-testing-record-note{margin:11px 0 0;padding-top:9px;border-top:1px solid #d8e0e9;color:#475569;font-size:.84rem;line-height:1.45}
+@media(max-width:680px){.rh-testing-record dl{grid-template-columns:1fr}.rh-testing-record{padding:15px}}
+</style><meta content="Abdulloh Mahmudov" name="author"/><link href="https://ranking-hours.uz/feed.xml" rel="alternate" title="Ranking Hours" type="application/rss+xml"/><link href="rh-design-refinement.css" rel="stylesheet"/>
+<link href="rh-design-v135.css" rel="stylesheet"/><link href="rh-v144-quality.css" rel="stylesheet"/>
+<link href="rh-decision-matrix.css" rel="stylesheet"/></head>
+<body class="a11y-theme-dark">
+<a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+<header class="navbar">
+<div class="nav-inner">
+<a class="nb-logo" href="/">
+     Ranking
+     <span>
+      Hours
+     </span>
+</a>
+<nav aria-label="Primary navigation" class="nb-links">
+<a href="/">
+      Home
+     </a>
+<a aria-current="page" class="active" href="comparison-guides.html">
+      Comparisons
+     </a>
+<a href="categories.html">
+      Categories
+     </a> <a href="tools.html"> Tools </a>
+<a href="about-us.html">
+      About
+     </a>
+<a class="nb-cta" href="contact.html">
+      Contact
+     </a>
+</nav>
+</div>
+</header>
+<main class="wrap" id="main-content" tabindex="-1">
+<section class="hero">
+<span class="eyebrow">
+<i aria-hidden="true" class="fas fa-wifi">
+</i>
+     Networking · Wireless Standards
+    </span>
+<h1>
+     Wireless standards explained: what Wi-Fi and Bluetooth numbers actually mean at home
+    </h1>
+<p class="rh-editorial-byline">Written and researched by <a href="about-us.html#editor">Abdulloh Mahmudov</a> · <a href="about-us.html#editor">Author background &amp; qualifications</a> · <a href="methodology.html#editorial-accountability">Editorial method</a></p>
+<p class="rh-editorial-date">Last updated: 8 December 2026 · About 14 min read</p>
+<p class="lead">
+     Wireless products are often sold on a single headline speed. In practice, range, frequency band, interference and the oldest device on your network usually decide what you actually experience — not the number on the box. This guide breaks down what each standard actually changes, so a comparison between two products can rest on the details that matter rather than a single marketing figure.
+    </p>
+</section>
+<aside aria-label="Before you buy where you live" class="rh-market-note"><h2 class="rh-market-note-heading">
+     Before you buy where you live
+    </h2><p>US prices are reference points. In Uzbekistan, check your internet provider's router requirements, connection type and actual speed tier before buying a Wi-Fi 6 or Wi-Fi 7 model; a new router cannot increase the speed delivered by the line. Compare coverage through the walls in your home, Ethernet ports for a TV or PC, and whether mesh units can be added later. For mains-powered routers, check the supplied adapter's input range and plug.</p></aside>
+<figure class="rh-fig">
+<img alt="Diagram of 2.4 GHz and 5 GHz Wi-Fi range" decoding="async" fetchpriority="high" height="300" loading="eager" src="wifi-bands.jpg" width="640"/>
+<figcaption>
+     Illustration: the 2.4 GHz band reaches further, the 5 GHz band is faster up close.
+    </figcaption>
+</figure>
+<article>
+<p>
+     "Wireless" covers a wide range of very different technologies sharing one label — home Wi-Fi, Bluetooth accessories, smart-home sensors, and cellular data all get described with the same word, but they solve different problems and shouldn't be compared against each other using the same numbers. This guide focuses on the two most common ones people actually shop for: Wi-Fi for home networking, and Bluetooth for connecting nearby accessories, with a shorter look at the smart-home protocols that increasingly sit alongside both. The goal isn't to memorise every acronym, but to know which numbers on a box actually predict how a product will behave in your specific home.
+    </p>
+<p>
+     Bluetooth range is not one fixed distance. The Bluetooth SIG notes that practical range can vary from less than a metre to more than a kilometre depending on radio design, transmit power, antenna, receiver sensitivity, obstacles and interference. Treat a maker’s quoted range as a best-case test, not a guarantee through walls.
+    </p>
+<h2>
+     Wi-Fi generations: what actually changed each time
+    </h2>
+<p>
+     Wi-Fi generations used to carry technical names like 802.11n or 802.11ac, which told you almost nothing without looking them up. The industry later switched to simple numbers — Wi-Fi 4, 5, 6, 6E, and 7 — corresponding to those same technical standards, which at least makes it obvious which generation is newer. Each generation has generally improved three things: maximum theoretical speed, how many devices a router can serve efficiently at once, and power efficiency for connected devices. Understanding roughly what changed at each step makes it much easier to judge whether a specific upgrade is actually worth paying for, rather than assuming newer automatically means meaningfully better for your particular setup.
+    </p>
+<p aria-hidden="true" class="rh-table-hint">On a small screen, scroll within this table to view all columns.</p><div aria-label="Scrollable table: Wi-Fi generations: what actually changed each time — data table" class="rh-table-scroll" role="region" tabindex="0"><table class="gen-table">
+<caption class="a11y-visually-hidden">
+      Wi-Fi generations: what actually changed each time — data table
+     </caption>
+<tr>
+<th scope="col">
+       Generation
+      </th>
+<th scope="col">
+       Also known as
+      </th>
+<th scope="col">
+       Main improvement
+      </th>
+</tr>
+<tr>
+<td>
+       Wi-Fi 4
+      </td>
+<td>
+       802.11n
+      </td>
+<td>
+       Introduced multiple antennas (MIMO) for better throughput
+      </td>
+</tr>
+<tr>
+<td>
+       Wi-Fi 5
+      </td>
+<td>
+       802.11ac
+      </td>
+<td>
+       Much higher speeds on the 5GHz band
+      </td>
+</tr>
+<tr>
+<td>
+       Wi-Fi 6
+      </td>
+<td>
+       802.11ax
+      </td>
+<td>
+       Far better performance with many connected devices at once
+      </td>
+</tr>
+<tr>
+<td>
+       Wi-Fi 6E
+      </td>
+<td>
+       802.11ax (6GHz)
+      </td>
+<td>
+       Added the less-crowded 6GHz band
+      </td>
+</tr>
+<tr>
+<td>
+       Wi-Fi 7
+      </td>
+<td>
+       802.11be
+      </td>
+<td>
+       Adds Multi-Link Operation and 4K-QAM; optional 320MHz channels are available only in 6GHz where local rules permit. Real gains depend on router, client and region.
+      </td>
+</tr>
+</table></div>
+<h2>
+     Frequency bands: the trade-off that matters more than the generation number
+    </h2>
+<div class="band-grid">
+<div class="band-card band-24">
+<h3>
+       2.4GHz
+      </h3>
+<p>
+       Longest range and best at passing through walls, but the most crowded band — shared with older devices, some cordless phones, and microwave interference. Lower maximum speed.
+      </p>
+</div>
+<div class="band-card band-5">
+<h3>
+       5GHz
+      </h3>
+<p>
+       Shorter range than 2.4GHz but much less congested and considerably faster. The practical default for most modern devices in typical homes.
+      </p>
+</div>
+<div class="band-card band-6">
+<h3>
+       6GHz
+      </h3>
+<p>
+       Requires Wi-Fi 6E or 7 support on both router and device. Availability of 6 GHz channels depends on local radio regulations and the country/region variant of the router and client. It can be fast and less congested where enabled, but usually has shorter practical range through walls.
+      </p>
+</div>
+</div>
+<div class="callout">
+     A rule of thumb: use 2.4GHz for devices that are far from the router or don't need much bandwidth (smart plugs, sensors, some printers), and 5GHz or 6GHz for anything nearby that streams video, games, or transfers large files.
+    </div>
+<h2>
+     Bluetooth versions and what they're actually for
+    </h2>
+<p>
+     Bluetooth solves a different problem than Wi-Fi — short-range connections between nearby devices, like a phone and a pair of earbuds, rather than a shared home network. Bluetooth version numbers (4.0, 5.0, 5.2, 5.3, and so on) mostly track improvements to range, power efficiency, and data throughput for accessories, along with newer features like Bluetooth LE Audio, which allows multiple people to connect to the same audio source and generally improves battery life for audio accessories compared to older Bluetooth audio profiles. Bluetooth's low power draw is also why it's the connection of choice for fitness trackers, smartwatches and other small battery-constrained accessories, where Wi-Fi's higher power requirements would drain a small battery far too quickly for practical daily use.
+    </p>
+<p id="bluetooth-7-0-note">
+     A current standards note: the Bluetooth SIG published Core Specification 7.0 on 2 November 2026. That is a standards release, not a promise that a phone, laptop or speaker already implements every new feature. When shopping, check the exact capabilities listed for both devices and the profile or codec you need; a larger version number by itself does not guarantee better sound, longer range or lower latency.
+    </p>
+<h2>
+     Real-world range and interference
+    </h2>
+<p>
+     Manufacturers usually measure range and peak speed in controlled conditions with few obstacles. Those figures are useful for comparing capabilities, but they cannot predict coverage in every home. Walls, floors, furniture and nearby networks all affect the signal; dense materials such as concrete, brick and metal can be especially difficult for Wi-Fi. A router that works well in an open-plan flat may need help reaching rooms on another floor. If coverage is weak, map where it drops before buying new hardware: placement, building materials and interference may be the real issue.
+    </p>
+<h2>
+     Single router versus mesh systems
+    </h2>
+<p>
+     A single router placed centrally works fine for small apartments and single-story homes with a simple layout. Larger homes, multi-story houses, and homes with unusual layouts or thick interior walls generally benefit from a mesh system — multiple coordinated access points spread through the space that hand devices off between nodes as you move around, rather than relying on one router's range to cover everywhere. Mesh systems solve the dead-zone problem more reliably than a single powerful router, because the underlying issue in a large or oddly shaped home is usually about coverage area rather than raw router power.
+    </p>
+<h2>
+     Security standards worth knowing
+    </h2>
+<p>
+     WPA3 is the current wireless security standard and offers meaningfully stronger protection than the older WPA2, particularly against offline password-guessing attacks. Most routers and devices from the past several years support it, though some older smart-home devices still only support WPA2, which can force a choice between security and compatibility on a single network — a reasonable workaround is running a separate guest network on WPA2 specifically for older devices that can't support WPA3, keeping the main network on the stronger standard. It's also worth changing a router's default administrator password during setup, since that credential, not the Wi-Fi password itself, is what controls the router's settings and is the more commonly overlooked security gap in home networks.
+    </p>
+<h2>
+     Smart-home protocols beyond Wi-Fi and Bluetooth
+    </h2>
+<p>
+     A growing number of smart-home devices — locks, sensors, light bulbs — use dedicated low-power protocols instead of Wi-Fi, mainly because these protocols use far less battery and handle large numbers of simple devices more efficiently than a home Wi-Fi network was designed to. Adding dozens of Wi-Fi-connected sensors directly to a home router can also degrade overall network performance, since each device consumes a small amount of the router's management overhead regardless of how little data it actually sends — a factor dedicated low-power mesh protocols were specifically designed to avoid.
+    </p>
+<div class="protocol-grid">
+<div class="protocol">
+<h3>
+       Zigbee
+      </h3>
+<p>
+       An established mesh protocol widely used for lights, sensors and locks. Requires a hub or bridge to connect to the internet.
+      </p>
+</div>
+<div class="protocol">
+<h3>
+       Z-Wave
+      </h3>
+<p>
+       Similar purpose to Zigbee, using a different radio frequency less prone to Wi-Fi interference. Also hub-dependent.
+      </p>
+</div>
+<div class="protocol">
+<h3>
+       Thread
+      </h3>
+<p>
+       A newer, IP-based mesh protocol built for low power draw, increasingly built into modern smart-home hubs and speakers.
+      </p>
+</div>
+<div class="protocol">
+<h3>
+       Matter
+      </h3>
+<p>
+       Not a radio protocol itself, but a compatibility standard letting devices from different brands work together regardless of which radio protocol they use underneath.
+      </p>
+</div>
+</div>
+<h2>
+     Diagnosing a weak connection
+    </h2>
+<p>
+     Before assuming new hardware is needed, a few checks can identify the actual bottleneck. Confirm which band a struggling device is connected to — a device stuck on a congested 2.4GHz channel will underperform regardless of how capable the router is. Check for physical obstructions between the router and the affected area, particularly anything metal or concrete. Count connected devices; a network with far more devices than the router or plan was designed to serve efficiently will show slowdowns that look like a range problem but are actually a capacity problem. And check firmware — outdated router firmware is a surprisingly common, easily fixed cause of instability that gets misdiagnosed as a hardware limitation. A factory reset followed by a fresh setup, while inconvenient, also resolves a surprising number of persistent, hard-to-diagnose issues that accumulate on a router left running for years without ever being restarted.
+    </p>
+<h2>
+     Extenders, powerline adapters and mesh: what actually fixes a dead zone
+    </h2>
+<p>
+     When a single router doesn't reach every corner of a home, there are three common fixes, and they aren't equally effective. A traditional Wi-Fi extender rebroadcasts the existing signal from a plug-in unit partway between the router and the dead zone, which helps but typically halves the available bandwidth for anything connected through it, since the extender has to both receive and retransmit on the same radio. Powerline adapters send network data over a home's existing electrical wiring instead, which can work surprisingly well in older homes with troublesome wireless obstructions, but performance varies a lot depending on the home's wiring age and quality, and it's unpredictable without testing in the specific house.
+    </p>
+<h2>
+     Public Wi-Fi and everyday privacy
+    </h2>
+<p>
+     Public Wi-Fi networks in cafes, airports and hotels are convenient but inherently less trustworthy than a home network, since anyone else on the same public network is, technically, sharing that local network space with you. Most modern websites and apps now encrypt their own traffic by default, which limits how much a nearby stranger can actually see even on an open network, but it's still sensible caution to avoid logging into sensitive accounts — banking in particular — on an unfamiliar open network without added protection. A VPN routes your traffic through an encrypted tunnel to a separate server, adding a meaningful layer of protection on public networks specifically; it's less necessary, though still a personal privacy choice, on a home network you already control and trust.
+    </p>
+<h2>
+     Choosing a router: a practical shortlist
+    </h2>
+<p>
+     With generations, bands and mesh systems all in play, it helps to narrow a router purchase down to a few concrete questions rather than chasing the highest number on a box. How many square metres or square feet does the space actually cover, and how many floors? How many devices connect at once during a typical evening — a single-person apartment and a family home with a dozen smart-home devices have very different real needs. Do any existing devices require specific band or security-standard support that would rule out the newest hardware? And is a wired Ethernet run realistic to at least one central point, which meaningfully simplifies mesh backhaul and improves reliability for fixed devices regardless of which router or mesh system gets chosen.
+    </p>
+<h2>
+     Where wireless technology is heading
+    </h2>
+<p>
+     Wi-Fi 7 is still rolling out across routers and devices, and its main advantages — even higher throughput and lower latency through techniques like combining multiple frequency bands for a single connection — will matter most to households with heavy simultaneous demands: 4K or 8K streaming, competitive online gaming, and large file transfers happening at the same time across many devices. For typical browsing, video calls and standard streaming, the improvement over a well-set-up Wi-Fi 6 network is unlikely to be dramatic in the near term, which is worth keeping in mind before treating the newest generation as an urgent upgrade rather than a gradual, device-driven transition. As with previous generations, the real-world benefit will arrive gradually, as more everyday devices — not just flagship phones and routers — ship with support for the newer standard built in.
+    </p>
+<h2>
+     Common misconceptions
+    </h2>
+<p>
+     A newer Wi-Fi number does not guarantee better coverage through walls. A faster Bluetooth version does not by itself improve audio quality; codec, source and headphones matter. Mesh is not always the answer to a weak connection—first check router placement, interference, backhaul and the internet connection itself.
+    </p>
+<h2>
+     Questions about Wireless standards explained: what Wi-Fi and Bluetooth numbers actually…
+    </h2>
+<div class="faq-row">
+<h3>
+      Do I need Wi-Fi 6E or Wi-Fi 7 right now?
+     </h3>
+<p>
+      Only if you own recent devices that support it and live somewhere with heavy Wi-Fi congestion on the older bands. For most households, Wi-Fi 6 already solves the more common problem of many devices connected at once.
+     </p>
+</div>
+<div class="faq-row">
+<h3>
+      Why does my Wi-Fi work in one room but not another?
+     </h3>
+<p>
+      Usually walls, floors, or the distance from the router — 5GHz and especially 6GHz signals lose strength passing through obstructions much faster than 2.4GHz. A mesh system or a wired backhaul access point often solves this more reliably than a single stronger router.
+     </p>
+</div>
+<div class="faq-row">
+<h3>
+      Does a newer Bluetooth version mean better sound quality?
+     </h3>
+<p>
+      Not directly — sound quality depends more on the audio codec used (like LDAC or AAC) than the Bluetooth version itself. A newer Bluetooth version mainly improves range, connection stability, and battery efficiency.
+     </p>
+</div>
+<div class="faq-row">
+<h3>
+      Is a Wi-Fi extender or a mesh system the better fix for a dead zone?
+     </h3>
+<p>
+      For a small dead zone, an extender may be an inexpensive fix. Performance depends on whether it uses a shared or dedicated radio, its placement and whether it has wired backhaul; some single-radio repeaters reduce available throughput, but it is not accurate to say every extender automatically halves bandwidth. For larger homes, compare a well-placed mesh system or wired access point.
+     </p>
+</div>
+<div class="faq-row">
+<h3>
+      Do I need a VPN on my home Wi-Fi?
+     </h3>
+<p>
+      Not usually, if your home network already uses WPA3 or WPA2 with a strong password. VPNs matter more on public networks — cafes, airports, hotels — where you don't control who else is on the same network.
+     </p>
+</div>
+<div class="checklist">
+<h2>
+      Practical checklist before buying wireless gear
+     </h2>
+<ul>
+<li>
+       Check which Wi-Fi generation your existing devices actually support before paying for the newest router standard.
+      </li>
+<li>
+       Identify walls, floors, and metal or concrete obstructions between the router and the areas that need coverage.
+      </li>
+<li>
+       Consider a mesh system for multi-story homes or unusual layouts instead of one more powerful single router.
+      </li>
+<li>
+       Use Ethernet for fixed devices where practical to free up wireless capacity for everything else.
+      </li>
+<li>
+       Confirm WPA3 support, and isolate older devices on a separate guest network if needed.
+      </li>
+</ul>
+</div>
+</article>
+<style>
+    .rr-box{max-width:1080px;width:92%;margin:36px auto;padding:18px 20px;border:1px solid rgba(128,128,128,.35);border-radius:12px}.rr-box h2{font-size:1.15rem;margin:0 0 10px}.rr-box ul{margin:0;padding-left:20px}.rr-box li{margin:6px 0}.rr-box a{text-decoration:underline}
+   </style>
+<section aria-label="More guides for Wireless standards explained: what Wi-Fi and Bluetooth numbers actually…" class="rr-box">
+<h2>
+     More guides for Wireless standards explained: what Wi-Fi and Bluetooth numbers actually…
+    </h2>
+<ul>
+<li>
+<a href="airpods-pro-3-vs-sony-wf-1000xm6.html">
+       AirPods Pro 3 vs Sony WF-1000XM6: Which Earbuds Win in 2026
+      </a>
+</li>
+<li>
+<a href="headphone-comparison.html">
+       Sony WH-1000XM5 vs AirPods Max 2: Headphones Comparison
+      </a>
+</li>
+<li>
+<a href="podcast-and-streaming-gear.html">
+       Podcast &amp; Streaming Equipment Guide: What to Buy First
+      </a>
+</li>
+<li>
+<a href="audio-buying-guide.html">
+       Audio buying guide
+      </a>
+      (all guides in this category)
+     </li>
+<li>
+<a href="how-to-choose.html">
+       How to choose: a practical buyer's guide
+      </a>
+</li>
+</ul>
+</section>
+<section aria-labelledby="rh-original-analysis-wifi-and-bluetooth-guide" class="rh-original-analysis">
+<p class="rh-analysis-kicker">
+     How I would decide
+    </p>
+<h2 id="rh-original-analysis-wifi-and-bluetooth-guide">
+     Troubleshoot the complete connection path before buying a faster router or accessory.
+    </h2>
+<p>
+     Wireless problems are often caused by the client device, placement, interference, software or the internet connection—not simply an old Wi-Fi or Bluetooth version printed on the box.
+    </p>
+<ul>
+<li>
+<strong>
+       Find where the slowdown begins.
+      </strong>
+      Test internet speed beside the router and in the problem room, then compare a wired connection if possible. If wired is also slow, replacing Wi-Fi hardware may not fix the ISP or modem bottleneck.
+     </li>
+<li>
+<strong>
+       Check the whole Wi-Fi link.
+      </strong>
+      The router, client radio, band, channel width, mesh backhaul and walls all matter. A Wi-Fi 7 router does not give a Wi-Fi 5 phone Wi-Fi 7 capability; both ends must support the feature.
+     </li>
+<li>
+<strong>
+       Verify Bluetooth profiles and codecs.
+      </strong>
+      Check that both devices support the same codec or profile and that the operating system actually selects it. Bluetooth version numbers alone do not guarantee a particular audio codec, range or low latency.
+     </li>
+<li>
+<strong>
+       Test in the real location.
+      </strong>
+      Repeat the same call, stream or file transfer at the same position and time. Note nearby networks, USB 3 devices, walls and distance; update firmware and remove obsolete pairings before concluding the hardware is faulty.
+     </li>
+</ul>
+<section aria-labelledby="rh-testing-record-heading" class="rh-testing-record" id="research-basis">
+<h2 id="rh-testing-record-heading">How this comparison was researched and evaluated</h2>
+<dl><div><dt>Products or models</dt><dd>Wi-Fi routers, client devices and Bluetooth products/standards discussed in the guide; protocol version and radio environment matter.</dd></div><div><dt>Sources of the analysis</dt><dd>IEEE and Bluetooth SIG materials, vendor support pages and router/device documentation establish protocol capabilities and compatibility. Independent throughput tests are useful only when their router, client, band, channel width, distance and environment are stated. This guide does not perform a radio-frequency survey in a reader's home or promise a particular speed through walls and interference.</dd></div><div><dt>Fairness conditions</dt><dd>Relevant comparison controls: protocol generation, router/client capability, band/channel width, distance, interference, obstacles, antenna layout, Bluetooth codec and connected device all affect observed connectivity; standard names alone do not predict throughput.</dd></div><div><dt>From evidence to decision</dt><dd>Connection experience depends on both router and client capability, protocol version, bands, distance, interference and obstacles. A Wi-Fi or Bluetooth version number alone cannot guarantee a particular real-world speed or range.</dd></div><div><dt>What is not covered</dt><dd>No RF survey or controlled throughput test was conducted in a reader's home. Real speed and range depend on both ends of the connection, router placement, channel use, walls, interference, firmware and the internet service itself.</dd></div><div><dt>Try it yourself</dt><dd>Use the same router and client devices, then repeat pairing and connection checks at the same locations and through the same walls. Note the band, channel width, distance and nearby interference. Do not claim throughput or latency without a repeatable measurement setup and recorded results.</dd></div><div><dt>Source roles and limits</dt><dd>Primary reference: Bluetooth SIG: what affects Bluetooth range (bluetooth.com). Use it for the publisher's stated specification, feature or policy—not as independent proof of real-world performance. Independent coverage: Zamin.uz (zamin.uz). Any measurements or scores belong to that publisher's own sample, version, method and date; they are not Ranking Hours test results. Local-market context: Kun.uz reported (kun.uz). Use each source only for the claim it actually documents. Local reporting describes the event and date reported; seller listings show asking prices or advertised stock, not a guaranteed final price, authorised status or warranty. Match the exact model, year, region, software or firmware version and test conditions, then verify current local price, availability and warranty terms separately.</dd></div><div><dt>When the recommendation changes</dt><dd>Do not replace the router until a wired test shows that the internet connection itself is healthy. Match both the router and client-device capabilities, then test placement and interference in the rooms where the connection is weak.</dd></div></dl>
+<div class="rh-record-integrity-note" role="note"><h3>Scope of this note</h3><p>Wireless range is not a fixed number. Router placement, wall materials, neighbouring networks, antenna design, device power, Bluetooth version and interference all matter; published maximum rates describe ideal conditions and should not be read as a promise for a typical home.</p></div></section>
+<h3>
+     When my pick would flip
+    </h3>
+<p>
+     The solution changes once you identify which link in the connection path is failing: internet service, router, access point, client adapter, interference or software. Test near the router and at the problem location with the same device before buying new hardware.
+    </p>
+</section>
+<section aria-labelledby="rh-local-h" class="rh-local-reality" style="max-width:900px;margin:30px auto;padding:18px 22px;border:1px solid rgba(128,128,128,.32);border-left:4px solid #0f766e;border-radius:12px;line-height:1.75"><h2 id="rh-local-h">What Uzbekistan’s internet speeds mean for your router choice</h2><p><small>Checked on 21 November 2026. Prices change; treat them as references.</small></p><p><strong>The national picture.</strong> In the Speedtest Global Index for August 2026, Uzbekistan’s average fixed download speed was 94.50 Mbit/s, which <a href="https://kun.uz/news/2026/09/24/ozbekiston-simli-internet-tezligi-boyicha-mdhda-birinchi-oringa-chiqdi" rel="noopener noreferrer" target="_blank">Kun.uz reported</a> as first in the CIS, and the average mobile speed was 65.27 Mbit/s, up from 51.42 at the start of the year (<a href="https://zamin.uz/uz/ozbekiston/221541-internet-tezligi-boyicha-reytingda-ozbekistonning-orni-malum-boldi.html" rel="noopener noreferrer" target="_blank">Zamin.uz</a>).</p><p><strong>What that means for a router.</strong> On a plan around 100 Mbit/s, a competent Wi-Fi 6 router already uses the whole connection, and walls, distance and placement matter more than the Wi-Fi generation. A Wi-Fi 7 router pays off mainly if you buy a much faster plan or move large files between local devices. For a flat or house with thick walls, a mesh kit or a second access point usually helps more than the most expensive single router.</p><p><strong>Mobile data as a backup.</strong> With mobile averaging about 65 Mbit/s, a phone hotspot is a reasonable fallback for work calls when the fixed line drops. Check your plan’s hotspot rules and data cap first.</p></section><aside aria-label="About the author" class="rh-author-card" style="max-width:900px;margin:32px auto;padding:18px 22px;border:1px solid rgba(128,128,128,.32);border-radius:12px;line-height:1.7"><strong>Written by <a href="about-us.html#editor">Abdulloh Mahmudov</a></strong><br/>The guide explains wireless standards, frequency bands, interference, device limitations, range and real-world throughput. <a href="about-us.html#editor">More about the author</a> · <a href="https://www.instagram.com/abdullohbek22/" rel="me noopener noreferrer" target="_blank">Instagram</a> · <a href="https://t.me/abdullohbek22" rel="me noopener noreferrer" target="_blank">Telegram</a> · <a href="methodology.html">How Ranking Hours works</a></aside>
+<section aria-labelledby="buyer-workbench-wifi-and-bluetooth-guide" class="rh-buyer-workbench">
+<p class="rh-buyer-workbench__eyebrow">Your pre-purchase checklist</p>
+<h2 id="buyer-workbench-wifi-and-bluetooth-guide">Diagnose the weak connection before replacing the router</h2>
+<p class="rh-buyer-workbench__intro">A slow connection can come from the internet plan, router placement, interference or one device. A short diagnosis helps avoid buying mesh hardware that cannot fix the real cause.</p>
+<div class="rh-buyer-workbench__grid"><article class="rh-buyer-workbench__card"><h3>Compare wired and wireless speed</h3><p>Run a test from a computer connected by Ethernet, then repeat near the router and in the problem room. If the wired result is already poor, contact the provider before changing Wi-Fi equipment.</p></article><article class="rh-buyer-workbench__card"><h3>Map the signal through the home</h3><p>Notice walls, floors, mirrors and large appliances between the router and the weak area. Move the router to an open, central position where possible before adding another access point.</p></article><article class="rh-buyer-workbench__card"><h3>Check device and security compatibility</h3><p>Confirm the Wi-Fi bands and security modes supported by older devices. For Bluetooth, check the device’s supported profiles and codec needs rather than assuming a higher version number guarantees every feature.</p></article></div>
+<p class="rh-buyer-workbench__takeaway">Change one thing at a time and retest from the same location. The goal is reliable coverage where you use devices, not the biggest number on a router box.</p>
+</section><section aria-labelledby="rh-reader-matrix-wifi-and-bluetooth-guide-html-title" class="rh-decision-matrix" data-option-count="2" data-rh-decision-matrix="" id="rh-reader-matrix-wifi-and-bluetooth-guide-html">
+<p class="rh-decision-matrix__eyebrow">Interactive reader tool · your inputs only</p>
+<h2 id="rh-reader-matrix-wifi-and-bluetooth-guide-html-title">Build a decision scorecard for your shortlist</h2>
+<p class="rh-decision-matrix__intro">Start your decision with router and client standards and home layout and barriers. Router and client standards: List the Wi-Fi/Bluetooth versions supported by every device; a newer router cannot give an older client features it lacks. Home layout and barriers: Consider distance, walls, floors, interference and router placement rather than relying on theoretical maximum range. Set each importance weight for your own use. Leave an option as “Not assessed” when the guide or your own checks do not give you enough evidence; the tool will exclude that factor for every option instead of treating a guess as a score.</p>
+<div aria-label="Score scale" class="rh-decision-matrix__scale"><span><strong>1</strong> Poor fit</span><span><strong>3</strong> Acceptable</span><span><strong>5</strong> Strong fit</span><span>Importance: 1 low → 5 essential</span></div>
+<div aria-label="Scrollable reader decision scorecard" class="rh-decision-matrix__table-wrap" role="region" tabindex="0">
+<table class="rh-decision-matrix__table"><thead><tr><th scope="col">Decision factor</th><th scope="col">What to check</th><th scope="col">Importance</th><th scope="col">Network setup A</th><th scope="col">Network setup B</th></tr></thead><tbody><tr data-rh-matrix-row=""><th scope="row">Router and client standards</th><td>List the Wi-Fi/Bluetooth versions supported by every device; a newer router cannot give an older client features it lacks.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-w">Importance for Router and client standards</label><select aria-label="Importance: Router and client standards" class="rh-matrix-weight" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-o0">Network setup A fit for Router and client standards</label><select aria-label="Network setup A: Router and client standards" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-o1">Network setup B fit for Router and client standards</label><select aria-label="Network setup B: Router and client standards" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r1-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Home layout and barriers</th><td>Consider distance, walls, floors, interference and router placement rather than relying on theoretical maximum range.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-w">Importance for Home layout and barriers</label><select aria-label="Importance: Home layout and barriers" class="rh-matrix-weight" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-o0">Network setup A fit for Home layout and barriers</label><select aria-label="Network setup A: Home layout and barriers" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-o1">Network setup B fit for Home layout and barriers</label><select aria-label="Network setup B: Home layout and barriers" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r2-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Mesh, backhaul and congestion</th><td>Check whether mesh nodes use wired or wireless backhaul and how many devices share the network at busy times.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-w">Importance for Mesh, backhaul and congestion</label><select aria-label="Importance: Mesh, backhaul and congestion" class="rh-matrix-weight" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-o0">Network setup A fit for Mesh, backhaul and congestion</label><select aria-label="Network setup A: Mesh, backhaul and congestion" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-o1">Network setup B fit for Mesh, backhaul and congestion</label><select aria-label="Network setup B: Mesh, backhaul and congestion" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r3-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Real task performance</th><td>Assess the tasks that matter—calls, streaming, file transfer or gaming—and use tests that state distance and conditions.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-w">Importance for Real task performance</label><select aria-label="Importance: Real task performance" class="rh-matrix-weight" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-o0">Network setup A fit for Real task performance</label><select aria-label="Network setup A: Real task performance" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-o1">Network setup B fit for Real task performance</label><select aria-label="Network setup B: Real task performance" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-wifi-and-bluetooth-guide-html-r4-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr></tbody></table>
+</div>
+<div class="rh-decision-matrix__actions"><button class="rh-matrix-calculate" type="button">Calculate my fit</button><button class="rh-matrix-reset" type="button">Clear scores</button></div>
+<div aria-atomic="true" aria-live="polite" class="rh-decision-matrix__result" tabindex="-1"><p>Choose scores for at least one complete factor, then calculate. The result reflects your own priorities, not a universal winner.</p></div>
+<p class="rh-decision-matrix__fineprint">The result is a weighted average of scores you enter. If any option is unassessed for a factor, that factor is omitted for all options. This is a personal planning aid—not a Ranking Hours rating, independent test, product guarantee or buying instruction. The scorecard runs in your browser; entries are not saved, sent to a server or used for advertising.</p>
+</section>
+<section aria-labelledby="rh-sources-title" class="rh-sources" id="research-sources" style="max-width:960px;margin:38px auto;padding:20px 24px;border:1px solid rgba(128,128,128,.38);border-radius:12px;font-size:.95rem;line-height:1.7;">
+<h2 id="rh-sources-title" style="font-size:1.25rem;margin:0 0 10px;">
+     Source notes for Wireless standards explained: what Wi-Fi and Bluetooth numbers actually…
+    </h2><div aria-label="How source labels should be interpreted" class="rh-source-role-legend">Source labels: <span class="rh-source-role-legend-item rh-source-role-official" title="Published features and terms, not a hands-on test.">Official product / service source</span> · <span class="rh-source-role-legend-item rh-source-role-independent" title="The publisher’s own sample, version, method and date.">Independent review / analysis</span> · <span class="rh-source-role-legend-item rh-source-role-public" title="Applicable rules or standards, with jurisdiction and date.">Public authority / technical standard</span> · <span class="rh-source-role-legend-item rh-source-role-market" title="A dated asking price or listing, not a sale or warranty guarantee.">Seller / market listing</span> · <span class="rh-source-role-legend-item rh-source-role-context" title="Secondary reporting, databases or community context; not primary proof or a controlled test.">Context / industry reporting</span></div>
+<p>
+<a data-rh-source-role="public" href="https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/" rel="noopener noreferrer" target="_blank">
+      Bluetooth SIG: what affects Bluetooth range
+     </a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span> 
+     — explains why range varies by implementation and environment.
+    </p>
+<p class="rh-evidence-map">Reference list coverage: 0 official product or service sources; 0 independent reviews or analyses; 5 public-authority or technical-standard references; 0 seller or market listings; 0 secondary context sources (5 linked entries). No independent review or product-performance test is listed here, so this guide does not claim a measured winner. These labels describe the role of each listed reference; they are not a quality score or blanket proof of every claim. Match the exact model, region, version, test method and publication date. A seller listing, when included, records what was advertised at the time; it does not prove a completed sale, genuine stock or an official local warranty.</p>
+<p style="margin:0 0 10px;">
+     Bluetooth SIG and Wi-Fi Alliance documentation are the primary references for standard terminology and feature families. Real-world throughput and range figures from reviews should state the band, channel width, device pair, distance and environment.
+    </p>
+<ul style="margin:0;padding-left:21px;">
+<li style="margin:9px 0;">
+<a data-rh-source-role="public" href="https://www.bluetooth.com/learn-about-bluetooth/tech-overview/" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;" target="_blank">
+       Bluetooth SIG: technology overview
+      </a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span> 
+      — Standards-body explanation of Bluetooth technology and terminology.
+     </li>
+<li style="margin:9px 0;">
+<a data-rh-source-role="public" href="https://standards.ieee.org/ieee/802.11be/7516/" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;" target="_blank">
+       IEEE 802.11be-2024: the Wi-Fi 7 amendment
+      </a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span> 
+      — Official IEEE standard record for the 802.11be-2024 amendment, commonly known as Wi-Fi 7.
+     </li>
+<li>
+<a data-rh-source-role="public" href="https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core_v7.0/out/en/index-en.html" rel="noopener noreferrer" target="_blank">
+       Bluetooth SIG: Core Specification 7.0
+      </a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span> 
+      — Official specification published 2 November 2026; it defines the standard, not whether a particular retail product implements every feature.
+     </li>
+</ul>
+<h3>
+     Additional primary and test-method references
+    </h3>
+<p>
+     Standards documents define protocol capabilities; practical range and speed depend on router, client hardware, firmware, obstacles and interference.
+    </p>
+<ul>
+<li>
+<a data-rh-source-role="public" href="https://www.bluetooth.com/specifications/specs/" rel="noopener noreferrer" target="_blank">
+       Bluetooth SIG: specifications and adopted documents
+      </a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span> 
+      — Official Bluetooth standard documents; a version number alone does not guarantee range, speed or audio quality.
+     </li>
+<li><a data-rh-source-role="public" href="https://api.cert.wi-fi.org/api/certificate/download/public?variantId=140865" rel="noopener noreferrer" target="_blank">IEEE 802.11be-2024: the Wi-Fi 7 amendment product certificate (PDF example)</a><span class="rh-source-role rh-source-role-public" title="Use for the law, public dataset or standard it actually publishes; check jurisdiction and effective date.">Public authority / technical standard</span>  — An official certificate for one access-point model lists its Wi-Fi CERTIFIED 7 capabilities. It is an example of a product certification record, not a universal speed claim or a substitute for the general Wi-Fi CERTIFIED 7 overview.</li></ul>
+</section>
+<section aria-labelledby="rh-original-decision-heading" class="rh-practical-note" id="rh-original-decision-note" style="max-width:900px;margin:32px auto;padding:22px 24px;border:1px solid rgba(128,128,128,.32);border-radius:12px;line-height:1.75">
+<h2 id="rh-original-decision-heading" style="font-size:1.25rem;margin:0 0 12px">
+     Find the cause of weak Wi-Fi before replacing the router
+    </h2>
+<p>
+     A newer router cannot fix every slow connection. The problem may be the internet service, a poor access-point location, a congested band or one old device.
+    </p>
+<ol class="rh-action-steps">
+<li>
+      Run a speed test beside the router and again in the room with the problem. Repeat at a different time of day and compare Wi-Fi results with a wired connection if possible.
+     </li>
+<li>
+      Check which band your device uses and whether the router is hidden behind a TV, inside a cabinet or close to other electronics. Try a more open, central position.
+     </li>
+<li>
+      Test the same device in another room and a second device in the problem room. This helps separate a weak signal from a device-specific issue.
+     </li>
+<li>
+      If you need mesh, place nodes where they still receive a good signal from the main router. A wired backhaul is often more reliable where Ethernet is available.
+     </li>
+<li>
+      Before buying, check modem compatibility, Ethernet port speeds, security-update support and the Wi-Fi features supported by your oldest important devices.
+     </li>
+</ol>
+<p>
+<strong>
+      Bottom line:
+     </strong>
+     Save the router replacement for the problem a router can actually solve. If the wired speed is already poor, contact the internet provider first.
+    </p>
+</section>
+<section class="rh-local-context" style="max-width:960px;margin:26px auto;padding:18px 22px;border:1px solid rgba(128,128,128,.35);border-radius:12px;line-height:1.7;">
+<h2>Uzbekistan connectivity context</h2>
+<p>National wired-internet speed reports can help describe the broader market, but they do not measure the Wi-Fi signal, router throughput or Bluetooth range inside a particular home. They are context only—not independent tests of the devices discussed in this guide.</p>
+<ul><li><a href="https://kun.uz/news/2026/09/24/ozbekiston-simli-internet-tezligi-boyicha-mdhda-birinchi-oringa-chiqdi" rel="noopener noreferrer" target="_blank">Kun.uz: Uzbekistan wired-internet context</a></li><li><a href="https://zamin.uz/uz/ozbekiston/221541-internet-tezligi-boyicha-reytingda-ozbekistonning-orni-malum-boldi.html" rel="noopener noreferrer" target="_blank">Zamin.uz: national connectivity context</a></li></ul>
+<p>For a home decision, test the exact router and client device in the rooms where you use them, at the time of day you normally connect. Record the band, router position, wall layout and internet plan; do not transfer a national ranking into a home-speed promise.</p>
+</section></main>
+<footer class="site-footer">
+<div class="wrap f-grid">
+<div>
+<h4 aria-level="3" role="heading">
+      Ranking Hours
+     </h4>
+<p>
+      Wireless performance depends on standards, frequency bands, interference, distance and the capabilities of the devices at both ends. A newer version number or higher advertised speed does not guarantee a faster real-world connection.
+     </p>
+</div>
+<div>
+<h4>
+      Explore
+     </h4>
+<ul>
+<li>
+<a href="/">
+        Home
+       </a>
+</li>
+<li>
+<a href="categories.html">
+        Categories
+       </a>
+</li><li><a href="tools.html">Tools</a></li>
+<li>
+<a href="comparison-guides.html">
+        Comparisons
+       </a>
+</li>
+</ul>
+</div>
+<div>
+<h4>
+      Company
+     </h4>
+<ul>
+<li>
+<a href="about-us.html">
+        About Us
+       </a>
+</li>
+<li>
+<a href="contact.html">
+        Contact
+       </a>
+</li>
+</ul>
+</div>
+<div>
+<h4>
+      Legal
+     </h4>
+<ul>
+<li>
+<a href="privacy-policy.html">
+        Privacy Policy
+       </a>
+</li>
+<li>
+<a href="terms-of-service.html">
+        Terms of Service
+       </a>
+</li>
+</ul>
+</div>
+</div>
+<div class="wrap f-bottom">
+<p>
+     © 2025-2026 ranking-hours.uz — All rights reserved.
+    </p>
+<p>
+     Guides are researched and reviewed by Abdulloh Mahmudov.
+    </p>
+</div>
+<nav aria-label="Policies and disclosures" class="policy-links">
+<span>
+     Policies:
+    </span>
+<a href="cookie-policy.html">
+     Cookie Policy
+    </a>
+<a href="affiliate-disclosure.html">
+     Affiliate Disclosure
+    </a>
+<a href="disclaimer.html">
+     Disclaimer
+    </a>
+<a href="editorial-policy.html">
+     Editorial Policy
+    </a>
+<a href="testing-records.html">Research Index</a> <a href="corrections.html">Corrections</a> <a href="price-snapshot.html">Price Snapshot</a></nav>
+</footer>
+<script>(function(){function h(i){var f=i.closest("figure");(f||i).style.display="none"}document.querySelectorAll("img").forEach(function(i){if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")){h(i)}i.addEventListener("error",function(){h(i)})})})();</script><script defer="True" src="rh-decision-matrix.js"></script></body>
+</html>

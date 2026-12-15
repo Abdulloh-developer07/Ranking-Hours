@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="Compare cloud storage by sync behaviour, version recovery, sharing permissions, account security, offline access and long-term plan cost." name="description"/>
+<title>
+   Cloud Storage: Sync, Sharing, Recovery and Cost
+  </title>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+</noscript>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://ranking-hours.uz/cloud-storage-comparison.html" rel="canonical"/>
+<noscript>
+</noscript>
+<meta content="article" property="og:type"/>
+<meta content="Cloud Storage: Sync, Sharing, Recovery and Cost" property="og:title"/>
+<meta content="Compare cloud storage by sync behaviour, version recovery, sharing permissions, account security, offline access and long-term plan cost." property="og:description"/>
+<meta content="Ranking Hours" property="og:site_name"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" property="og:image:alt"/>
+<meta content="https://ranking-hours.uz/cloud-storage-comparison.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" name="twitter:image"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" name="twitter:image:alt"/>
+<meta content="Cloud Storage: Sync, Sharing, Recovery and Cost" name="twitter:title"/>
+<meta content="Compare cloud storage by sync behaviour, version recovery, sharing permissions, account security, offline access and long-term plan cost." name="twitter:description"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Cloud Storage Compared: Sync, Sharing, Recovery and Real Pricing","headline":"Cloud storage, compared properly: sync, sharing, recovery and what it actually costs later","description":"Compare cloud storage by sync behaviour, version recovery, sharing permissions, account security, offline access and long-term plan cost.","url":"https://ranking-hours.uz/cloud-storage-comparison.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://ranking-hours.uz/cloud-storage-comparison.html","dateModified":"2026-12-08"},"publisher":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"},"author":{"@type":"Person","@id":"https://ranking-hours.uz/about-us.html#editor","name":"Abdulloh Mahmudov","url":"https://ranking-hours.uz/about-us.html#editorial-responsibility","sameAs":["https://www.instagram.com/abdullohbek22/","https://t.me/abdullohbek22"]},"dateModified":"2026-12-08","datePublished":"2026-11-20"}</script>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3010655136119393">
+</script>
+<style>
+   :root{
+ --bg:#f4f7fd;
+ --panel:#ffffff;
+ --line:#e1e8f5;
+ --ink:#1b2540;
+ --muted:#5f6c8a;
+ --blue:#2f6fed;
+ --lavender:#7c6fd8;
+ --mint:#1fb98a;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:linear-gradient(180deg,#eef3fd 0%,var(--bg) 300px);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.75;}
+a{color:var(--blue);}
+img{max-width:100%;height:auto;display:block;}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px;}
+h1,h2,h3{font-family:'Quicksand',sans-serif;}
+
+.navbar{background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:60;}
+.nav-inner{max-width:1080px;margin:0 auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.nb-logo{font-family:'Quicksand',sans-serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;}
+.nb-logo span{color:var(--blue);}
+.nb-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center;}
+.nb-links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.9rem;}
+.nb-links a:hover,.nb-links a.active{color:var(--blue);}
+.nb-cta{background:linear-gradient(90deg,var(--blue),var(--lavender));color:#fff!important;padding:9px 18px;border-radius:999px;}
+
+.hero{padding:48px 0 12px;}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#eaf0ff;border:1px solid #cddaf7;color:var(--blue);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px;margin-bottom:18px;}
+.hero h1{font-size:2.3rem;margin:0 0 16px;line-height:1.25;max-width:800px;}
+.hero p.lead{color:var(--muted);font-size:1.08rem;max-width:680px;margin:0 0 26px;}
+.logo-strip{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px;}
+.logo-strip figure{flex:1 1 150px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;margin:0;}
+.logo-strip img{height:70px;object-fit:contain;margin:0 auto;}
+.logo-strip figcaption{margin-top:10px;font-size:.85rem;font-weight:600;color:var(--muted);}
+.meta-row{display:flex;gap:26px;flex-wrap:wrap;padding:18px 0 28px;border-bottom:1px solid var(--line);margin-bottom:30px;color:var(--muted);font-size:.9rem;}
+.meta-row strong{color:var(--blue);}
+
+article p{margin:0 0 18px;font-size:1.02rem;color:#33405f;}
+article h2{font-size:1.5rem;color:var(--ink);margin:44px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--line);}
+article h3{font-size:1.1rem;color:var(--blue);margin:24px 0 10px;}
+
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0;}
+.compare-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;border-top:4px solid var(--cc,var(--blue));}
+.compare-card h3{margin-top:0;color:var(--cc,var(--blue));}
+.compare-card p{font-size:.94rem;color:var(--muted);margin-bottom:0;}
+.c1{--cc:var(--blue);}
+.c2{--cc:var(--lavender);}
+.c3{--cc:var(--mint);}
+.c4{--cc:#e0964a;}
+
+.spec-table{width:100%;border-collapse:collapse;margin:20px 0 30px;font-size:.92rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.spec-table th,.spec-table td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);}
+.spec-table th{font-family:'Quicksand',sans-serif;font-size:.8rem;color:var(--muted);background:#eef3fc;}
+.spec-table td:first-child{font-weight:600;}
+.spec-table tr:last-child td{border-bottom:none;}
+
+.callout{background:#eefaf5;border:1px solid #c7ebda;border-left:4px solid var(--mint);border-radius:12px;padding:18px 20px;margin:26px 0;color:#0f4a35;font-size:.96rem;}
+
+.usecase-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 10px;}
+.usecase{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;}
+.usecase span{font-family:'Quicksand',sans-serif;color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:1px;font-weight:700;}
+.usecase h3{margin:8px 0 8px;font-size:1rem;color:var(--ink);}
+.usecase p{font-size:.9rem;color:var(--muted);margin:0;}
+
+.checklist{background:var(--ink);color:#e4e9f7;border-radius:16px;padding:28px 30px;margin:36px 0;}
+.checklist h2{color:#fff;border-bottom:2px solid var(--lavender);margin-top:0;}
+.checklist ul{margin:0;padding-left:20px;}
+.checklist li{margin-bottom:10px;color:#c9d1ec;}
+
+.faq-row{border-bottom:1px solid var(--line);padding:18px 0;}
+.faq-row:last-child{border-bottom:none;}
+.faq-row h3{margin:0 0 8px;color:var(--ink);font-family:'Inter',sans-serif;font-weight:700;font-size:1.02rem;}
+.faq-row p{margin:0;color:var(--muted);font-size:.95rem;}
+
+.bottom-line{background:#eaf0ff;border:1px solid #cddaf7;border-radius:14px;padding:20px 22px;margin:30px 0;color:#1b2f6b;font-size:.95rem;}
+.bottom-line strong{color:var(--blue);}
+
+footer.site-footer{background:#111a33;color:#a6b0cc;margin-top:56px;padding:50px 0 24px;}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;padding-bottom:32px;border-bottom:1px solid #263153;}
+.f-grid h4{font-family:'Quicksand',sans-serif;color:var(--lavender);font-size:.85rem;text-transform:uppercase;letter-spacing:1.5px;margin:0 0 16px;}
+.f-grid p{color:#8891ad;font-size:.9rem;max-width:280px;}
+.f-grid ul{list-style:none;margin:0;padding:0;}
+.f-grid li{margin-bottom:10px;}
+.f-grid a{color:#a6b0cc;text-decoration:none;font-size:.92rem;}
+.f-grid a:hover{color:var(--lavender);}
+.f-bottom{padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#5c6688;font-size:.85rem;}
+
+@media (max-width:820px){.f-grid{grid-template-columns:1fr 1fr;}.hero h1{font-size:1.9rem;}}
+@media (max-width:600px){.nb-links{display:flex;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;justify-content:flex-start;width:100%;padding-bottom:2px;}
+ .nb-links::-webkit-scrollbar{display:none;}
+ .nb-links a{flex:0 0 auto;}.f-grid{grid-template-columns:1fr;}.checklist{padding:22px 20px;}}
+  </style>
+<meta content="ca-pub-3010655136119393" name="google-adsense-account"/>
+<style>
+   /* small-screen safety */@media(max-width:400px){table{display:block;overflow-x:auto;max-width:100%}}@media(max-width:340px){html,body{overflow-x:hidden}}
+  </style>
+<link href="responsive-fixes.css" rel="stylesheet"/>
+<style id="ranking-hours-accessibility-layer">
+   /* ===== Accessibility refinements (site-wide; WCAG 2.2 AA target) ===== */
+html { scroll-behavior: auto; }
+body { max-width: 100%; }
+body.a11y-theme-light {
+  --a11y-copy: #334155;
+  --a11y-link: #174ea6;
+  --a11y-focus: #005fcc;
+  --a11y-focus-halo: #ffffff;
+  --muted: #5f594f;
+  --text-muted: #475569;
+  --text-secondary: #475569;
+  --ink-soft: #475569;
+  --ink-2: #475569;
+  --soft: #4b455c;
+}
+body.a11y-theme-dark {
+  --a11y-copy: #d1d5db;
+  --a11y-link: #7dd3fc;
+  --a11y-focus: #facc15;
+  --a11y-focus-halo: #111827;
+  --muted: #cbd5e1;
+  --text-muted: #b8c5d8;
+  --text-secondary: #cbd5e1;
+  --ink-soft: #cbd5e1;
+  --ink-2: #cbd5e1;
+}
+/* Keep secondary copy readable on the page's own light or dark canvas. */
+body.a11y-theme-light :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #475569 !important;
+}
+body.a11y-theme-dark :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #cbd5e1 !important;
+}
+/* Several dark-theme footers used subdued gray that was too faint. */
+body.a11y-theme-dark :is(.f-bottom,.uf-bottom,.footer-bottom,.footer-note,.footer-meta) {
+  color: #cbd5e1 !important;
+}
+/* Reading links are distinguishable without relying on color alone. */
+body.a11y-theme-light main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #174ea6 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+body.a11y-theme-dark main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+/* Visible, high-contrast keyboard focus on every interactive control. */
+body.a11y-theme-light :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+body.a11y-theme-dark :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+  position: relative;
+  z-index: 2;
+}
+.skip-link {
+  position: fixed !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 100000 !important;
+  transform: translateY(calc(-100% - 16px));
+  padding: 12px 16px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px !important;
+  background: #102a56 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: underline !important;
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+main, header, footer, nav, section { scroll-margin-top: 6rem; }
+/* Comfortable target sizes and legible form controls. */
+button, input[type="button"], input[type="submit"], input[type="reset"], select {
+  min-height: 44px;
+}
+header nav a, .nav-menu a, .nav-links a, .nav-link, .navbar a, .nav a, .hud-links a, .pn-links a, .nb-links a, .keynav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+input, select, textarea { max-width: 100%; }
+input::placeholder, textarea::placeholder { color: #64748b; opacity: 1; }
+body.a11y-theme-dark input::placeholder, body.a11y-theme-dark textarea::placeholder { color: #b8c5d8; opacity: 1; }
+body.a11y-theme-dark .search-input::placeholder { color: #b8c5d8 !important; opacity: 1; }
+body.a11y-theme-light .search-input::placeholder { color: #475569 !important; opacity: 1; }
+/* Prevent clipping at narrow widths and allow data tables to scroll locally. */
+img, video, canvas, iframe { max-width: 100%; }
+@media (max-width: 760px) {
+  header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .container, .wrap { max-width: 100%; }
+  .grid, .two-col, .contact-wrapper, .story-content, .team-card.founder, .comparison-grid, .content-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  body { overflow-wrap: anywhere; }
+  input, select, textarea { width: 100%; min-width: 0; }
+}
+/* Respect a visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Accessible captions and labels that remain available to assistive technology. */
+.a11y-visually-hidden, .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Keep mobile menu controls visibly identifiable even when an icon font is unavailable. */
+button.burger { position: relative; }
+button.burger::before { content: "☰"; display: inline-block; font-family: Arial, sans-serif; font-size: 1.25rem; line-height: 1; color: currentColor; }
+button.burger > i { display: none !important; }
+  </style>
+<style id="ranking-hours-accessibility-v79">
+   /* Ranking Hours V79: site-wide accessibility and contrast refinements */
+html { scroll-behavior: auto !important; }
+:where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 5;
+}
+body.a11y-theme-dark :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline-color: #facc15 !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+}
+:where(button, input[type="button"], input[type="submit"], input[type="reset"], select, summary, [role="button"], [role="tab"]) { min-height: 44px; }
+:where(input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="number"], select, textarea) {
+  font: inherit;
+  max-width: 100%;
+}
+body.a11y-theme-light :where(input, select, textarea) {
+  color: #1e293b;
+  border-color: #64748b;
+}
+body.a11y-theme-dark :where(input, select, textarea) {
+  color: #f8fafc;
+  border-color: #94a3b8;
+}
+body.a11y-theme-light :where(input, textarea)::placeholder { color: #475569 !important; opacity: 1 !important; }
+body.a11y-theme-dark :where(input, textarea)::placeholder { color: #cbd5e1 !important; opacity: 1 !important; }
+:where(button, input, select, textarea) { accent-color: #1456a0; }
+:where(table) { border-collapse: collapse; }
+:where(th, td) { overflow-wrap: anywhere; }
+:where(img, video, canvas, iframe) { max-width: 100%; }
+@media (max-width: 760px) {
+  :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+  :where(header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav) { max-width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 3px solid Highlight !important; box-shadow: none !important; }
+  :where(button, input, select, textarea) { border: 1px solid ButtonText; }
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+
+
+body.a11y-theme-light main h3 { color:#334155 !important; }
+body.a11y-theme-light .nb-cta { background:#5143a8 !important; color:#ffffff !important; }
+body.a11y-theme-light a.active { color:#164b96 !important; }
+body.a11y-theme-light footer.site-footer { color:#e2e8f0 !important; }
+body.a11y-theme-light footer.site-footer h4 { color:#c4b5fd !important; }
+body.a11y-theme-light footer.site-footer a { color:#bfdbfe !important; text-decoration:underline !important; }
+
+
+/* V79 contrast corrections after browser scan */
+
+body.a11y-theme-light main strong { color:#164b96 !important; }
+body.a11y-theme-light footer.site-footer :is(p,li,span,small,div) { color:#e2e8f0 !important; }
+
+/* V79 browser contrast refinement */
+
+body.a11y-theme-light footer.site-footer p, body.a11y-theme-light footer.site-footer .footer-bottom, body.a11y-theme-light footer.site-footer .footer-meta { color:#e2e8f0 !important; }
+  </style>
+<style id="ranking-hours-v79-skip-focus-final">
+   /* Keep the skip link visibly on-screen and unmistakably focused on every theme. */
+body.a11y-theme-light a.skip-link:focus, body.a11y-theme-light a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #005fcc !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #ffffff !important; background:#102a56 !important; color:#ffffff !important;
+}
+body.a11y-theme-dark a.skip-link:focus, body.a11y-theme-dark a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #facc15 !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #111827 !important; background:#102a56 !important; color:#ffffff !important;
+}
+  </style>
+<style id="rh-testing-record-style">
+.rh-testing-record{max-width:1080px;width:92%;margin:20px auto 28px;padding:17px 20px;background:#f7f9fc;border:1px solid #c9d1db;border-left:4px solid #d97b2b;border-radius:8px;color:#263449}
+.rh-testing-record h2{margin:0 0 11px;font-size:1.16rem;line-height:1.3;color:#122a4d}
+.rh-testing-record dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 16px}
+.rh-testing-record dl>div{min-width:0}
+.rh-testing-record dt{font-weight:700;color:#122a4d;margin:0 0 3px}
+.rh-testing-record dd{margin:0;color:#3f4c5f;line-height:1.48;font-size:.9rem}
+.rh-testing-record-note{margin:11px 0 0;padding-top:9px;border-top:1px solid #d8e0e9;color:#475569;font-size:.84rem;line-height:1.45}
+@media(max-width:680px){.rh-testing-record dl{grid-template-columns:1fr}.rh-testing-record{padding:15px}}
+</style><meta content="Abdulloh Mahmudov" name="author"/><link href="https://ranking-hours.uz/feed.xml" rel="alternate" title="Ranking Hours" type="application/rss+xml"/><link href="rh-design-refinement.css" rel="stylesheet"/>
+<link href="rh-design-v135.css" rel="stylesheet"/><link href="rh-v144-quality.css" rel="stylesheet"/>
+<link href="rh-decision-matrix.css" rel="stylesheet"/></head>
+<body class="a11y-theme-dark">
+<a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+<header class="navbar">
+<div class="nav-inner">
+<a class="nb-logo" href="/">
+     Ranking
+     <span>
+      Hours
+     </span>
+</a>
+<nav aria-label="Primary navigation" class="nb-links">
+<a href="/">
+      Home
+     </a>
+<a aria-current="page" class="active" href="comparison-guides.html">
+      Comparisons
+     </a>
+<a href="categories.html">
+      Categories
+     </a> <a href="tools.html"> Tools </a>
+<a href="about-us.html">
+      About
+     </a>
+<a class="nb-cta" href="contact.html">
+      Contact
+     </a>
+</nav>
+</div>
+</header>
+<main class="wrap" id="main-content" tabindex="-1">
+<section class="hero">
+<span class="badge">
+<i aria-hidden="true" class="fas fa-cloud">
+</i>
+     Software · Cloud Storage
+    </span>
+<h1>
+     Cloud storage, compared properly: sync, sharing, recovery and what it actually costs later
+    </h1>
+<p class="rh-editorial-byline">Written and researched by <a href="about-us.html#editor">Abdulloh Mahmudov</a> · <a href="about-us.html#editor">Author background &amp; qualifications</a> · <a href="methodology.html#editorial-accountability">Editorial method</a></p>
+<p class="rh-editorial-date">Last updated: 8 December 2026 · About 15 min read</p>
+<p class="lead">
+     Free storage numbers are the easiest thing to compare and the least useful. Sync behaviour, sharing controls, and what happens when a file gets deleted or a subscription lapses matter far more once real files are involved — and that's exactly where this comparison spends most of its time.
+    </p>
+<div class="logo-strip">
+<figure>
+<img alt="Google Drive cloud-storage service logo" decoding="async" fetchpriority="high" height="320" loading="eager" src="google-drive.jpg" width="480"/>
+<figcaption>
+       Google Drive
+      </figcaption>
+</figure>
+<figure>
+<img alt="Dropbox cloud-storage service logo" decoding="async" fetchpriority="low" height="320" loading="lazy" src="dropbox.jpg" width="320"/>
+<figcaption>
+       Dropbox
+      </figcaption>
+</figure>
+<figure>
+<img alt="Microsoft OneDrive cloud-storage service logo" decoding="async" fetchpriority="low" height="270" loading="lazy" src="onedrive.jpg" width="480"/>
+<figcaption>
+       OneDrive
+      </figcaption>
+</figure>
+</div>
+<div class="meta-row">
+<span>
+<strong>
+       Covers:
+      </strong>
+      sync vs backup, sharing, recovery, encryption, pricing
+     </span>
+<span>
+<strong>
+       Best for:
+      </strong>
+      choosing between Google Drive, Dropbox, OneDrive or iCloud
+     </span>
+</div>
+</section>
+<aside aria-label="Check your market first" class="rh-market-note"><h2 class="rh-market-note-heading">
+     Check your market first
+    </h2><p>US prices are a reference; the amount charged to an Uzbekistan account can vary by region, tax and payment method. Test upload and download speed from the connection you actually use, then check sharing permissions, recovery options and what happens when a subscription expires. For work or customer information, read the provider's data-processing terms and choose a storage region deliberately; a server location alone does not establish legal compliance.</p></aside>
+<article>
+<p>
+     Cloud storage comparisons tend to lead with a single number — how many free gigabytes a service offers — and that number tells you almost nothing about whether the service will actually work well for how you use files. Two services offering the same 15GB of free storage can behave completely differently once you add a second device, share a folder with someone else, or accidentally delete something important. The real comparison lives in the parts that only show up once files are actually flowing between devices and people.
+    </p>
+<h2>
+     Sync versus backup: a distinction worth getting right
+    </h2>
+<p>
+     These two words get used almost interchangeably in casual conversation, but they describe different behaviour. Sync keeps a folder identical across every connected device — change a file on your laptop, and it updates everywhere, including deleting it everywhere if you delete it in one place. Backup instead creates a separate, often historical copy of your files, specifically designed to survive a mistake made on the original. Understanding which behaviour a given feature actually provides — rather than assuming "cloud" implies both automatically — is the single most useful distinction in this entire comparison.
+    </p>
+<h2>
+     The big four, compared on approach rather than just storage size
+    </h2>
+<div class="compare-grid">
+<div class="compare-card c1">
+<h3>
+       Google Drive
+      </h3>
+<p>
+       Deeply integrated with Google Docs, Sheets and Gmail. A strong pick if you already live inside Google's ecosystem, with generous collaboration tools built in.
+      </p>
+</div>
+<div class="compare-card c2">
+<h3>
+       Dropbox
+      </h3>
+</div>
+<div class="compare-card c3">
+<h3>
+       OneDrive
+      </h3>
+</div>
+<div class="compare-card c4">
+<h3>
+       iCloud
+      </h3>
+</div>
+</div>
+<h2>
+     Sharing and collaboration controls
+    </h2>
+<p>
+     How a service handles sharing matters enormously if files regularly go to other people — colleagues, family, clients. Worth checking specifically: whether shared links can be password-protected and set to expire, whether you can restrict a recipient to view-only versus editing access, and whether the service notifies you when someone accesses or edits a shared file. Real-time collaborative editing, where multiple people work on the same document simultaneously and see each other's changes live, is a standout feature for Google Drive and OneDrive specifically, tied closely to their respective office suites, and less central to Dropbox's or iCloud's core design. For anyone sharing sensitive documents regularly, it's also worth checking whether a service logs and lets you review access history after the fact — a feature that matters little for casual sharing but becomes important for anything involving contracts, financial records, or other material worth tracking carefully.
+    </p>
+<h2>
+     Version history and file recovery
+    </h2>
+<p aria-hidden="true" class="rh-table-hint">On a small screen, scroll within this table to view all columns.</p><div aria-label="Scrollable table: Version history and file recovery — data table" class="rh-table-scroll" role="region" tabindex="0"><table class="spec-table">
+<caption class="a11y-visually-hidden">
+      Version history and file recovery — data table
+     </caption>
+<tr>
+<th scope="col">
+       Feature
+      </th>
+<th scope="col">
+       Why it matters
+      </th>
+</tr>
+<tr>
+<td>
+       Version history length
+      </td>
+<td>
+       Determines how far back you can restore a file after an unwanted change — ranges from a few days on free tiers to much longer on paid plans
+      </td>
+</tr>
+<tr>
+<td>
+       Deleted-file recovery window
+      </td>
+<td>
+       How long a deleted file remains recoverable before being permanently purged
+      </td>
+</tr>
+<tr>
+<td>
+       Ransomware-specific recovery
+      </td>
+<td>
+       Some paid tiers offer a way to roll back an entire account to a point before a mass-encryption event, distinct from single-file recovery
+      </td>
+</tr>
+</table></div>
+<div class="callout">
+     Check these numbers directly on the specific plan you're considering, not the service's general marketing page — free tiers and entry paid tiers often have meaningfully shorter recovery windows than the headline features suggest.
+    </div>
+<h2>
+     Security and encryption, explained plainly
+    </h2>
+<p>
+     All major cloud storage providers encrypt files in transit and at rest on their servers, which protects against a large share of realistic threats. What most mainstream consumer services don't offer by default is end-to-end encryption, meaning the provider itself technically retains the ability to access file contents (generally for features like search, previews, and virus scanning). A smaller number of privacy-focused providers offer true end-to-end encryption as a core feature, trading away some of those convenience features for a stronger privacy guarantee. For most everyday use, standard encryption from a reputable major provider is a reasonable balance; for particularly sensitive material, it's worth specifically seeking out end-to-end encrypted options rather than assuming any cloud storage service provides that by default. It's also worth enabling two-factor authentication on whichever account you choose, since the account login itself — not the encryption of the files sitting behind it — is the more common point of compromise in practice.
+    </p>
+<h2>
+     Ecosystem lock-in: the factor a spec sheet won't show
+    </h2>
+<p>
+     The most convenient cloud storage service is often simply the one already tied to your other devices and software. An iPhone user gets meaningfully more value from iCloud's automatic photo backup and seamless device integration than from an equally capable competitor that requires more manual setup. The same logic applies to Google Drive for anyone deep in Gmail and Google Docs, and OneDrive for anyone using Microsoft 365 daily. This isn't a flaw in the comparison — it's a relevant factor, and starting from "what ecosystem am I already in" before comparing raw features often narrows the decision faster than a feature-by-feature table. Fighting against an existing ecosystem to use a technically superior competitor often costs more in daily friction than it gains in whatever feature made it appealing on paper.
+    </p>
+<h2>
+     Free tiers, realistically
+    </h2>
+<p>
+     Free storage allowances vary and change periodically, so treat any specific number as a starting point to verify rather than a fixed fact. What matters more than the exact free gigabyte count is how quickly that free tier fills up given your actual file habits — a household backing up years of full-resolution photos from several phones will exhaust a free tier far faster than someone using cloud storage mainly for documents. Checking your current file usage before comparing plans gives a much more useful sense of which tier you'd actually need than comparing the marketing numbers in isolation. Most operating systems and phone settings menus show a clear breakdown of current storage use by category, which is a quick, practical starting point before shopping for a plan.
+    </p>
+<h2>
+     Pricing after the first year
+    </h2>
+<p>
+     Cloud storage subscriptions are usually priced fairly transparently compared to some other software categories, but it's still worth checking a few specific things: whether a family or multi-user plan is meaningfully cheaper per person than separate individual accounts, whether the storage tier you need is bundled with other features you don't want (and paying for anyway), and how easy it is to downgrade a plan later if your storage needs shrink. Annual billing typically offers a meaningful discount over monthly billing across all four major providers, worth factoring in if you're confident you'll stick with a service long-term. It's also worth checking what happens to your files if a subscription lapses unpaid — most services move an over-limit account into a restricted, read-only state rather than deleting files outright, but the exact grace period and behaviour differs enough between providers that it's worth confirming directly rather than assuming.
+    </p>
+<h2>
+     Photos and video: a category with its own rules
+    </h2>
+<p>
+     Photo and video storage deserves separate consideration from general file storage, since some services historically offered "unlimited" photo storage in exchange for compressing images below their original resolution — a trade-off that matters enormously to anyone who cares about print quality or professional editing later, and barely matters to someone who only ever views photos on a phone screen. Check specifically whether a service preserves original file resolution and metadata, particularly if photography is a serious hobby or profession, rather than assuming "photo backup" automatically means lossless storage. Video files complicate this further, since they consume storage quickly and some services apply separate, sometimes stricter compression rules to video specifically compared to still photos, a detail easy to miss until an important clip comes back noticeably lower quality than expected.
+    </p>
+<h2>
+     Personal use versus team and business plans
+    </h2>
+<p>
+     Business and team tiers of these same services generally add centralised administration, more granular permission controls, compliance features relevant to regulated industries, and higher storage ceilings per user. For a family or personal setup, these extras are mostly unnecessary complexity; the decision there comes down more to ecosystem fit, sharing simplicity, and price. For a small business or team, the administrative and compliance features can matter enough to justify a business tier even if the raw per-user storage isn't dramatically higher than a personal plan. Centralised admin control also matters practically when someone leaves a team or organisation, since it lets access be revoked and ownership of shared files reassigned cleanly, something personal-tier accounts generally aren't built to handle smoothly.
+    </p>
+<h2>
+     The 3-2-1 rule still applies
+    </h2>
+<p>
+     Even the most reliable cloud storage service shouldn't be your only copy of irreplaceable files. The long-standing 3-2-1 backup principle — three copies of important data, on two different types of storage, with one copy kept somewhere physically separate — still applies even when "the cloud" feels like a sufficiently safe, abstract location. A cloud account can be compromised, a subscription can lapse, or a sync error can propagate an unwanted change; treating cloud storage as one layer of a backup strategy, rather than the entire strategy, is the more resilient approach for anything you can't afford to lose. An external drive kept separately, updated periodically, satisfies this principle without much ongoing effort and remains one of the simplest, most effective additions to any cloud-based setup.
+    </p>
+<h2>
+     Matching a service to how you actually use files
+    </h2>
+<div class="usecase-grid">
+<div class="usecase">
+<span>
+       Case 01
+      </span>
+<h3>
+       Already deep in one ecosystem
+      </h3>
+<p>
+       Use that ecosystem's native option (iCloud, Google Drive, or OneDrive) for the smoothest day-to-day experience with the least setup friction.
+      </p>
+</div>
+<div class="usecase">
+<span>
+       Case 02
+      </span>
+<h3>
+       Mixed devices across platforms
+      </h3>
+</div>
+<div class="usecase">
+<span>
+       Case 03
+      </span>
+<h3>
+       Frequent collaboration and shared editing
+      </h3>
+</div>
+<div class="usecase">
+<span>
+       Case 04
+      </span>
+<h3>
+       Sensitive or highly private files
+      </h3>
+</div>
+</div>
+<h2>
+     Offline access and spotty connections
+    </h2>
+<p>
+     Not every file needs to live permanently on a device, but relying entirely on an internet connection to open something urgently, mid-flight or in an area with poor signal, is a real practical limitation worth checking before it matters. All four major services support marking specific files or folders for offline availability, keeping a local copy synced on the device while still counting against cloud storage centrally. It's worth deciding in advance which folders need offline access — frequently used documents, an active project — rather than syncing everything offline by default and running into local storage limits on a phone or a smaller laptop, especially on devices with limited built-in storage of their own.
+    </p>
+<h2>
+     Mobile app quality varies more than desktop clients do
+    </h2>
+<p>
+     Desktop sync clients across the major providers have converged on broadly similar reliability, but mobile apps still show more noticeable differences in day-to-day polish — how quickly a shared folder appears, how intuitively file organisation works on a small screen, and how well a service handles background photo uploads without draining battery unexpectedly. If a large share of your file interaction happens on a phone rather than a laptop, it's worth spending a few minutes actually using each candidate app's mobile version before committing, since app quality here affects daily experience more than most spec comparisons capture. Reading recent app store reviews specifically about the current version, rather than the app's overall historical rating, often surfaces issues a general comparison table would never mention.
+    </p>
+<h2>
+     Migrating between services later
+    </h2>
+<p>
+     Switching cloud storage providers after settling into one is more disruptive than switching most other subscription software, since it usually means re-downloading and re-uploading a large volume of files, along with recreating sharing permissions from scratch. This is worth factoring into an initial decision — a service that's slightly less ideal but already integrated with your other tools is often less hassle long-term than one that's marginally better on paper but requires periodic migration as your ecosystem or needs shift. Third-party migration tools exist to ease this transition between the major providers, but they rarely transfer sharing permissions and comment history cleanly, so budgeting time to rebuild those manually is realistic if a switch does become necessary, particularly for anyone with years of accumulated shared folders across a family or a team.
+    </p>
+<h2>
+     Upload speed and bandwidth, a overlooked factor
+    </h2>
+<p>
+     Cloud storage comparisons rarely mention upload bandwidth, but it's often the actual bottleneck for anyone backing up a large existing photo or video library for the first time. Many home internet connections, particularly outside fibre-served areas, have meaningfully slower upload speeds than download speeds, which can turn an initial full backup into a multi-day process running quietly in the background. This isn't a reason to avoid cloud storage, but it's worth planning for — starting a large initial backup overnight or over a weekend, rather than expecting it to complete in the background during a single working day, avoids the frustration of an unexpectedly slow first sync.
+    </p>
+<h2>
+     Common misconceptions
+    </h2>
+<p>
+     Sync is not automatically a full backup: a deletion can sync to every device. More free gigabytes do not guarantee better value if the service has weak recovery, sharing or app support. Read plan limits carefully, keep a separate copy of important files, and test recovery before relying on a service.
+    </p>
+<section aria-labelledby="rh-original-analysis-cloud-storage-comparison" class="rh-original-analysis">
+<p class="rh-analysis-kicker">
+      My practical take
+     </p>
+<h2 id="rh-original-analysis-cloud-storage-comparison">
+      Decide whether you need sync, backup, sharing or long-term archive.
+     </h2>
+<p>
+      Cloud services can look similar when measured only by gigabytes. Their practical differences appear when a device is lost, a file is deleted, a team changes access or a subscription expires.
+     </p>
+<ul>
+<li>
+<strong>
+        Separate sync from backup.
+       </strong>
+       Sync mirrors changes across devices; accidental deletion or ransomware can also sync. Check version history, deleted-file recovery windows and whether a separate backup is still needed.
+      </li>
+<li>
+<strong>
+        Compare the same plan and account type.
+       </strong>
+       Consumer and business tiers can have different limits, admin controls, retention and support. Check the current plan in your country and how storage is shared with email or photos.
+      </li>
+<li>
+<strong>
+        Test the files you really use.
+       </strong>
+       Try large folders, selective sync, offline access, shared links, collaboration permissions and file conflict handling with your own devices and network.
+      </li>
+<li>
+<strong>
+        Plan the exit.
+       </strong>
+       Confirm bulk export formats, download speed, admin ownership and what happens to shared files if the subscription is cancelled or an employee leaves.
+      </li>
+</ul>
+<section aria-labelledby="rh-testing-record-heading" class="rh-testing-record" id="research-basis">
+<h2 id="rh-testing-record-heading">Research basis for this guide</h2>
+<dl><div><dt>Models covered</dt><dd>Cloud-storage services discussed in the guide, including the named services in its comparison; plan and account tier matter.</dd></div><div><dt>Research basis</dt><dd>Provider documentation and plan terms are checked alongside the independent reviews credited on this page. The comparison looks beyond headline storage capacity to sync behaviour, version history, file recovery, sharing permissions, account limits and renewal pricing. Features can differ by plan and region, so the exact subscription terms matter.</dd></div><div><dt>Conditions that affect a fair comparison</dt><dd>Relevant comparison controls: same sample file set and device workflow for upload, sync, sharing, permission changes, version history, deletion/recovery and export. Network, device, account tier, storage quota and sync settings can change outcomes.</dd></div><div><dt>Why it matters for the choice</dt><dd>The decisive differences are workflow reliability and account terms: sync, sharing permissions, version history, recovery and export should be checked together with storage limits, plan cost and network conditions.</dd></div><div><dt>What this guide cannot show</dt><dd>No penetration test, independent security audit or guaranteed recovery exercise was performed by Ranking Hours. Recovery and sharing features depend on the service tier, account settings, retention period and current provider policy.</dd></div><div><dt>Check it on your own unit</dt><dd>Use the same set of files and the same account tier in each service. Upload, sync to a second device, share with a test recipient, restore an earlier version and recover a deleted file where the plan allows it. Note storage limits, sharing permissions and recovery windows before comparing price.</dd></div><div><dt>Source roles and limits</dt><dd>Primary references: Google One, Microsoft OneDrive and Dropbox plan pages, for each provider’s published storage tiers, plan terms and account features. Independent coverage: Dupple, Experte and Digital Citizen; each uses its own comparison criteria and date, so treat its conclusions as workflow context rather than a guarantee of uptime, recovery or current plan terms. This source set does not include a dated Uzbekistan-specific price or availability survey. Check the billing country, plan tier, storage limits and recovery window on the provider’s live checkout and support pages before paying.</dd></div><div><dt>When the recommendation changes</dt><dd>If you need dependable recovery, choose the service that lets you restore deleted or overwritten files and regain account access. Sync alone is not a backup, so a low monthly price should not decide the result.</dd></div></dl>
+<div class="rh-record-integrity-note" role="note"><h3>How to read this note</h3><p>Storage plans should be compared by more than the advertised gigabytes. Check the number of users, file-size limits, version history, deleted-file recovery, sharing permissions, encryption model, data location and renewal price for the exact plan you would use.</p></div></section>
+<h3>
+      Where the answer changes
+     </h3>
+<p>
+      A service is not the better choice if it syncs files well but cannot restore the version or deleted folder you need. Test recovery, sharing permissions and export on a non-critical sample first; include the price after promotions and the cost of extra users or storage.
+     </p>
+</section>
+<section class="rh-reports" style="background:rgba(127,127,127,.10);border-left:3px solid #4facfe;border-radius:10px;padding:18px 22px;margin:30px 0;line-height:1.7;">
+<h2 style="font-size:1.15rem;margin:0 0 8px;border:0;padding:0;">
+      Cloud-service evidence: sync, restore and plan limits
+     </h2>
+<p>
+      Choose by the workflow you need: Google for its apps and free allowance, OneDrive for Microsoft 365 integration, or Dropbox when its sync features justify the price. Check current local plans and compare more than one review before paying.
+     </p>
+<p>
+      Independent comparisons give different weight to storage, sync speed, price and ecosystem. Dupple treats Google Drive as a broad default and notes that its 15 GB is shared across Gmail, Drive and Photos. Experte found Google Drive and OneDrive similar in ease of use, while Digital Citizen highlights Dropbox’s sync experience but higher cost for comparable space. These are each publisher’s assessments, not a universal ranking.
+     </p>
+</section>
+<h2>
+     Questions about Cloud storage, compared properly: sync, sharing, recovery and what it…
+    </h2>
+<p>
+<strong>
+      Is switching providers difficult?
+     </strong>
+     Test a small folder first. Check names, dates, folder structure, shared links and permissions before migrating in batches.
+    </p>
+<p>
+<strong>
+      Why is the first upload slow?
+     </strong>
+     Upload speed, file count, Wi-Fi, power-saving settings and provider limits can all affect it. Keep the device powered and do not delete local originals until the upload is verified.
+    </p>
+<p>
+<strong>
+      Which service is cheapest for a family?
+     </strong>
+     It depends on local pricing, total storage, billing period and whether family members receive separate private space. Compare the full household cost.
+    </p>
+<p>
+<strong>
+      Is cloud storage the same as backup?
+     </strong>
+     No. Sync can copy a deletion to every device. Use version history and a separate backup for important files.
+    </p>
+<div class="checklist">
+<h2>
+      Practical checklist before choosing a cloud storage service
+     </h2>
+<ul>
+<li>
+       Check which ecosystem you're already using daily before comparing raw features.
+      </li>
+<li>
+       Confirm version history length and deleted-file recovery window on the specific plan you'd pay for.
+      </li>
+<li>
+       Check sharing controls — password protection, link expiry, and view-only permissions — if you regularly share files.
+      </li>
+<li>
+       Verify photo and video storage preserves original resolution if image quality matters to you.
+      </li>
+<li>
+       Compare annual pricing and family/team plan value, not just the monthly rate.
+      </li>
+</ul>
+</div>
+</article>
+<style>
+    .rr-box{max-width:1080px;width:92%;margin:36px auto;padding:18px 20px;border:1px solid rgba(128,128,128,.35);border-radius:12px}.rr-box h2{font-size:1.15rem;margin:0 0 10px}.rr-box ul{margin:0;padding-left:20px}.rr-box li{margin:6px 0}.rr-box a{text-decoration:underline}
+   </style>
+<section aria-label="More guides for Cloud storage, compared properly: sync, sharing, recovery and what it…" class="rr-box">
+<h2>
+     More guides for Cloud storage, compared properly: sync, sharing, recovery and what it…
+    </h2>
+<ul>
+<li>
+<a href="graphic-design-software-comparison.html">
+       Graphic Design Software: Photoshop, Illustrator, Figma, Canva Compared
+      </a>
+</li>
+<li>
+<a href="microsoft-365-vs-google-workspace.html">
+       Microsoft 365 vs Google Workspace: Which Suite Fits You?
+      </a>
+</li>
+<li>
+<a href="windows-11-vs-macos.html">
+       Windows 11 vs macOS: Which Should You Buy?
+      </a>
+</li>
+<li>
+<a href="software-buying-guides.html">
+       Software comparisons
+      </a>
+      (all guides in this category)
+     </li>
+<li>
+<a href="how-to-choose.html">
+       How to choose: a practical buyer's guide
+      </a>
+</li>
+</ul>
+</section>
+<section aria-labelledby="rh-local-h" class="rh-local-reality" style="max-width:900px;margin:30px auto;padding:18px 22px;border:1px solid rgba(128,128,128,.32);border-left:4px solid #0f766e;border-radius:12px;line-height:1.75"><h2 id="rh-local-h">Using cloud storage from Uzbekistan: payments and data rules</h2><p>Reviewed on 1 December 2026. Storage quotas, recovery windows and renewal rates can vary by plan and country; confirm the exact account tier and billing period before moving files.</p><p><strong>Subscription payments from Uzbekistan.</strong> Apple Pay and Google Pay launched locally on 27 October 2026, and Apple Pay's supported card list was expanded on 17 November to include Xalq Bank-issued UZCARD and Octobank-issued HUMO. That is useful for local payments, but it does not guarantee that a cloud provider's overseas billing processor will accept the same card for a recurring subscription. Check the country on your account, the currency and tax shown at checkout, and whether payment details remain valid for renewal. The Central Bank's <a href="https://cbu.uz/en/press_center/releases/4792983/" rel="noopener noreferrer" target="_blank">Apple Pay notice</a>, <a href="https://cbu.uz/en/press_center/releases/4929729/" rel="noopener noreferrer" target="_blank">card update</a> and <a href="https://cbu.uz/en/press_center/releases/4792986/" rel="noopener noreferrer" target="_blank">Google Pay notice</a> describe wallet support; the provider still controls its own billing rules.</p><p><strong>Data rules for cloud storage.</strong> Uzbekistan's personal-data law changed on 27 March 2026. Mandatory in-country storage applies to specified categories, including biometric data, genetic data and data about users of telecommunications services in Uzbekistan. Other personal data may be transferred abroad only when a safeguard recognised by the law is met. For a cloud-storage decision, list the types of files you will sync, identify the provider and its subprocessors, check where data is stored and accessed, and ask which transfer safeguard the provider relies on. A server-region selector by itself does not prove legal compliance. See <a href="https://lex.uz/docs/8105926" rel="noopener noreferrer" target="_blank">Law No. ZRU-1125 on LexUZ</a> and the <a href="https://lex.uz/ru/acts/8104580" rel="noopener noreferrer" target="_blank">official amendment text</a>; obtain qualified advice before uploading customer or employee records.</p><p><strong>Check your country’s billing options.</strong> Google publishes a <a href="https://knowledge.workspace.google.com/admin/billing/payment-options-in-my-country?hl=ru" rel="noopener noreferrer" target="_blank">payment-options page by country</a> for Workspace and other paid plans. Compare that with your bank card before choosing a plan.</p></section><aside aria-label="About the author" class="rh-author-card" style="max-width:900px;margin:32px auto;padding:18px 22px;border:1px solid rgba(128,128,128,.32);border-radius:12px;line-height:1.7"><strong>Written by <a href="about-us.html#editor">Abdulloh Mahmudov</a></strong><br/>The analysis evaluates sync, backup, version recovery, sharing permissions, storage limits, account security and future subscription costs. <a href="about-us.html#editor">More about the author</a> · <a href="https://www.instagram.com/abdullohbek22/" rel="me noopener noreferrer" target="_blank">Instagram</a> · <a href="https://t.me/abdullohbek22" rel="me noopener noreferrer" target="_blank">Telegram</a> · <a href="methodology.html">How Ranking Hours works</a></aside>
+<section aria-labelledby="buyer-workbench-cloud-storage-comparison" class="rh-buyer-workbench">
+<p class="rh-buyer-workbench__eyebrow">Your pre-purchase checklist</p>
+<h2 id="buyer-workbench-cloud-storage-comparison">Run a small restore test before trusting a cloud service</h2>
+<p class="rh-buyer-workbench__intro">Storage capacity is easy to compare; recovery is harder to judge until something goes wrong. A short trial with non-critical files can reveal whether a service fits your habits.</p>
+<div class="rh-buyer-workbench__grid"><article class="rh-buyer-workbench__card"><h3>Separate sync from backup</h3><p>Create a test folder and see what happens when a file is renamed, moved or deleted on one device. Sync keeps devices aligned; it does not automatically give you an independent backup of every version.</p></article><article class="rh-buyer-workbench__card"><h3>Try the recovery path</h3><p>Restore an older version of a document and recover a deleted file if the plan allows it. Note the retention window, who can restore files and whether recovery works from the web or only a desktop app.</p></article><article class="rh-buyer-workbench__card"><h3>Check how you would leave</h3><p>Before uploading a large archive, test export, shared-link permissions and file naming. Compare the renewal price and storage limits after promotional periods, not just the first month or free tier.</p></article></div>
+<p class="rh-buyer-workbench__takeaway">Keep a separate backup of irreplaceable files. Choose cloud storage for the collaboration and access features you will use, not as the only copy of important data.</p>
+</section><section aria-labelledby="rh-reader-matrix-cloud-storage-comparison-html-title" class="rh-decision-matrix" data-option-count="3" data-rh-decision-matrix="" id="rh-reader-matrix-cloud-storage-comparison-html">
+<p class="rh-decision-matrix__eyebrow">Interactive reader tool · your inputs only</p>
+<h2 id="rh-reader-matrix-cloud-storage-comparison-html-title">Build a decision scorecard for your shortlist</h2>
+<p class="rh-decision-matrix__intro">Start your decision with device and operating-system fit and recovery and version history. Device and operating-system fit: Check sync clients and feature support on every device you use, including mobile and desktop versions. Recovery and version history: Compare deleted-file recovery, version retention, ransomware recovery options and limits on your actual plan. Set each importance weight for your own use. Leave an option as “Not assessed” when the guide or your own checks do not give you enough evidence; the tool will exclude that factor for every option instead of treating a guess as a score.</p>
+<div aria-label="Score scale" class="rh-decision-matrix__scale"><span><strong>1</strong> Poor fit</span><span><strong>3</strong> Acceptable</span><span><strong>5</strong> Strong fit</span><span>Importance: 1 low → 5 essential</span></div>
+<div aria-label="Scrollable reader decision scorecard" class="rh-decision-matrix__table-wrap" role="region" tabindex="0">
+<table class="rh-decision-matrix__table"><thead><tr><th scope="col">Decision factor</th><th scope="col">What to check</th><th scope="col">Importance</th><th scope="col">Cloud shortlist A</th><th scope="col">Cloud shortlist B</th><th scope="col">Cloud shortlist C</th></tr></thead><tbody><tr data-rh-matrix-row=""><th scope="row">Device and operating-system fit</th><td>Check sync clients and feature support on every device you use, including mobile and desktop versions.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r1-w">Importance for Device and operating-system fit</label><select aria-label="Importance: Device and operating-system fit" class="rh-matrix-weight" id="rh-reader-matrix-cloud-storage-comparison-html-r1-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r1-o0">Cloud shortlist A fit for Device and operating-system fit</label><select aria-label="Cloud shortlist A: Device and operating-system fit" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-cloud-storage-comparison-html-r1-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r1-o1">Cloud shortlist B fit for Device and operating-system fit</label><select aria-label="Cloud shortlist B: Device and operating-system fit" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-cloud-storage-comparison-html-r1-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r1-o2">Cloud shortlist C fit for Device and operating-system fit</label><select aria-label="Cloud shortlist C: Device and operating-system fit" class="rh-matrix-score" data-option="2" id="rh-reader-matrix-cloud-storage-comparison-html-r1-o2"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Recovery and version history</th><td>Compare deleted-file recovery, version retention, ransomware recovery options and limits on your actual plan.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r2-w">Importance for Recovery and version history</label><select aria-label="Importance: Recovery and version history" class="rh-matrix-weight" id="rh-reader-matrix-cloud-storage-comparison-html-r2-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r2-o0">Cloud shortlist A fit for Recovery and version history</label><select aria-label="Cloud shortlist A: Recovery and version history" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-cloud-storage-comparison-html-r2-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r2-o1">Cloud shortlist B fit for Recovery and version history</label><select aria-label="Cloud shortlist B: Recovery and version history" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-cloud-storage-comparison-html-r2-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r2-o2">Cloud shortlist C fit for Recovery and version history</label><select aria-label="Cloud shortlist C: Recovery and version history" class="rh-matrix-score" data-option="2" id="rh-reader-matrix-cloud-storage-comparison-html-r2-o2"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Sharing and access control</th><td>Check link permissions, expiry, external sharing, admin controls and whether collaborators need paid accounts.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r3-w">Importance for Sharing and access control</label><select aria-label="Importance: Sharing and access control" class="rh-matrix-weight" id="rh-reader-matrix-cloud-storage-comparison-html-r3-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r3-o0">Cloud shortlist A fit for Sharing and access control</label><select aria-label="Cloud shortlist A: Sharing and access control" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-cloud-storage-comparison-html-r3-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r3-o1">Cloud shortlist B fit for Sharing and access control</label><select aria-label="Cloud shortlist B: Sharing and access control" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-cloud-storage-comparison-html-r3-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r3-o2">Cloud shortlist C fit for Sharing and access control</label><select aria-label="Cloud shortlist C: Sharing and access control" class="rh-matrix-score" data-option="2" id="rh-reader-matrix-cloud-storage-comparison-html-r3-o2"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr><tr data-rh-matrix-row=""><th scope="row">Long-term price and data exit</th><td>Compare renewal cost for the storage and users you need, then confirm how you can export or move your files.</td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r4-w">Importance for Long-term price and data exit</label><select aria-label="Importance: Long-term price and data exit" class="rh-matrix-weight" id="rh-reader-matrix-cloud-storage-comparison-html-r4-w"><option value="1">1 — Low</option><option value="2">2 — Below average</option><option selected="" value="3">3 — Medium</option><option value="4">4 — High</option><option value="5">5 — Essential</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r4-o0">Cloud shortlist A fit for Long-term price and data exit</label><select aria-label="Cloud shortlist A: Long-term price and data exit" class="rh-matrix-score" data-option="0" id="rh-reader-matrix-cloud-storage-comparison-html-r4-o0"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r4-o1">Cloud shortlist B fit for Long-term price and data exit</label><select aria-label="Cloud shortlist B: Long-term price and data exit" class="rh-matrix-score" data-option="1" id="rh-reader-matrix-cloud-storage-comparison-html-r4-o1"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td><td><label class="rh-matrix-visually-hidden" for="rh-reader-matrix-cloud-storage-comparison-html-r4-o2">Cloud shortlist C fit for Long-term price and data exit</label><select aria-label="Cloud shortlist C: Long-term price and data exit" class="rh-matrix-score" data-option="2" id="rh-reader-matrix-cloud-storage-comparison-html-r4-o2"><option value="">Not assessed</option><option value="1">1 — Poor fit</option><option value="2">2 — Weak fit</option><option value="3">3 — Acceptable</option><option value="4">4 — Good fit</option><option value="5">5 — Strong fit</option></select></td></tr></tbody></table>
+</div>
+<div class="rh-decision-matrix__actions"><button class="rh-matrix-calculate" type="button">Calculate my fit</button><button class="rh-matrix-reset" type="button">Clear scores</button></div>
+<div aria-atomic="true" aria-live="polite" class="rh-decision-matrix__result" tabindex="-1"><p>Choose scores for at least one complete factor, then calculate. The result reflects your own priorities, not a universal winner.</p></div>
+<p class="rh-decision-matrix__fineprint">The result is a weighted average of scores you enter. If any option is unassessed for a factor, that factor is omitted for all options. This is a personal planning aid—not a Ranking Hours rating, independent test, product guarantee or buying instruction. The scorecard runs in your browser; entries are not saved, sent to a server or used for advertising.</p>
+</section>
+<section aria-labelledby="rh-sources-title" class="rh-sources" id="research-sources" style="max-width:960px;margin:38px auto;padding:20px 24px;border:1px solid rgba(128,128,128,.38);border-radius:12px;font-size:.95rem;line-height:1.7;">
+<h2 id="rh-sources-title" style="font-size:1.25rem;margin:0 0 10px;">
+     Source notes for Cloud storage, compared properly: sync, sharing, recovery and what it…
+    </h2><div aria-label="How source labels should be interpreted" class="rh-source-role-legend">Source labels: <span class="rh-source-role-legend-item rh-source-role-official" title="Published features and terms, not a hands-on test.">Official product / service source</span> · <span class="rh-source-role-legend-item rh-source-role-independent" title="The publisher’s own sample, version, method and date.">Independent review / analysis</span> · <span class="rh-source-role-legend-item rh-source-role-public" title="Applicable rules or standards, with jurisdiction and date.">Public authority / technical standard</span> · <span class="rh-source-role-legend-item rh-source-role-market" title="A dated asking price or listing, not a sale or warranty guarantee.">Seller / market listing</span> · <span class="rh-source-role-legend-item rh-source-role-context" title="Secondary reporting, databases or community context; not primary proof or a controlled test.">Context / industry reporting</span></div>
+<p style="margin:0 0 10px;">
+     Use current Google, Microsoft and Dropbox plan/help pages for storage limits, sharing controls, recovery windows and cancellation terms. Independent cloud-storage comparisons add workflow context, but plan prices, storage bundles and retention terms should be checked at the time of purchase.
+    </p>
+<p class="rh-evidence-map">Reference list coverage: 3 official product or service sources; 3 independent reviews or analyses; 0 public-authority or technical-standard references; 0 seller or market listings; 0 secondary context sources (6 linked entries). Independent reviews and analyses are separate publisher assessments; their samples and methods differ, so their findings are not averaged into a Ranking Hours test score. These labels describe the role of each listed reference; they are not a quality score or blanket proof of every claim. Match the exact model, region, version, test method and publication date. A seller listing, when included, records what was advertised at the time; it does not prove a completed sale, genuine stock or an official local warranty.</p>
+<ul style="margin:0;padding-left:21px;">
+<li style="margin:9px 0;">
+<a data-rh-source-role="independent" href="https://dupple.com/learn/best-cloud-storage" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;" target="_blank">
+       Dupple independent cloud-storage comparison
+      </a><span class="rh-source-role rh-source-role-independent" title="Any measured result belongs to that publisher’s stated product version, sample, method and date; it is not a Ranking Hours test.">Independent review / analysis</span> 
+      — A cloud-storage recommendation based on its own criteria; compare its date and scoring method with your requirements.
+     </li>
+<li style="margin:9px 0;">
+<a data-rh-source-role="independent" href="https://www.experte.com/cloud-storage/onedrive-vs-google-drive" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;" target="_blank">
+       Experte independent plan comparison
+      </a><span class="rh-source-role rh-source-role-independent" title="Any measured result belongs to that publisher’s stated product version, sample, method and date; it is not a Ranking Hours test.">Independent review / analysis</span> 
+      — A comparative cloud-service test; its score describes that test method and should not be treated as a universal ranking.
+     </li>
+<li style="margin:9px 0;">
+<a data-rh-source-role="independent" href="https://digitalcitizen.life/google-drive-vs-onedrive-vs-dropbox-which-cloud-storage-is-right-for-you" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;" target="_blank">
+       Digital Citizen cloud-storage comparison
+      </a><span class="rh-source-role rh-source-role-independent" title="Any measured result belongs to that publisher’s stated product version, sample, method and date; it is not a Ranking Hours test.">Independent review / analysis</span> 
+      — A cloud-storage review/comparison; verify whether the plan tier and test period match the current service.
+     </li>
+</ul>
+<h3>
+     Cloud-provider plan, retention and recovery documentation
+    </h3>
+<p>
+     Provider help and pricing pages establish current storage quotas, plans and recovery features. Prices, version-history windows and business entitlements may change by country, subscription and account type.
+    </p>
+<ul>
+<li>
+<a data-rh-source-role="official" href="https://one.google.com/about/plans" rel="noopener noreferrer" target="_blank">
+       Google One plans
+      </a><span class="rh-source-role rh-source-role-official" title="Use for the provider’s published specifications, features, compatibility or terms—not as independent evidence of real-world performance.">Official product / service source</span> 
+      — Current consumer storage plan information.
+     </li>
+<li>
+<a data-rh-source-role="official" href="https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage" rel="noopener noreferrer" target="_blank">
+       Microsoft OneDrive plans
+      </a><span class="rh-source-role rh-source-role-official" title="Use for the provider’s published specifications, features, compatibility or terms—not as independent evidence of real-world performance.">Official product / service source</span> 
+      — Current OneDrive storage plans and supported features.
+     </li>
+<li>
+<a data-rh-source-role="official" href="https://www.dropbox.com/plans" rel="noopener noreferrer" target="_blank">
+       Dropbox plans
+      </a> <span class="rh-source-role rh-source-role-official" title="Official product or service information; not independent performance testing.">Official product / service source</span>
+      — Current storage and team-plan information.
+     </li>
+</ul>
+</section>
+<section aria-labelledby="rh-original-decision-heading" class="rh-practical-note" id="rh-original-decision-note" style="max-width:900px;margin:32px auto;padding:22px 24px;border:1px solid rgba(128,128,128,.32);border-radius:12px;line-height:1.75">
+<h2 id="rh-original-decision-heading" style="font-size:1.25rem;margin:0 0 12px">
+     Test file recovery before moving your archive to the cloud
+    </h2>
+<p>
+     Before moving important files, test one 500 MB folder containing documents, photos and a video. Time the upload on your usual connection, share a file to another device, delete a test copy and restore it from the recovery area. Check that names, dates and folder structure survive. Keep the original files until the restore test succeeds.
+    </p>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap f-grid">
+<div>
+<h4 aria-level="3" role="heading">
+      Ranking Hours
+     </h4>
+<p>
+      Cloud-storage services differ most in synchronisation, version history, sharing controls and recovery options. Compare the limits and renewal terms of the plan you will actually use, not storage figures alone.
+     </p>
+</div>
+<div>
+<h4>
+      Explore
+     </h4>
+<ul>
+<li>
+<a href="/">
+        Home
+       </a>
+</li>
+<li>
+<a href="categories.html">
+        Categories
+       </a>
+</li><li><a href="tools.html">Tools</a></li>
+<li>
+<a href="comparison-guides.html">
+        Comparisons
+       </a>
+</li>
+</ul>
+</div>
+<div>
+<h4>
+      Company
+     </h4>
+<ul>
+<li>
+<a href="about-us.html">
+        About Us
+       </a>
+</li>
+<li>
+<a href="contact.html">
+        Contact
+       </a>
+</li>
+</ul>
+</div>
+<div>
+<h4>
+      Legal
+     </h4>
+<ul>
+<li>
+<a href="privacy-policy.html">
+        Privacy Policy
+       </a>
+</li>
+<li>
+<a href="terms-of-service.html">
+        Terms of Service
+       </a>
+</li>
+</ul>
+</div>
+</div>
+<div class="wrap f-bottom">
+<p>
+     © 2025-2026 ranking-hours.uz — All rights reserved.
+    </p>
+<p>
+     Guides are researched and reviewed by Abdulloh Mahmudov.
+    </p>
+</div>
+<nav aria-label="Policies and disclosures" class="policy-links">
+<span>
+     Policies:
+    </span>
+<a href="cookie-policy.html">
+     Cookie Policy
+    </a>
+<a href="affiliate-disclosure.html">
+     Affiliate Disclosure
+    </a>
+<a href="disclaimer.html">
+     Disclaimer
+    </a>
+<a href="editorial-policy.html">
+     Editorial Policy
+    </a>
+<a href="testing-records.html">Research Index</a> <a href="corrections.html">Corrections</a> <a href="price-snapshot.html">Price Snapshot</a></nav>
+</footer>
+<script>(function(){function h(i){var f=i.closest("figure");(f||i).style.display="none"}document.querySelectorAll("img").forEach(function(i){if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")){h(i)}i.addEventListener("error",function(){h(i)})})})();</script><script defer="True" src="rh-decision-matrix.js"></script></body>
+</html>

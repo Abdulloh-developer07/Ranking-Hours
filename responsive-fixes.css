@@ -1,0 +1,528 @@
+/* Ranking Hours — shared responsive and navigation fixes (V47) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+body {
+  min-width: 0;
+  overflow-x: clip;
+}
+
+img,
+picture,
+video,
+canvas,
+svg,
+iframe,
+embed,
+object {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+main,
+header,
+footer,
+section,
+article,
+aside,
+nav,
+figure,
+form,
+fieldset {
+  min-width: 0;
+  max-width: 100%;
+}
+
+a,
+p,
+li,
+button,
+th,
+td,
+label,
+figcaption,
+blockquote {
+  overflow-wrap: anywhere;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+  min-width: 0;
+  font: inherit;
+}
+
+pre,
+code,
+kbd,
+samp {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Keep content wrappers inside the screen even when a page has a fixed max-width. */
+.container,
+.wrap,
+.narrow,
+.main-layout,
+.content,
+.layout,
+.page,
+.article,
+.article-inner,
+.hero-inner,
+.hero-in,
+.nav-inner,
+.topbar-in,
+.top-in,
+.bar-in,
+.band-in,
+.chips-inner,
+.chips-in,
+.foot-in,
+.foot-base,
+.foot-grid,
+.uniform-footer,
+.base,
+.base-grid,
+.board,
+.rr-box,
+.stats,
+.cover,
+.strip,
+.end,
+.end-grid {
+  min-width: 0;
+  max-width: 100%;
+}
+
+[class*="grid"] > *,
+[class*="columns"] > * {
+  min-width: 0;
+}
+
+/* Some pages used a desktop-only nav rule or hid the links without a menu button.
+   Keep those links visible and wrapped on narrow screens. */
+@media (max-width: 760px) {
+  nav.navbar > .container,
+  nav.navbar .container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    padding: 12px 16px !important;
+    margin-inline: auto !important;
+  }
+
+  nav.navbar .nav-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  nav.navbar .nav-menu > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    min-height: 40px;
+    padding: 6px 8px;
+    line-height: 1.3;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .nav-menu,
+  .nav-links,
+  .nav-list,
+  .nb-links,
+  .links-grid,
+  .footer-links {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .container,
+  .wrap,
+  .narrow,
+  .main-layout,
+  .content,
+  .layout,
+  .page,
+  .article,
+  .article-inner,
+  .rr-box {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .hero,
+  .hero-inner,
+  .hero-in,
+  .hero-image,
+  .comparison-images,
+  .comparison-content {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-image,
+  .comparison-images {
+    flex-wrap: wrap;
+  }
+
+  .comparison-card,
+  .result-item-card,
+  .category-card,
+  .feature-card,
+  .card,
+  .panel,
+  .box,
+  .callout {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  button,
+  .btn,
+  .btn-submit,
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Tables remain readable and can be swiped rather than stretching the page. */
+  table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  th,
+  td {
+    overflow-wrap: anywhere;
+  }
+
+  /* One content column is easier to read on a phone. */
+  [class*="grid"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .form-row,
+  .contact-wrapper,
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .container,
+  .wrap,
+  .narrow,
+  .main-layout,
+  .content,
+  .layout,
+  .page,
+  .article,
+  .article-inner,
+  .rr-box {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 7.5vw, 2.4rem) !important;
+    line-height: 1.16;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .links,
+  .links > li {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .links a,
+  .links a.cta {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .links a.cta {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .nav ul.links {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px 16px !important;
+    box-sizing: border-box;
+  }
+
+  .nav ul.links > li {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .nav ul.links > li > a {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+/* Consistent access to publisher policies and disclosures. */
+.policy-links { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 16px; width:calc(100% - 32px); max-width:1180px; margin:18px auto 0; padding:12px 0 4px; border-top:1px solid rgba(127,127,127,.25); font-size:.88rem; line-height:1.5; }
+.policy-links span { font-weight:600; }
+.policy-links a { text-decoration:underline; text-underline-offset:2px; }
+.policy-links a:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+
+/* Original editorial diagrams added in V54 */
+.rh-original-visual{max-width:1040px;margin:24px auto 30px;padding:12px 14px;border:1px solid rgba(120,140,165,.32);border-radius:16px;background:rgba(245,248,252,.72)}
+.rh-original-visual img{display:block;width:100%;height:auto;max-width:100%;border-radius:10px}
+.rh-original-visual figcaption{margin:9px 4px 2px;font-size:.88rem;line-height:1.5;opacity:.82}
+
+
+/* V65 — individual, use-case decision analysis on each comparison/article */
+.rh-original-analysis{max-width:960px;width:calc(100% - 32px);margin:2rem auto;padding:1.25rem 1.4rem;border:1px solid rgba(127,127,127,.35);border-left:4px solid currentColor;border-radius:14px;background:rgba(127,127,127,.055);line-height:1.7;}
+.rh-original-analysis .rh-analysis-kicker{margin:0 0 .35rem;font-size:.76rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;opacity:.72;}
+.rh-original-analysis h2{margin:.15rem 0 .65rem;line-height:1.28;}
+.rh-original-analysis>p:not(.rh-analysis-kicker){margin:.55rem 0 .8rem;}
+.rh-original-analysis ul{margin:.6rem 0 .9rem;padding-left:1.25rem;}
+.rh-original-analysis li{margin:.58rem 0;padding-left:.12rem;}
+.rh-original-analysis .rh-analysis-limit{font-size:.9rem;opacity:.78;margin-bottom:0;}
+@media(max-width:640px){.rh-original-analysis{width:calc(100% - 24px);padding:1rem;margin:1.4rem auto}.rh-original-analysis li{margin:.7rem 0}}
+
+
+/* V67 mobile QA fixes: keep comparison search controls and contact process cards inside narrow screens. */
+@media (max-width: 640px) {
+  .filter-controls-lower {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .filter-controls-lower > *,
+  .search-box {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+  }
+  .search-box button {
+    flex: 0 0 auto;
+    padding-inline: 1rem;
+  }
+  .sort-select {
+    width: 100%;
+    min-width: 0;
+  }
+  .protocol-box {
+    padding: 1.25rem !important;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .protocol-steps {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.25rem !important;
+    width: 100%;
+    min-width: 0;
+  }
+  .protocol-steps > *,
+  .step-node,
+  .step-num {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+}
+
+
+/* Keep decorative search-page glow layers out of the document scroll area. */
+body::before, body::after { position: fixed; }
+
+
+/* V69 accessibility baseline: keyboard skip path, visible focus and reduced motion. */
+.skip-link {
+  position: fixed !important;
+  z-index: 10000 !important;
+  top: 8px !important;
+  left: 8px !important;
+  transform: translateY(-160%) !important;
+  padding: 12px 16px !important;
+  border: 2px solid #38bdf8 !important;
+  border-radius: 8px !important;
+  background: #0a0f1d !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: none !important;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0) !important;
+  outline: 3px solid #a855f7 !important;
+  outline-offset: 3px !important;
+}
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #38bdf8 !important;
+  outline-offset: 3px !important;
+}
+main[id] { scroll-margin-top: 1.5rem; }
+button, input[type="button"], input[type="submit"], select { touch-action: manipulation; }
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+
+/* V70 — source provenance is visible without overpowering the article. */
+.rh-evidence-map {
+  margin: 12px 0 16px;
+  padding: 10px 12px;
+  border-left: 3px solid #6686a8;
+  border-radius: 6px;
+  background: rgba(105, 130, 160, .08);
+  font-size: .9rem;
+  line-height: 1.6;
+}
+.rh-evidence-map strong { font-weight: 750; }
+
+/* V70 — keep decorative motion and backdrop compositing modest on small devices. */
+@media (max-width: 760px) {
+  .navbar { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  .navbar::after,
+  .logo span,
+  .btn-primary,
+  .feature-icon i,
+  .hero-title span,
+  .manifesto-box::before,
+  .feature-card::before,
+  .comparison-card::before { animation: none !important; }
+  .feature-card:hover,
+  .comparison-card:hover,
+  .hero-image img:hover { transform: none !important; box-shadow: none !important; }
+}
+
+
+/* V71 — region-specific buying guidance, shown before detailed comparisons. */
+.rh-market-note {
+  display: block;
+  width: min(100%, 1120px);
+  margin: 1.15rem auto 1.45rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid #35516d;
+  border-left: 4px solid #60a5fa;
+  border-radius: 10px;
+  background: #101d2d;
+  color: #e5edf7;
+  font-size: .96rem;
+  line-height: 1.65;
+  text-align: left;
+}
+.rh-market-note-heading {
+  margin: 0 0 .4rem;
+  color: #f8fafc;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 750;
+}
+.rh-market-note p { margin: 0; color: #d8e3f0; }
+.rh-market-note a { color: #93c5fd; text-decoration: underline; text-underline-offset: 2px; }
+.rh-market-note a:focus-visible { outline: 2px solid #bfdbfe; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .rh-market-note { margin: .9rem auto 1.1rem; padding: .85rem .9rem; font-size: .92rem; }
+}
+
+
+/* v141: keep calculator fields and dense data tables usable on narrow screens. */
+.rh-main .tool .grid > label { min-width: 0; }
+.rh-main .tool input, .rh-main .tool select { box-sizing: border-box; max-width: 100%; width: 100%; }
+.rh-main .tool-output { overflow-wrap: anywhere; line-height: 1.65; }
+.rh-main .tw, .rh-main .table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rh-main table { max-width: 100%; }
+.rh-main th, .rh-main td { overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .rh-main .tool { padding: 14px; }
+  .rh-main .tool .grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .rh-main .tool-output { font-size: .95rem; }
+}

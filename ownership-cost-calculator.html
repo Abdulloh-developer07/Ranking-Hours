@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>Ownership Cost Calculator | Ranking Hours</title>
+<meta content="Estimate total ownership cost from purchase price, running costs, expected repairs and resale value over your chosen time period." name="description"/>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/><noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/></noscript>
+<noscript></noscript>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://ranking-hours.uz/ownership-cost-calculator.html" rel="canonical"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Ownership Cost Calculator | Ranking Hours","description":"Estimate total ownership cost from purchase price, running costs, expected repairs and resale value over your chosen time period.","url":"https://ranking-hours.uz/ownership-cost-calculator.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://ranking-hours.uz/ownership-cost-calculator.html"},"publisher":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"}}</script>
+<meta content="article" property="og:type"/><meta content="Ownership Cost Calculator | Ranking Hours" property="og:title"/><meta content="Estimate total ownership cost from purchase price, running costs, expected repairs and resale value over your chosen time period." property="og:description"/>
+<meta content="Ranking Hours" property="og:site_name"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" property="og:image:alt"/>
+<meta content="https://ranking-hours.uz/ownership-cost-calculator.html" property="og:url"/><meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" name="twitter:image"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" name="twitter:image:alt"/>
+<style>
+:root{
+  --paper:#eef1f4;
+  --ink:#101826;
+  --ink-soft:#4c5566;
+  --line:#c9d1db;
+  --navy:#122a4d;
+  --steel:#31527d;
+  --amber:#d97b2b;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background:
+    linear-gradient(var(--paper) 1px, transparent 1px) 0 0/100% 28px,
+    var(--paper);
+  color:var(--ink);
+  font-family:'IBM Plex Sans',-apple-system,sans-serif;
+  line-height:1.65;
+}
+h1,h2,h3{margin:0 0 .5em;color:var(--ink);}
+code,.mono{font-family:'IBM Plex Mono',monospace;}
+a{color:inherit;}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px;}
+
+.topbar{background:var(--navy);color:#dbe4f0;font-size:.8rem;text-align:center;padding:7px 0;}
+.nav{background:var(--card);border-bottom:2px solid var(--navy);position:sticky;top:0;z-index:40;}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;flex-wrap:wrap;gap:12px;}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:1.25rem;color:var(--navy);}
+.brand i{color:var(--amber);}
+.nav ul{list-style:none;display:flex;gap:20px;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--ink-soft);}
+.nav a.active{color:var(--navy);border-bottom:2px solid var(--amber);padding-bottom:3px;}
+.nav a:hover{color:var(--navy);}
+
+.hero{padding:54px 0 26px;}
+.hero .doc-id{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--steel);background:#dde6f0;display:inline-block;padding:4px 10px;border-radius:3px;}
+.hero h1{font-size:2.4rem;margin:16px 0 12px;max-width:18ch;line-height:1.15;}
+.hero p.lede{font-size:1.12rem;color:var(--ink-soft);max-width:62ch;}
+.hero .rev{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:#7d879a;margin-top:14px;}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:34px 36px;margin:30px 0;}
+.panel h2{font-size:1.4rem;border-left:4px solid var(--amber);padding-left:14px;}
+.panel p{color:var(--ink-soft);margin:0 0 16px;}
+.panel p strong{color:var(--ink);}
+
+.pipeline{list-style:none;padding:0;margin:0;position:relative;}
+.pipeline::before{content:'';position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:var(--line);}
+.pipeline li{position:relative;padding-left:56px;margin-bottom:26px;}
+.pipeline .num{position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-weight:600;}
+.pipeline h3{font-size:1.05rem;margin-bottom:4px;}
+.pipeline p{margin:0;}
+
+.tier-table{width:100%;border-collapse:collapse;font-size:.9rem;margin:14px 0;}
+.tier-table th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:.8rem;}
+.tier-table td{padding:10px 12px;border-bottom:1px solid var(--line);color:var(--ink-soft);vertical-align:top;}
+.tier-table tr:nth-child(even) td{background:#f4f7fa;}
+.tier-table td.tier-tag{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--navy);white-space:nowrap;}
+
+.reject-list{list-style:none;padding:0;margin:0;}
+.reject-list li{padding:10px 0 10px 30px;position:relative;border-bottom:1px dashed var(--line);color:var(--ink-soft);}
+.reject-list li:last-child{border-bottom:none;}
+.reject-list li::before{content:'\2715';position:absolute;left:0;color:#b03a2e;font-weight:700;}
+
+.cadence-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px;}
+.cadence-card{background:#f4f7fa;border:1px solid var(--line);border-radius:5px;padding:16px 18px;}
+.cadence-card .freq{font-family:'IBM Plex Mono',monospace;color:var(--amber);font-weight:600;font-size:.85rem;}
+.cadence-card h4{margin:4px 0 6px;font-size:.98rem;}
+.cadence-card p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+.callout{background:var(--navy);color:#e6ecf5;border-radius:6px;padding:24px 28px;margin:26px 0;}
+.callout p{color:#c9d6e8;margin:0;}
+.callout strong{color:#fff;}
+
+@media(max-width:760px){.cadence-grid{grid-template-columns:1fr;}.hero h1{font-size:1.9rem;}.panel{padding:26px 22px;}}
+
+footer{background:var(--navy);color:#dbe4f0;padding:46px 0 0;margin-top:20px;}
+.footer-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:28px;padding-bottom:28px;border-bottom:1px solid #253f65;}
+.footer-brand p{font-size:.86rem;color:#a9bad3;max-width:320px;}
+.footer-links{list-style:none;display:flex;gap:22px;flex-wrap:wrap;padding:0;margin:0;}
+.footer-links a{color:#dbe4f0;text-decoration:none;font-size:.9rem;}
+.footer-links a:hover{color:var(--amber);}
+.footer-legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:18px 0 24px;font-size:.76rem;color:#7f93b3;}
+.footer-legal a{color:#7f93b3;text-decoration:none;margin-right:12px;}
+</style>
+<style>/* small-screen safety */@media(max-width:400px){table{display:block;overflow-x:auto;max-width:100%}}@media(max-width:340px){html,body{overflow-x:hidden}}</style>
+<link href="responsive-fixes.css" rel="stylesheet"/>
+<style id="ranking-hours-accessibility-layer">
+/* ===== Accessibility refinements (site-wide; WCAG 2.2 AA target) ===== */
+html { scroll-behavior: auto; }
+body { max-width: 100%; }
+body.a11y-theme-light {
+  --a11y-copy: #334155;
+  --a11y-link: #174ea6;
+  --a11y-focus: #005fcc;
+  --a11y-focus-halo: #ffffff;
+  --muted: #5f594f;
+  --text-muted: #475569;
+  --text-secondary: #475569;
+  --ink-soft: #475569;
+  --ink-2: #475569;
+  --soft: #4b455c;
+}
+body.a11y-theme-dark {
+  --a11y-copy: #d1d5db;
+  --a11y-link: #7dd3fc;
+  --a11y-focus: #facc15;
+  --a11y-focus-halo: #111827;
+  --muted: #cbd5e1;
+  --text-muted: #b8c5d8;
+  --text-secondary: #cbd5e1;
+  --ink-soft: #cbd5e1;
+  --ink-2: #cbd5e1;
+}
+/* Keep secondary copy readable on the page's own light or dark canvas. */
+body.a11y-theme-light :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #475569 !important;
+}
+body.a11y-theme-dark :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #cbd5e1 !important;
+}
+/* Several dark-theme footers used subdued gray that was too faint. */
+body.a11y-theme-dark :is(.f-bottom,.uf-bottom,.footer-bottom,.footer-note,.footer-meta) {
+  color: #cbd5e1 !important;
+}
+/* Reading links are distinguishable without relying on color alone. */
+body.a11y-theme-light main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #174ea6 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+body.a11y-theme-dark main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+/* Visible, high-contrast keyboard focus on every interactive control. */
+body.a11y-theme-light :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+body.a11y-theme-dark :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+  position: relative;
+  z-index: 2;
+}
+.skip-link {
+  position: fixed !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 100000 !important;
+  transform: translateY(calc(-100% - 16px));
+  padding: 12px 16px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px !important;
+  background: #102a56 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: underline !important;
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+main, header, footer, nav, section { scroll-margin-top: 6rem; }
+/* Comfortable target sizes and legible form controls. */
+button, input[type="button"], input[type="submit"], input[type="reset"], select {
+  min-height: 44px;
+}
+header nav a, .nav-menu a, .nav-links a, .nav-link, .navbar a, .nav a, .hud-links a, .pn-links a, .nb-links a, .keynav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+input, select, textarea { max-width: 100%; }
+input::placeholder, textarea::placeholder { color: #64748b; opacity: 1; }
+body.a11y-theme-dark input::placeholder, body.a11y-theme-dark textarea::placeholder { color: #b8c5d8; opacity: 1; }
+body.a11y-theme-dark .search-input::placeholder { color: #b8c5d8 !important; opacity: 1; }
+body.a11y-theme-light .search-input::placeholder { color: #475569 !important; opacity: 1; }
+/* Prevent clipping at narrow widths and allow data tables to scroll locally. */
+img, video, canvas, iframe { max-width: 100%; }
+@media (max-width: 760px) {
+  header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .container, .wrap { max-width: 100%; }
+  .grid, .two-col, .contact-wrapper, .story-content, .team-card.founder, .comparison-grid, .content-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  body { overflow-wrap: anywhere; }
+  input, select, textarea { width: 100%; min-width: 0; }
+}
+/* Respect a visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Accessible captions and labels that remain available to assistive technology. */
+.a11y-visually-hidden, .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Keep mobile menu controls visibly identifiable even when an icon font is unavailable. */
+button.burger { position: relative; }
+button.burger::before { content: "☰"; display: inline-block; font-family: Arial, sans-serif; font-size: 1.25rem; line-height: 1; color: currentColor; }
+button.burger > i { display: none !important; }
+</style><style id="ranking-hours-accessibility-v79">
+/* Ranking Hours V79: site-wide accessibility and contrast refinements */
+html { scroll-behavior: auto !important; }
+:where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 5;
+}
+body.a11y-theme-dark :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline-color: #facc15 !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+}
+:where(button, input[type="button"], input[type="submit"], input[type="reset"], select, summary, [role="button"], [role="tab"]) { min-height: 44px; }
+:where(input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="number"], select, textarea) {
+  font: inherit;
+  max-width: 100%;
+}
+body.a11y-theme-light :where(input, select, textarea) {
+  color: #1e293b;
+  border-color: #64748b;
+}
+body.a11y-theme-dark :where(input, select, textarea) {
+  color: #f8fafc;
+  border-color: #94a3b8;
+}
+body.a11y-theme-light :where(input, textarea)::placeholder { color: #475569 !important; opacity: 1 !important; }
+body.a11y-theme-dark :where(input, textarea)::placeholder { color: #cbd5e1 !important; opacity: 1 !important; }
+:where(button, input, select, textarea) { accent-color: #1456a0; }
+:where(table) { border-collapse: collapse; }
+:where(th, td) { overflow-wrap: anywhere; }
+:where(img, video, canvas, iframe) { max-width: 100%; }
+@media (max-width: 760px) {
+  :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+  :where(header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav) { max-width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 3px solid Highlight !important; box-shadow: none !important; }
+  :where(button, input, select, textarea) { border: 1px solid ButtonText; }
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+
+
+body.a11y-theme-light .rev { color:#475569 !important; }
+
+</style>
+<style id="ranking-hours-v79-skip-focus-final">
+/* Keep the skip link visibly on-screen and unmistakably focused on every theme. */
+body.a11y-theme-light a.skip-link:focus, body.a11y-theme-light a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #005fcc !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #ffffff !important; background:#102a56 !important; color:#ffffff !important;
+}
+body.a11y-theme-dark a.skip-link:focus, body.a11y-theme-dark a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #facc15 !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #111827 !important; background:#102a56 !important; color:#ffffff !important;
+}
+</style>
+<link href="https://ranking-hours.uz/feed.xml" rel="alternate" title="Ranking Hours" type="application/rss+xml"/><link href="rh-design-refinement.css" rel="stylesheet"/>
+<link href="rh-design-v135.css" rel="stylesheet"/><link href="rh-v144-quality.css" rel="stylesheet"/>
+</head>
+<body class="a11y-theme-dark">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="topbar">Tool · works in your browser, nothing is sent anywhere.</div>
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="/"><i aria-hidden="true" class="fas fa-diagram-project"></i>Ranking Hours</a>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="comparison-guides.html">Comparisons</a></li>
+<li><a href="categories.html">Categories</a></li><li><a href="tools.html">Tools</a></li>
+<li><a href="methodology.html">Methodology</a></li>
+<li><a href="about-us.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="hero">
+<div class="wrap">
+<span class="doc-id mono">TOOL-01</span>
+<h1>Ownership cost calculator</h1><p class="calculator-limit-note" style="max-width:900px;margin:14px auto 20px;padding:12px 16px;border-left:4px solid #64748b;background:rgba(100,116,139,.08);font-size:.95rem;line-height:1.6;">Calculator result is an estimate based only on the figures you enter. It is not a quote, independent product test, guarantee of resale value, or financial advice. Use local prices, electricity/fuel costs, taxes and warranty terms for your country.</p>
+<p class="lede">See which of two products is cheaper to own for the time you will keep it.</p>
+<p class="rev">Page reviewed 5 December 2026; calculator formula unchanged.</p>
+</div>
+</section>
+<div class="wrap">
+<div class="panel" id="calc">
+<h2>Compare the real cost of two products</h2>
+<p>The price tag is only part of what a product costs. Enter what you expect to pay for each option, how long you plan to keep it, what it costs to run each year, and what you could sell it for at the end. The starting values are only examples, so replace them with your own. Choose a three-letter currency code and use that same currency for every amount; the calculator does not convert money. Nothing you type leaves your browser.</p>
+<style>
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.cc-grid{grid-template-columns:1fr}}
+.cc-card{border:1px solid #d5dbe5;border-radius:10px;padding:16px}
+.cc-card h3{margin:0 0 10px}
+.cc-card label{display:block;font-size:.9rem;margin:10px 0 4px}
+.cc-card input{width:100%;box-sizing:border-box;padding:9px 10px;font-size:1rem;border:1px solid #b9c2d0;border-radius:6px}
+.cc-out{margin-top:18px;padding:16px;border-radius:10px;border:1px solid #d5dbe5}
+.cc-out table{width:100%;border-collapse:collapse}
+.cc-out th,.cc-out td{text-align:left;padding:8px 6px;border-bottom:1px solid #e3e8ef}
+.cc-win{font-weight:600;margin-top:12px}
+</style>
+<div class="cc-card" style="margin-bottom:18px">
+<label for="currency">Currency code (use the same currency for every amount)</label>
+<input aria-describedby="currency-help" autocomplete="off" id="currency" maxlength="3" pattern="[A-Za-z]{3}" type="text" value="USD"/>
+<p id="currency-help" style="margin:6px 0 0;color:#596579;font-size:.85rem">Examples: USD, UZS, EUR or GBP. The calculator does not convert currencies.</p>
+</div>
+<div class="cc-grid">
+<div class="cc-card"><h3>Option A</h3>
+<label for="a-name">Name</label><input id="a-name" value="Option A"/>
+<label for="a-price">Purchase price</label><input id="a-price" min="0" step="any" type="number" value="1000"/>
+<label for="a-run">Yearly running cost (power, subscription, accessories, repairs)</label><input id="a-run" min="0" step="any" type="number" value="50"/>
+<label for="a-resale">Resale value after you stop using it</label><input id="a-resale" min="0" step="any" type="number" value="300"/></div>
+<div class="cc-card"><h3>Option B</h3>
+<label for="b-name">Name</label><input id="b-name" value="Option B"/>
+<label for="b-price">Purchase price</label><input id="b-price" min="0" step="any" type="number" value="800"/>
+<label for="b-run">Yearly running cost (power, subscription, accessories, repairs)</label><input id="b-run" min="0" step="any" type="number" value="90"/>
+<label for="b-resale">Resale value after you stop using it</label><input id="b-resale" min="0" step="any" type="number" value="150"/></div>
+</div>
+<div class="cc-card" style="margin-top:18px"><label for="years">How many years will you keep it?</label><input id="years" max="30" min="1" step="1" type="number" value="4"/></div>
+</div>
+<div class="panel" id="how">
+<h2>How the numbers are worked out</h2>
+<p><strong>Total cost</strong> = purchase price + (yearly running cost × years) − resale value.<br/><strong>Cost per year</strong> = total cost ÷ years, and <strong>cost per month</strong> = cost per year ÷ 12.</p>
+<p>The tool does not know your real prices, how long a battery will last, or what a used model will sell for. Use it to see whether a cheaper product with higher running costs, or a pricier one that keeps its value, comes out ahead for the time you expect to own it. Treat the result as an estimate. For help choosing which products to compare, see <a href="how-to-choose.html">How to choose</a> or browse <a href="comparison-guides.html">all comparisons</a>.</p>
+</div>
+<div class="panel" id="example">
+<h2>A worked example</h2>
+<p>Take the starting values in the calculator. Option A costs 1,000 to buy, 50 a year to run and sells for 300 at the end. Option B costs 800 to buy, 90 a year to run and sells for 150. Over four years, A comes to 1,000 + (50 × 4) − 300 = 900, and B comes to 800 + (90 × 4) − 150 = 1,010.</p>
+<p>So the product that looked 200 more expensive on the shelf ends up about 110 cheaper over four years, or roughly 19 a month against 21. The gap comes from two things the price tag hides: B costs more to run, and A keeps more of its value. Change the number of years to 1 and the answer flips, because the cheaper purchase wins when you keep a product for a short time.</p>
+</div>
+<div class="panel" id="inputs">
+<h3 id="break-even-check">A quick break-even check</h3><p>Before considering resale value, divide the higher purchase price by the annual running-cost saving. For example, if Option A costs 200 more upfront but saves 50 each year to run, the simple break-even point is four years (200 ÷ 50). Keeping the product for less than four years would not recover that upfront difference through running-cost savings alone; keeping it longer might. This is only a shortcut: it excludes resale value, financing, inflation, repairs that vary by year and any change in usage. Use the full calculator for the total-cost estimate, and test more than one realistic usage assumption.</p><h2>What to put in each box</h2>
+<p><strong>Purchase price.</strong> Use what you will really pay, including tax, delivery and any accessory you would need on day one, such as a case, a cable or a mounting kit.</p>
+<p><strong>Yearly running cost.</strong> This is where most people leave money out. For a home appliance it is mostly electricity, water and filters. For a phone or laptop it may be a charger, a screen protector, cloud storage or a repair plan. For software it is the subscription. For a car it is fuel or charging, insurance, tyres and servicing. A rough honest number is better than zero.</p>
+<p><strong>Resale value.</strong> Look at what the same model, a few years old, is listed for in your local second-hand market. Brands that hold their value can close a large price gap. If you plan to keep the product until it stops working, enter 0.</p>
+<p><strong>Years.</strong> Be realistic. Phones and earbuds are often replaced sooner than people expect, while refrigerators and washing machines can last ten years or more.</p>
+</div>
+<div class="panel" id="limits">
+<h2>What the calculator leaves out</h2>
+<p>It does not discount future money, so it ignores inflation and interest. All six amount fields must use the same currency; the tool validates the figures but does not verify whether your estimates match a retailer, bank or repair quote. It also cannot price things that matter but are hard to count: comfort, build quality, how annoying a product is to use, or how long the manufacturer keeps releasing updates. If the totals are close, treat the result as a tie and decide on those things instead. Our <a href="how-to-choose.html">buyer's guide</a> explains how to weigh them, and our <a href="comparison-guides.html">comparisons</a> go through specific pairs of products in detail.</p>
+</div>
+<script>
+(function(){
+ function fieldNumber(id){
+  var el=document.getElementById(id), raw=el.value.trim(), n=raw===''?NaN:Number(raw);
+  var max=el.max===''?Infinity:Number(el.max);
+  var valid=Number.isFinite(n)&&n>=0&&n<=max;
+  el.setAttribute('aria-invalid',valid?'false':'true');
+  return valid?n:null;
+ }
+ function esc(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+ function name(id,d){var s=document.getElementById(id).value.trim();return s||d;}
+ function calc(){
+  var out=document.getElementById('cc-out');
+  var code=document.getElementById('currency').value.trim().toUpperCase();
+  var years=fieldNumber('years');
+  var ids=['a-price','a-run','a-resale','b-price','b-run','b-resale'];
+  var vals={}; ids.forEach(function(id){vals[id]=fieldNumber(id);});
+  var currencyOK=/^[A-Z]{3}$/.test(code);
+  document.getElementById('currency').setAttribute('aria-invalid',currencyOK?'false':'true');
+  if(!currencyOK){out.innerHTML='<p role="alert"><strong>Enter a three-letter currency code</strong>, such as USD, UZS, EUR or GBP. All amounts must use this same currency; no conversion is performed.</p>';return;}
+  if(years===null||!Number.isInteger(years)||years<1||years>30){out.innerHTML='<p role="alert"><strong>Enter a whole number from 1 to 30</strong> for the number of years.</p>';return;}
+  if(ids.some(function(id){return vals[id]===null;})){out.innerHTML='<p role="alert"><strong>Check the amount fields.</strong> Enter a valid number of zero or more in every purchase, running-cost and resale field. Do not leave an amount blank.</p>';return;}
+  var formatter;
+  try{formatter=new Intl.NumberFormat(undefined,{style:'currency',currency:code,maximumFractionDigits:2});}
+  catch(e){out.innerHTML='<p role="alert"><strong>That currency code is not recognised by this browser.</strong> Use a three-letter code such as USD, UZS, EUR or GBP.</p>';return;}
+  function money(x){return formatter.format(x);}
+  var options=['a','b'].map(function(k){
+   var total=vals[k+'-price']+vals[k+'-run']*years-vals[k+'-resale'];
+   return {n:name(k+'-name',k.toUpperCase()),t:total,py:total/years,pm:total/years/12};
+  });
+  var diff=Math.abs(options[0].t-options[1].t), winner=options[0].t<=options[1].t?options[0]:options[1];
+  var html='<table><tr><th></th><th>'+esc(options[0].n)+'</th><th>'+esc(options[1].n)+'</th></tr>'+ 
+   '<tr><td>Total over '+years+' year'+(years>1?'s':'')+'</td><td>'+money(options[0].t)+'</td><td>'+money(options[1].t)+'</td></tr>'+ 
+   '<tr><td>Per year</td><td>'+money(options[0].py)+'</td><td>'+money(options[1].py)+'</td></tr>'+ 
+   '<tr><td>Per month</td><td>'+money(options[0].pm)+'</td><td>'+money(options[1].pm)+'</td></tr></table>';
+  html+=diff<0.01?'<p class="cc-win">The two options cost about the same over this period.</p>':'<p class="cc-win">'+esc(winner.n)+' costs about '+money(diff)+' less over '+years+' year'+(years>1?'s':'')+'.</p>';
+  out.innerHTML=html;
+ }
+ document.querySelectorAll('.cc-card input, #years').forEach(function(input){input.addEventListener('input',calc);});
+ calc();
+})();
+</script>
+</div>
+<style>.rr-box{max-width:1080px;width:92%;margin:36px auto;padding:18px 20px;border:1px solid rgba(128,128,128,.35);border-radius:12px}.rr-box h2{font-size:1.15rem;margin:0 0 10px}.rr-box ul{margin:0;padding-left:20px}.rr-box li{margin:6px 0}.rr-box a{text-decoration:underline}</style><section aria-label="Related reading" class="rr-box"><h2>Related reading</h2><ul><li><a href="camera-buying-guide.html">Camera comparisons and buying guidance</a></li><li><a href="technology-buying-guides.html">Technology guides</a> (all guides in this category)</li><li><a href="how-to-choose.html">How to choose: a practical buyer's guide</a></li></ul></section>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<a class="brand" href="/" style="color:#fff;"><i aria-hidden="true" class="fas fa-diagram-project"></i>Ranking Hours</a>
+<p>Independent comparisons and buying guides for phones, computers, cars, appliances, and software.</p>
+</div>
+<ul class="footer-links">
+<li><a href="/">Home</a></li>
+<li><a href="comparison-guides.html">Comparisons</a></li>
+<li><a href="categories.html">Categories</a></li><li><a href="tools.html">Tools</a></li>
+<li><a href="how-to-choose.html">How to Choose</a></li>
+<li><a href="about-us.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-legal">
+<div><a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-of-service.html">Terms of Service</a>
+<a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+<a href="editorial-policy.html">Editorial Policy</a></div>
+<div>© 2025-2026 ranking-hours.uz. All rights reserved.</div>
+</div>
+</div>
+<nav aria-label="Policies and disclosures" class="policy-links"><span>Policies:</span> <a href="cookie-policy.html">Cookie Policy</a> <a href="disclaimer.html">Disclaimer</a><a href="testing-records.html">Research Index</a> <a href="corrections.html">Corrections</a> <a href="price-snapshot.html">Price Snapshot</a></nav>
+</footer>
+<script>(function(){function h(i){var f=i.closest("figure");(f||i).style.display="none"}document.querySelectorAll("img").forEach(function(i){if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")){h(i)}i.addEventListener("error",function(){h(i)})})})();</script></body>
+</html>

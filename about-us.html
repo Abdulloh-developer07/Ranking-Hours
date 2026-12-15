@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>About Ranking Hours | Abdulloh Mahmudov, Technology Writer</title>
+<meta content="Meet the single editor behind Ranking Hours, learn about the editor’s technology background, and see how products are checked, sources reviewed and corrections handled." name="description"/>
+<link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+<link as="style" fetchpriority="low" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
+<noscript>
+</noscript>
+<style>
+   /* Base Container Adjustment */.container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 20px;
+ }
+
+ /* Site Navigation */.navbar {
+ background: #ffffff;
+ border-bottom: 1px solid #e5e7eb;
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+ box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+ }.navbar .container {
+ display: flex;
+ justify-content: center;
+ padding: 0 20px;
+ }.nav-menu {
+ display: flex;
+ gap: 8px;
+ padding: 16px 0;
+ flex-wrap: wrap;
+ justify-content: center;
+ }.nav-menu a {
+ color: #4b5563;
+ text-decoration: none;
+ font-weight: 600;
+ font-size: 0.95rem;
+ padding: 8px 16px;
+ border-radius: 8px;
+ transition: all 0.2s ease;
+ }.nav-menu a:hover {
+ color: #667eea;
+ background: #f5f3ff;
+ }.nav-menu a.active {
+ color: #ffffff;
+ background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+ }
+
+ /* Emoji Instead of Image Styling */.emoji-hint {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ background: #f1f2f6;
+ font-size: 5rem;
+ width: 100%;
+ height: 100%;
+ min-height: 250px;
+ border-radius: 15px;
+ box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+ }.story-image.emoji-hint {
+ min-height: 350px;
+ font-size: 8rem;
+ background: #eef2f7;
+ }.testimonial-author.emoji-avatar {
+ font-size: 2.5rem;
+ background: #f1f2f6;
+ width: 50px;
+ height: 50px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ border-radius: 50%;
+ }
+
+ /* Hero Section */.about-hero {
+ background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+ color: white;
+ padding: 80px 0;
+ text-align: center;
+ }.about-hero h1 {
+ font-size: 3rem;
+ margin-bottom: 20px;
+ }.hero-subtitle {
+ font-size: 1.2rem;
+ opacity: 0.9;
+ margin-bottom: 40px;
+ }.hero-stats {
+ display: flex;
+ justify-content: center;
+ gap: 40px;
+ flex-wrap: wrap;
+ }.stat {
+ text-align: center;
+ }.stat-number {
+ font-size: 2.5rem;
+ font-weight: bold;
+ display: block;
+ }.stat-label {
+ font-size: 0.9rem;
+ opacity: 0.8;
+ }
+ 
+ /* Our Story */.our-story {
+ padding: 80px 0;
+ }.story-content {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 60px;
+ align-items: center;
+ }.story-text h2 {
+ font-size: 2rem;
+ margin-bottom: 30px;
+ color: #2c3e50;
+ }.story-text p {
+ margin-bottom: 20px;
+ line-height: 1.8;
+ font-size: 1.1rem;
+ }
+ 
+ /* Our Mission */.our-mission {
+ padding: 80px 0;
+ background: #f8f9fa;
+ }.section-title {
+ text-align: center;
+ font-size: 2.5rem;
+ margin-bottom: 50px;
+ color: #2c3e50;
+ }.mission-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 30px;
+ }.mission-card {
+ background: white;
+ padding: 30px;
+ border-radius: 10px;
+ text-align: center;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+ transition: transform 0.3s;
+ }.mission-card:hover {
+ transform: translateY(-10px);
+ }.mission-icon {
+ font-size: 3rem;
+ color: #667eea;
+ margin-bottom: 20px;
+ }
+ 
+ /* Team Section */.our-team {
+ padding: 80px 0;
+ }.team-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: 30px;
+ }.team-card {
+ background: white;
+ border-radius: 15px;
+ overflow: hidden;
+ box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+ display: flex;
+ flex-direction: column;
+ }.team-card.founder {
+ grid-column: 1 / -1;
+ display: grid;
+ grid-template-columns: 300px 1fr;
+ }.team-image {
+ position: relative;
+ min-height: 250px;
+ }.team-badge {
+ position: absolute;
+ top: 20px;
+ right: 20px;
+ background: #f1c40f;
+ color: #2c3e50;
+ padding: 5px 15px;
+ border-radius: 20px;
+ font-weight: bold;
+ z-index: 5;
+ }.team-info {
+ padding: 30px;
+ }.team-info h3 {
+ font-size: 1.5rem;
+ margin-bottom: 10px;
+ }.team-title {
+ color: #667eea;
+ font-weight: 600;
+ margin-bottom: 15px;
+ }.team-bio {
+ margin-bottom: 20px;
+ line-height: 1.6;
+ }.team-stats {
+ display: flex;
+ gap: 20px;
+ margin-bottom: 20px;
+ }.team-stat {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ font-size: 0.9rem;
+ }.team-stat i {
+ color: #667eea;
+ }.team-expertise {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+ margin-top: 15px;
+ }.expertise-tag {
+ background: #e8f4fd;
+ color: #3498db;
+ padding: 5px 15px;
+ border-radius: 15px;
+ font-size: 0.8rem;
+ }
+ 
+ /* Process Timeline */.our-process {
+ padding: 80px 0;
+ background: #f8f9fa;
+ }.process-timeline {
+ position: relative;
+ max-width: 800px;
+ margin: 0 auto;
+ }.process-timeline::before {
+ content: '';
+ position: absolute;
+ left: 30px;
+ top: 0;
+ bottom: 0;
+ width: 4px;
+ background: #667eea;
+ }.process-step {
+ position: relative;
+ margin-bottom: 40px;
+ padding-left: 80px;
+ }.step-number {
+ position: absolute;
+ left: 0;
+ top: 0;
+ width: 60px;
+ height: 60px;
+ background: #667eea;
+ color: white;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.5rem;
+ font-weight: bold;
+ z-index: 2;
+ }.step-content {
+ background: white;
+ padding: 25px;
+ border-radius: 10px;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+ }.step-content h3 {
+ margin-bottom: 10px;
+ color: #2c3e50;
+ }
+ 
+ /* Values Section */.our-values {
+ padding: 80px 0;
+ }.values-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 30px;
+ }.value-card {
+ text-align: center;
+ padding: 30px;
+ }.value-icon {
+ font-size: 3rem;
+ color: #667eea;
+ margin-bottom: 20px;
+ }
+ 
+ /* Testimonials */.testimonials {
+ padding: 80px 0;
+ background: #f8f9fa;
+ }.testimonials-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: 30px;
+ }.testimonial-card {
+ background: white;
+ padding: 30px;
+ border-radius: 10px;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+ }.testimonial-content p {
+ font-style: italic;
+ line-height: 1.8;
+ margin-bottom: 20px;
+ }.testimonial-author {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+ }
+ 
+ /* Call-To-Action Layout */.about-cta {
+ padding: 80px 0;
+ text-align: center;
+ background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+ color: white;
+ }.about-cta h2 {
+ font-size: 2.5rem;
+ margin-bottom: 20px;
+ }.about-cta p {
+ font-size: 1.2rem;
+ margin-bottom: 40px;
+ opacity: 0.9;
+ }.cta-buttons {
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+ flex-wrap: wrap;
+ }.btn {
+ display: inline-block;
+ padding: 12px 30px;
+ border-radius: 30px;
+ text-decoration: none;
+ font-weight: bold;
+ transition: all 0.3s ease;
+ }.btn-primary {
+ background: white;
+ color: #667eea;
+ }.btn-primary:hover {
+ background: #f0f0f0;
+ transform: scale(1.05);
+ }.btn-secondary {
+ background: transparent;
+ color: white;
+ border: 2px solid white;
+ }.btn-secondary:hover {
+ background: rgba(255,255,255,0.1);
+ transform: scale(1.05);
+ }
+
+ /* Footer */.footer {
+ background: #2c3e50;
+ color: white;
+ padding: 60px 0 20px 0;
+ }.footer-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 40px;
+ margin-bottom: 40px;
+ }.footer-col h3 {
+ margin-bottom: 20px;
+ font-size: 1.2rem;
+ }.footer-links {
+ list-style: none;
+ padding: 0;
+ }.footer-links li {
+ margin-bottom: 10px;
+ }.footer-links a {
+ color: #bdc3c7;
+ text-decoration: none;
+ transition: color 0.3s;
+ }.footer-links a:hover,.footer-links a.active {
+ color: white;
+ }.footer-bottom {
+ border-top: 1px solid #34495e;
+ padding-top: 20px;
+ text-align: center;
+ font-size: 0.9rem;
+ }.footer-note {
+ margin-top: 10px;
+ color: #95a5a6;
+ font-size: 0.8rem;
+ }
+ 
+ /* Responsive Breakpoints */
+ @media (max-width: 768px) {.hero-stats {
+ gap: 20px;
+ }.stat-number {
+ font-size: 1.8rem;
+ }.story-content {
+ grid-template-columns: 1fr;
+ }.team-card.founder {
+ grid-template-columns: 1fr;
+ }.process-timeline::before {
+ left: 20px;
+ }.process-step {
+ padding-left: 60px;
+ }.step-number {
+ width: 40px;
+ height: 40px;
+ font-size: 1rem;
+ }
+ }
+ 
+.uniform-footer{background:#f1f5f9;border-top:1px solid #e2e8f0;margin-top:48px;padding:40px 20px 20px;}
+.uniform-footer .uf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;max-width:1100px;margin:0 auto;}
+.uniform-footer h3{color:#1e293b;font-size:1rem;margin:0 0 12px;}
+.uniform-footer p{color:#64748b;font-size:.88rem;margin:0;}
+.uniform-footer ul{list-style:none;margin:0;padding:0;}
+.uniform-footer li{padding:4px 0;}
+.uniform-footer a{color:#64748b;text-decoration:none;font-size:.9rem;}
+.uniform-footer a:hover{color:#2563eb;}
+.uniform-footer .uf-bottom{border-top:1px solid #e2e8f0;margin-top:20px;padding-top:14px;text-align:center;color:#94a3b8;font-size:.82rem;max-width:1100px;margin-left:auto;margin-right:auto;}
+@media (max-width:700px){.uniform-footer .uf-grid{grid-template-columns:1fr;text-align:center;}}
+  </style>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ranking Hours","url":"https://ranking-hours.uz/","description":"Learn about Ranking Hours, what the site covers, how comparisons are prepared, and the principles behind its product guides and reviews."}</script>
+<link href="https://ranking-hours.uz/about-us.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="About Us - Ranking Hours" property="og:title"/>
+<meta content="Learn about Ranking Hours, what the site covers, how comparisons are prepared, and the principles behind its product guides and reviews." property="og:description"/>
+<meta content="Ranking Hours" property="og:site_name"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" property="og:image:secure_url"/>
+<meta content="image/png" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" property="og:image:alt"/>
+<meta content="https://ranking-hours.uz/about-us.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://ranking-hours.uz/ranking-hours-share-card.png" name="twitter:image"/>
+<meta content="Ranking Hours — practical technology comparisons and buying guidance" name="twitter:image:alt"/>
+<meta content="About Us - Ranking Hours" name="twitter:title"/>
+<meta content="Learn about Ranking Hours, what the site covers, how comparisons are prepared, and the principles behind its product guides and reviews." name="twitter:description"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["AboutPage","ProfilePage"],"name":"About Us - Ranking Hours","headline":"About Us - Ranking Hours","description":"Learn about Ranking Hours, what the site covers, how comparisons are prepared, and the principles behind its product guides and reviews.","url":"https://ranking-hours.uz/about-us.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://ranking-hours.uz/about-us.html","dateModified":"2026-12-08"},"publisher":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"},"mainEntity":{"@id":"https://ranking-hours.uz/about-us.html#editor"},"dateModified":"2026-12-08"}</script>
+<meta content="ca-pub-3010655136119393" name="google-adsense-account"/>
+<style>
+   /* small-screen safety */@media(max-width:400px){table{display:block;overflow-x:auto;max-width:100%}}@media(max-width:340px){html,body{overflow-x:hidden}}
+  </style>
+<link href="responsive-fixes.css" rel="stylesheet"/>
+<style id="ranking-hours-accessibility-layer">
+   /* ===== Accessibility refinements (site-wide; WCAG 2.2 AA target) ===== */
+html { scroll-behavior: auto; }
+body { max-width: 100%; }
+body.a11y-theme-light {
+  --a11y-copy: #334155;
+  --a11y-link: #174ea6;
+  --a11y-focus: #005fcc;
+  --a11y-focus-halo: #ffffff;
+  --muted: #5f594f;
+  --text-muted: #475569;
+  --text-secondary: #475569;
+  --ink-soft: #475569;
+  --ink-2: #475569;
+  --soft: #4b455c;
+}
+body.a11y-theme-dark {
+  --a11y-copy: #d1d5db;
+  --a11y-link: #7dd3fc;
+  --a11y-focus: #facc15;
+  --a11y-focus-halo: #111827;
+  --muted: #cbd5e1;
+  --text-muted: #b8c5d8;
+  --text-secondary: #cbd5e1;
+  --ink-soft: #cbd5e1;
+  --ink-2: #cbd5e1;
+}
+/* Keep secondary copy readable on the page's own light or dark canvas. */
+body.a11y-theme-light :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #475569 !important;
+}
+body.a11y-theme-dark :is(.updated,.byline,.meta,.footnote,.fine-print,.hero .lede,.hero-subtitle,.subtitle,.muted,.text-muted,.text-secondary,.ink-soft,.stat-label,.category-desc,.card-desc) {
+  color: #cbd5e1 !important;
+}
+/* Several dark-theme footers used subdued gray that was too faint. */
+body.a11y-theme-dark :is(.f-bottom,.uf-bottom,.footer-bottom,.footer-note,.footer-meta) {
+  color: #cbd5e1 !important;
+}
+/* Reading links are distinguishable without relying on color alone. */
+body.a11y-theme-light main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #174ea6 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+body.a11y-theme-dark main :is(p,li,dd,figcaption) a:not(.btn):not(.button):not([class*="button"]):not(.tag) {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .16em;
+}
+/* Visible, high-contrast keyboard focus on every interactive control. */
+body.a11y-theme-light :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 2;
+}
+body.a11y-theme-dark :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+  position: relative;
+  z-index: 2;
+}
+.skip-link {
+  position: fixed !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 100000 !important;
+  transform: translateY(calc(-100% - 16px));
+  padding: 12px 16px !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px !important;
+  background: #102a56 !important;
+  color: #ffffff !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: underline !important;
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+main, header, footer, nav, section { scroll-margin-top: 6rem; }
+/* Comfortable target sizes and legible form controls. */
+button, input[type="button"], input[type="submit"], input[type="reset"], select {
+  min-height: 44px;
+}
+header nav a, .nav-menu a, .nav-links a, .nav-link, .navbar a, .nav a, .hud-links a, .pn-links a, .nb-links a, .keynav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+input, select, textarea { max-width: 100%; }
+input::placeholder, textarea::placeholder { color: #64748b; opacity: 1; }
+body.a11y-theme-dark input::placeholder, body.a11y-theme-dark textarea::placeholder { color: #b8c5d8; opacity: 1; }
+body.a11y-theme-dark .search-input::placeholder { color: #b8c5d8 !important; opacity: 1; }
+body.a11y-theme-light .search-input::placeholder { color: #475569 !important; opacity: 1; }
+/* Prevent clipping at narrow widths and allow data tables to scroll locally. */
+img, video, canvas, iframe { max-width: 100%; }
+@media (max-width: 760px) {
+  header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .container, .wrap { max-width: 100%; }
+  .grid, .two-col, .contact-wrapper, .story-content, .team-card.founder, .comparison-grid, .content-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  th, td { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  body { overflow-wrap: anywhere; }
+  input, select, textarea { width: 100%; min-width: 0; }
+}
+/* Respect a visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Accessible captions and labels that remain available to assistive technology. */
+.a11y-visually-hidden, .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Keep mobile menu controls visibly identifiable even when an icon font is unavailable. */
+button.burger { position: relative; }
+button.burger::before { content: "☰"; display: inline-block; font-family: Arial, sans-serif; font-size: 1.25rem; line-height: 1; color: currentColor; }
+button.burger > i { display: none !important; }
+  </style>
+<style id="ranking-hours-accessibility-v79">
+   /* Ranking Hours V79: site-wide accessibility and contrast refinements */
+html { scroll-behavior: auto !important; }
+:where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px #ffffff !important;
+  position: relative;
+  z-index: 5;
+}
+body.a11y-theme-dark :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible {
+  outline-color: #facc15 !important;
+  box-shadow: 0 0 0 5px #111827 !important;
+}
+:where(button, input[type="button"], input[type="submit"], input[type="reset"], select, summary, [role="button"], [role="tab"]) { min-height: 44px; }
+:where(input[type="text"], input[type="email"], input[type="search"], input[type="url"], input[type="number"], select, textarea) {
+  font: inherit;
+  max-width: 100%;
+}
+body.a11y-theme-light :where(input, select, textarea) {
+  color: #1e293b;
+  border-color: #64748b;
+}
+body.a11y-theme-dark :where(input, select, textarea) {
+  color: #f8fafc;
+  border-color: #94a3b8;
+}
+body.a11y-theme-light :where(input, textarea)::placeholder { color: #475569 !important; opacity: 1 !important; }
+body.a11y-theme-dark :where(input, textarea)::placeholder { color: #cbd5e1 !important; opacity: 1 !important; }
+:where(button, input, select, textarea) { accent-color: #1456a0; }
+:where(table) { border-collapse: collapse; }
+:where(th, td) { overflow-wrap: anywhere; }
+:where(img, video, canvas, iframe) { max-width: 100%; }
+@media (max-width: 760px) {
+  :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+  :where(header nav, .navbar, .nav, .nav-menu, .nav-links, .hud-links, .pn-links, .nb-links, .keynav) { max-width: 100%; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"], [tabindex]):focus-visible { outline: 3px solid Highlight !important; box-shadow: none !important; }
+  :where(button, input, select, textarea) { border: 1px solid ButtonText; }
+}
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0) !important; }
+:target { scroll-margin-top: 6rem; }
+
+
+body.a11y-theme-light .about-hero { background-color:#243b70 !important; background-image:linear-gradient(135deg,#243b70 0%,#30214f 100%) !important; }
+body.a11y-theme-light .about-hero :is(h1,h2,h3,p,li,span,strong,small,time,.hero-subtitle,.stat-label,.byline,.meta,.updated) { color:#ffffff !important; }
+body.a11y-theme-light .about-hero a:not(.btn):not(.button) { color:#ffffff !important; text-decoration:underline !important; text-decoration-thickness:.08em; text-underline-offset:.16em; }
+body.a11y-theme-light .navbar a.active, body.a11y-theme-light .nav-menu a.active { background-image:linear-gradient(135deg,#1e3a8a,#312e81) !important; color:#ffffff !important; }
+
+
+/* V79 contrast corrections after browser scan */
+
+body.a11y-theme-light main .about-hero p a, body.a11y-theme-light main .about-hero li a { color:#ffffff !important; }
+body.a11y-theme-light footer { color:#475569 !important; }
+body.a11y-theme-light footer :is(p,li,span,small,div) { color:#475569 !important; }
+body.a11y-theme-light footer a { color:#174ea6 !important; text-decoration:underline !important; }
+
+/* V79 browser contrast refinement */
+
+body.a11y-theme-light main section.about-hero p a:not(.btn), body.a11y-theme-light main section.about-cta p a:not(.btn) { color:#ffffff !important; }
+body.a11y-theme-light footer.uniform-footer :is(p,li,span,small,div,a) { color:#475569 !important; }
+
+/* V79 final dark-panel link contrast corrections */
+
+body.a11y-theme-light main section.about-hero p a:not(.btn):not(.button):not([class*="button"]):not(.tag):not([aria-label]), body.a11y-theme-light main section.about-cta p a:not(.btn):not(.button):not([class*="button"]):not(.tag):not([aria-label]) { color:#ffffff !important; }
+
+/* V79 final header/CTA contrast corrections */
+
+body.a11y-theme-light .about-cta { background:#243b70 !important; background-image:linear-gradient(135deg,#243b70 0%,#30214f 100%) !important; color:#ffffff !important; }
+body.a11y-theme-light .about-cta a:not(.btn) { color:#ffffff !important; }
+  </style>
+<style id="ranking-hours-v79-skip-focus-final">
+   /* Keep the skip link visibly on-screen and unmistakably focused on every theme. */
+body.a11y-theme-light a.skip-link:focus, body.a11y-theme-light a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #005fcc !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #ffffff !important; background:#102a56 !important; color:#ffffff !important;
+}
+body.a11y-theme-dark a.skip-link:focus, body.a11y-theme-dark a.skip-link:focus-visible {
+  position:fixed !important; top:8px !important; left:8px !important; z-index:100000 !important;
+  transform:translateY(0) !important; outline:3px solid #facc15 !important; outline-offset:3px !important;
+  box-shadow:0 0 0 5px #111827 !important; background:#102a56 !important; color:#ffffff !important;
+}
+  </style>
+<meta content="Abdulloh Mahmudov" name="author"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://ranking-hours.uz/about-us.html#editor","name":"Abdulloh Mahmudov","sameAs":["https://www.instagram.com/abdullohbek22/","https://t.me/abdullohbek22"],"url":"https://ranking-hours.uz/about-us.html#editorial-responsibility","jobTitle":"Editor and product researcher","description":"The single public editor of Ranking Hours, responsible for product research, source review, comparison conclusions, updates and corrections. The editor reports academic training in electrical engineering and computer science and technology work since 2017. This background informs source-led editorial analysis; Ranking Hours does not claim formal product-testing accreditation or in-house instrumented testing.","worksFor":{"@type":"Organization","name":"Ranking Hours","url":"https://ranking-hours.uz/"},"knowsAbout":["Electrical engineering","Computer science","Consumer electronics","Smartphones and tablets","Computers and laptops","Audio equipment","Home appliances","Automotive technology","Software and cloud services","Practical product evaluation","Product comparison methodology"]}</script><link href="https://ranking-hours.uz/feed.xml" rel="alternate" title="Ranking Hours" type="application/rss+xml"/><link href="rh-design-refinement.css" rel="stylesheet"/>
+<link href="rh-design-v135.css" rel="stylesheet"/><link href="rh-v144-quality.css" rel="stylesheet"/>
+</head>
+<body class="a11y-theme-dark">
+<a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+<header role="banner">
+<nav aria-label="Primary navigation" class="navbar">
+<div class="container">
+<div class="nav-menu">
+<a href="/">
+       Home
+      </a>
+<a href="comparison-guides.html">
+       Comparisons
+      </a>
+<a href="categories.html">
+       Categories
+      </a> <a href="tools.html"> Tools </a>
+<a href="methodology.html">
+       Methodology
+      </a>
+<a aria-current="page" class="active" href="about-us.html">
+       About
+      </a>
+<a href="faq.html">
+       FAQ
+      </a>
+<a href="contact.html">
+       Contact
+      </a>
+</div>
+</div>
+</nav>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="about-hero">
+<div class="container">
+<h1>About Ranking Hours</h1><p class="last-updated">Last updated: 8 December 2026</p>
+<section class="about-editorial-note" id="editorial-team-note"><h2>Who runs Ranking Hours</h2><p>I run Ranking Hours on my own. I’m Abdulloh Mahmudov, and I write and maintain the site’s comparisons and buying guides. I’m responsible for the research, recommendations, updates and corrections. There is no separate editorial team behind the byline: when a guide carries my name, I am the person who prepared it and stands behind its conclusions.</p></section>
+<p class="editorial-accuracy-note" style="max-width:900px;margin:14px auto 20px;padding:14px 16px;border-left:4px solid #64748b;background:rgba(100,116,139,.08);">A pair of specification lists rarely tells a buyer enough. I start with manufacturer documents, then check relevant independent reviews and explain which source supports each important point. I also point out where the available evidence is incomplete, rather than filling the gaps with guesses.</p>
+<p class="hero-subtitle">The aim is simple: explain the differences that matter before someone spends money, without pretending that one product is right for everyone.</p>
+<div class="hero-stats">
+<div class="stat">
+<span class="stat-number">
+        40+
+       </span>
+<span class="stat-label">
+        Product comparisons and pairings researched in depth
+       </span>
+</div>
+<div class="stat">
+<span class="stat-number">
+        Since 2017
+       </span>
+<span class="stat-label">
+        Ongoing technology study and practical product work
+       </span>
+</div>
+<div class="stat">
+<span class="stat-number">
+        0
+       </span>
+<span class="stat-label">
+        Affiliate links currently used
+       </span>
+</div>
+</div>
+</div>
+</section>
+<section class="our-story">
+<div class="container">
+<div class="story-content">
+<div class="story-text">
+<h2>
+        What Ranking Hours does
+       </h2>
+<p>
+        Ranking Hours publishes comparison articles and buying guides covering phones and tablets, computers, audio, vehicles, home appliances, gaming, software and cloud services. The goal is to explain which differences matter in everyday use, rather than repeat a specification table without context.
+       </p>
+<h2>What ties these topics together</h2>
+<p>Ranking Hours publishes English-language buying guides for consumer technology, appliances, cars and software, written for international readers. Each guide adds a dated local section for buyers in Uzbekistan, where import rules, warranties and prices differ from the US and Europe. The <a href="tools.html">Buying Tools</a> turn those local rules into calculators, the <a href="price-snapshot.html">Price Snapshot</a> collects dated local prices, and changes are logged on the <a href="corrections.html">Corrections page</a>.</p>
+<h2 id="editor">About me</h2>
+<div class="editorial-accuracy-note" id="editorial-author-accountability" style="max-width:900px;margin:14px 0 22px;padding:16px 18px;border-left:4px solid #475569;background:rgba(100,116,139,.08);"><p id="editorial-responsibility">I’m a technology writer based in Uzbekistan. I choose the topics, check the sources, write and update the guides, and make the final editorial decisions. Reader corrections come directly to me through the Contact page.</p></div>
+<p id="author-links">You can also find me on <a href="https://www.instagram.com/abdullohbek22/" rel="me noopener noreferrer" target="_blank">Instagram</a> and <a href="https://t.me/abdullohbek22" rel="me noopener noreferrer" target="_blank">Telegram</a> (@abdullohbek22), or write to me through the <a href="contact.html">Contact page</a>.</p>
+<!-- Profile links and portrait are published only when the owner supplies the final assets. -->
+<p>I earned a Bachelor of Science (SB) in Electrical Engineering and Computer Science (Course 6-2) at the Massachusetts Institute of Technology in 2022. MIT later renamed and renumbered the programme as Electrical Engineering with Computing (Course 6-5), beginning in Fall 2024; the current title should not be backdated to my graduation year. <a href="https://www.eecs.mit.edu/academics/undergraduate-programs/curriculum/6-2-electrical-engineering-and-computer-science/" rel="noopener noreferrer" target="_blank">MIT explains the former Course 6-2 programme and its transition</a>, and its <a href="https://www.eecs.mit.edu/academics/undergraduate-programs/curriculum/6-5-electrical-engineering-with-computing/" rel="noopener noreferrer" target="_blank">current Course 6-5 page</a> describes the renamed programme. I also completed MITx 6.00.1x, <a href="https://openlearning.mit.edu/courses-programs/mitx-courses/introduction-computer-science-and-programming-using-python" rel="noopener noreferrer" target="_blank">Introduction to Computer Science and Programming Using Python</a>, through edX. That academic background informs how I read technical specifications and software documentation; it is not a claim that Ranking Hours performs accredited product testing.</p><p class="bio-evidence-note">Verification note: the linked MIT pages document the programme’s official name, curriculum and renaming history. They do not independently verify an individual student’s enrolment or graduation record. The degree and MITx course-completion statements above are the author’s own biographical claims.</p>
+<p>I began studying and working with technology in 2017, which gives me about nine years of experience as of December 2026. I have researched more than 40 product pairings in depth. That describes comparative research, not 40 hands-on product tests. The site currently has 47 substantive comparison and buying-guide pages. Each guide has its own research note, explains the evidence behind its conclusions and identifies important limits. My verdicts are editorial judgments informed by that experience; the cited facts remain tied to their original sources.</p>
+<p>I regularly work with consumer electronics and technical equipment. That practical background helps me recognise which specification differences are likely to matter, but it does not turn a research-based guide into a product test. I do not conduct controlled product tests or publish my own instrumented measurements. When a guide mentions a measured result, it is credited to the reviewer or organisation that produced it.</p>
+<p>For each guide, I check the exact model and regional version against the manufacturer’s specifications and manuals. I then compare important claims with named independent reviews or official public sources where they are available. When sources disagree, I look at differences in model, market, software and test conditions. If I cannot support a claim, I qualify it or leave it out.</p>
+<p>I started Ranking Hours after seeing how difficult it can be to reconcile marketing pages, technical documents and reviews that use different methods. Each guide brings those sources together and explains what they mean for a particular buying decision. The ranking-hours.uz domain was registered in November 2025. The <a href="testing-records.html">Research Index</a> explains what each guide covers; the <a href="corrections.html">Corrections page</a> records material changes.</p></div>
+</div>
+</div>
+</section>
+<section class="our-process"><div class="container"><h2>How the editorial process works</h2><p>The comparison process, including the checks used and their limits, is explained on the <a href="methodology.html">Methodology</a> page. The rules for sources, funding, independence and corrections are in the <a href="editorial-policy.html">Editorial Policy</a>.</p></div></section>
+<section class="our-values">
+<div class="container">
+<h2>
+      Editorial independence and corrections
+     </h2>
+<p>Ranking Hours currently uses no affiliate links and accepts no paid product placements. Third-party advertising may appear separately from editorial analysis; it is not a product recommendation and cannot buy a favourable conclusion, change a ranking or influence which product is recommended. Any future sample, sponsorship or other material commercial relationship will be identified clearly on the affected page.</p>
+<p>When a reader flags a claim, I check it against the cited source or official documentation. If a material error is confirmed, I correct the page and add a dated note explaining the change. A useful report includes the page URL, the exact statement and a reliable source where possible.</p>
+</div>
+</section>
+<section class="about-cta">
+<div class="container">
+<h2>
+      Have a correction or a comparison request?
+     </h2>
+<p>
+      Use the
+      <a href="contact.html">
+       Contact page
+      </a>
+      to report an error, flag a broken source, or suggest a product comparison.
+     </p>
+<p>
+      For details about information handled by the site and its external service providers, read the
+      <a href="privacy-policy.html">
+       Privacy Policy
+      </a>
+      and
+      <a href="cookie-policy.html">
+       Cookie Policy
+      </a>.
+     </p>
+</div>
+</section>
+</main>
+<footer class="uniform-footer">
+<div class="uf-grid">
+<div>
+<h3>
+      Ranking Hours
+     </h3>
+<p>
+      Independent product comparisons and buying guides that explain the practical trade-offs behind technology choices.
+     </p>
+</div>
+<div>
+<h3>
+      Explore
+     </h3>
+<ul>
+<li>
+<a href="/">
+        Home
+       </a>
+</li>
+<li>
+<a href="comparison-guides.html">
+        Comparisons
+       </a>
+</li>
+<li>
+<a href="categories.html">
+        Categories
+       </a>
+</li><li><a href="tools.html">Tools</a></li>
+</ul>
+</div>
+<div>
+<h3>
+      Company
+     </h3>
+<ul>
+<li>
+<a href="about-us.html">
+        About
+       </a>
+</li>
+<li>
+<a href="contact.html">
+        Contact
+       </a>
+</li>
+<li>
+<a href="faq.html">
+        FAQ
+       </a>
+</li>
+<li><a href="testing-records.html">Research Index</a></li><li><a href="corrections.html">Corrections</a></li><li><a href="price-snapshot.html">Price Snapshot</a></li></ul>
+</div>
+<div>
+<h3>
+      Legal
+     </h3>
+<ul>
+<li>
+<a href="privacy-policy.html">
+        Privacy Policy
+       </a>
+</li>
+<li>
+<a href="terms-of-service.html">
+        Terms of Service
+       </a>
+</li>
+<li>
+<a href="affiliate-disclosure.html">
+        Affiliate Disclosure
+       </a>
+</li>
+</ul>
+</div>
+</div>
+<div class="uf-bottom">
+<p>
+     © 2025-2026 ranking-hours.uz. All rights reserved.
+    </p>
+</div>
+<nav aria-label="Policies and disclosures" class="policy-links">
+<span>
+     Policies:
+    </span>
+<a href="cookie-policy.html">
+     Cookie Policy
+    </a>
+<a href="disclaimer.html">
+     Disclaimer
+    </a>
+<a href="editorial-policy.html">
+     Editorial Policy
+    </a>
+</nav>
+</footer>
+<script>(function(){function h(i){var f=i.closest("figure");(f||i).style.display="none"}document.querySelectorAll("img").forEach(function(i){if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")){h(i)}i.addEventListener("error",function(){h(i)})})})();</script></body>
+</html>
